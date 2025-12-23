@@ -1,0 +1,34 @@
+{
+  "job_id": "8f0d1852",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm nhận được đánh giá rất thấp (1/5) cho thấy có vấn đề nghiêm trọng.",
+        "Thiếu thông tin chi tiết từ đánh giá tiêu cực khiến việc xác định nguyên nhân gốc rễ trở nên khó khăn.",
+        "Nhận xét tích cực duy nhất (\"77157780548\") không cung cấp thông tin hữu ích (có thể là số điện thoại hoặc mã đơn hàng?).",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77157780548"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "job_id": "9018ac96",
+  "summary": {
+    "total_products": 2,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "74736125": {
+      "product_id": 74736125,
+      "product_name": "tiemhoabichtram",
+      "total_reviews": 1,
+      "avg_rating": 2.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "11666672207"
+      ]
+    },
+    "114099734": {
+      "product_id": 114099734,
+      "product_name": "nhannguyen_nathan",
+      "total_reviews": 1,
+      "avg_rating": 2.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "11235384675"
+      ]
+    }
+  }
+}

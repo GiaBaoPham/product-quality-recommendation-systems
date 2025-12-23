@@ -1,0 +1,31 @@
+{
+  "job_id": "488c861f",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "492266670": {
+      "product_id": 492266670,
+      "product_name": "tky6qcd88o",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "72494197497"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "job_id": "c6963d7e",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm chỉ có 1 đánh giá duy nhất với điểm số rất thấp (1/5), cho thấy trải nghiệm người dùng có vấn đề nghiêm trọng.",
+        "Thiếu thông tin về các nhận xét tiêu cực khiến việc xác định nguyên nhân gốc rễ trở nên khó khăn.",
+        "Chỉ có một nhận xét tích cực, không đủ để đánh giá điểm mạnh của sản phẩm.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**[Thu thập thêm phản hồi chi tiết]**",
+        "**Nguyên nhân tiềm năng:** Thiếu dữ liệu để phân tích sâu các vấn đề của sản phẩm.",
+        "**Giải pháp đề xuất:**",
+        "Chủ động liên hệ với người dùng đã đánh giá 1/5 để thu thập thông tin chi tiết về trải nghiệm của họ.",
+        "Triển khai các kênh thu thập phản hồi đa dạng hơn (ví dụ: khảo sát, form phản hồi trực tiếp trên ứng dụng/website).",
+        "Khuyến khích người dùng để lại đánh giá chi tiết hơn bằng cách tặng thưởng (ví dụ: mã giảm giá cho lần mua tiếp theo).",
+        "**Tham chiếu:** Tìm kiếm các phương pháp thu thập phản hồi hiệu quả từ người dùng trên các trang web chuyên về UX/UI hoặc customer feedback.",
+        "**[Phân tích kỹ thuật sản phẩm]**",
+        "**Nguyên nhân tiềm năng:** Có thể tồn tại các lỗi kỹ thuật nghiêm trọng ảnh hưởng đến trải nghiệm người dùng.",
+        "**Giải pháp đề xuất:**",
+        "Tiến hành kiểm tra toàn diện sản phẩm để xác định các lỗi (bugs), vấn đề về hiệu năng (performance issues), hoặc các vấn đề bảo mật (security vulnerabilities).",
+        "Ưu tiên sửa chữa các lỗi được xác định và tối ưu hóa hiệu năng của sản phẩm.",
+        "**Tham chiếu:** Sử dụng các công cụ kiểm thử tự động (automated testing tools) để tăng tốc quá trình kiểm tra và đảm bảo chất lượng sản phẩm.",
+        "**[Đánh giá lại UX/UI]**",
+        "**Nguyên nhân tiềm năng:** Giao diện người dùng (UI) có thể khó sử dụng, hoặc trải nghiệm người dùng (UX) không trực quan."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77157780548"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

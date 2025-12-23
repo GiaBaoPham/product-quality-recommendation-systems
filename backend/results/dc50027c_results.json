@@ -1,0 +1,31 @@
+{
+  "job_id": "dc50027c",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "465131829": {
+      "product_id": 465131829,
+      "product_name": "duocsi.ab",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "11321101098"
+      ]
+    }
+  }
+}

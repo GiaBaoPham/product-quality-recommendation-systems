@@ -1,0 +1,503 @@
+{
+  "job_id": "5598f8d9",
+  "summary": {
+    "total_products": 23,
+    "total_reviews_processed": 72,
+    "original_rows": 2385,
+    "sentiment_distribution": {
+      "positive": 72
+    }
+  },
+  "products": {
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại đang nhận được đánh giá rất tích cực, cho thấy sản phẩm có chất lượng tốt và đáp ứng được kỳ vọng của người dùng. Tuy nhiên, với số lượng đánh giá còn hạn chế (2 reviews), việc đưa ra các cải tiến dựa trên dữ liệu định lượng là chưa thực sự khả thi. Do đó, các đề xuất dưới đây sẽ tập trung vào việc duy trì chất lượng, mở rộng phạm vi tiếp cận và chuẩn bị cho các thách thức trong tương lai.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Số lượng đánh giá ít có thể dẫn đến việc thiếu thông tin chi tiết về các điểm cần cải thiện hoặc các vấn đề tiềm ẩn."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17488091056",
+        "17278570702"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 3,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 3
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang được đánh giá cao, nhưng số lượng đánh giá còn ít.",
+        "Chưa có thông tin cụ thể về các khía cạnh được khách hàng đánh giá cao (ngoài việc họ hài lòng).",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Khuyến khích đánh giá chi tiết hơn:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66989205180",
+        "68932060073",
+        "18010085764"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3",
+      "product_name": "29007772215",
+      "total_reviews": 5,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 5
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang nhận được đánh giá rất tích cực, cho thấy sản phẩm hiện tại đang đáp ứng tốt nhu cầu của người dùng. Tuy nhiên, để duy trì và phát triển hơn nữa, cần tập trung vào việc củng cố những điểm mạnh hiện tại và tìm kiếm cơ hội để cải tiến.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi chi tiết:**",
+        "**Nguyên nhân tiềm năng:** Mặc dù không có đánh giá tiêu cực, việc thu thập thêm thông tin chi tiết từ người dùng sẽ giúp hiểu rõ hơn về những gì họ thực sự yêu thích ở sản phẩm và những gì có thể cải thiện."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17008322409",
+        "65013620086",
+        "76348084139"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang nhận được đánh giá tích cực ban đầu.",
+        "Cần duy trì chất lượng và tìm cách tăng cường trải nghiệm người dùng để giữ vững đánh giá tốt.",
+        "Vì chỉ có 1 đánh giá, cần thu thập thêm nhiều phản hồi để có cái nhìn toàn diện hơn.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66972113359"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại chỉ có 1 đánh giá duy nhất, tuy là đánh giá tích cực (5/5) nhưng chưa đủ dữ liệu để đưa ra kết luận chính xác về chất lượng sản phẩm. Việc thiếu đánh giá tiêu cực cũng khiến việc xác định các điểm yếu cần cải thiện trở nên khó khăn.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Số lượng đánh giá quá ít có thể do khách hàng không có động lực hoặc không biết cách để lại đánh giá."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76340849753"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang nhận được đánh giá tích cực, nhưng thiếu thông tin chi tiết về lý do tại sao khách hàng hài lòng.",
+        "Không có phản hồi tiêu cực, gây khó khăn trong việc xác định các vấn đề cần giải quyết.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Thu thập thêm thông tin chi tiết từ khách hàng:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68930355781",
+        "69643403293"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,2",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang nhận được đánh giá rất tích cực (điểm trung bình 5.0/5).",
+        "Số lượng đánh giá còn ít (2 reviews), cần có chiến lược để tăng số lượng đánh giá.",
+        "Cần phân tích sâu hơn nội dung của các đánh giá tích cực để hiểu rõ điểm mạnh của sản phẩm.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17728008997",
+        "17731085456"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tối ưu hóa quy trình giao hàng và đóng gói:**",
+        "**Nguyên nhân tiềm năng:** Khách hàng luôn đánh giá cao sự nhanh chóng và cẩn thận trong quá trình giao nhận sản phẩm.",
+        "**Giải pháp đề xuất:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76999477919",
+        "68661876686",
+        "77762339317"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện đang nhận được đánh giá rất tích cực (5.0/5).",
+        "Thiếu thông tin chi tiết về các nhận xét tích cực (chỉ có ID). Do đó, cần tìm hiểu sâu hơn về lý do khách hàng hài lòng để có thể nhân rộng và cải tiến.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Thu thập và phân tích chi tiết các đánh giá tích cực:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68931866606",
+        "68665979851"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm chỉ có một đánh giá duy nhất, do đó chưa có đủ dữ liệu để xác định các vấn đề cụ thể.",
+        "Cần thu thập thêm nhiều phản hồi từ người dùng để có cái nhìn toàn diện hơn về sản phẩm.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi từ người dùng:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77248116480"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại có điểm đánh giá rất tốt (5.0/5) nhưng chỉ có duy nhất 1 đánh giá. Điều này có nghĩa là dữ liệu chưa đủ để đưa ra các kết luận sâu sắc. Tuy nhiên, chúng ta vẫn có thể đưa ra một số khuyến nghị mang tính phòng ngừa và chuẩn bị cho tương lai.",
+        "Vì không có đánh giá tiêu cực, chúng ta sẽ tập trung vào việc duy trì và nâng cao chất lượng sản phẩm, đồng thời thu thập thêm nhiều phản hồi từ người dùng.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Chủ động thu thập thêm đánh giá:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17847478938"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2",
+      "product_name": "29007772215",
+      "total_reviews": 8,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 8
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại đang nhận được đánh giá rất tích cực (5.0/5), cho thấy sản phẩm đáp ứng tốt nhu cầu của người dùng. Tuy nhiên, vì không có đánh giá tiêu cực, việc xác định các điểm yếu cụ thể để cải thiện trở nên khó khăn hơn. Chúng ta cần chủ động tìm kiếm các cơ hội để làm sản phẩm tốt hơn nữa.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tối ưu hóa trải nghiệm người dùng (UX) dựa trên phản hồi tích cực:**",
+        "**Nguyên nhân tiềm năng:** Các đánh giá tích cực có thể chứa những gợi ý về các tính năng hoặc khía cạnh sản phẩm mà người dùng đặc biệt yêu thích."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "36248082216",
+        "20207620495",
+        "21351035091"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 5,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 5
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Nâng cấp hệ thống đánh giá và thu thập phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Việc chỉ có đánh giá tích cực có thể là do hệ thống thu thập phản hồi chưa hiệu quả, hoặc người dùng chưa có động lực để đưa ra đánh giá tiêu cực (nếu có).",
+        "**Giải pháp đề xuất:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "47395871010",
+        "32179330432",
+        "27246630113"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3",
+      "product_name": "29007772215",
+      "total_reviews": 3,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 3
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại đang nhận được đánh giá rất tích cực (5.0/5), cho thấy sản phẩm đáp ứng tốt nhu cầu của người dùng. Tuy nhiên, số lượng đánh giá còn hạn chế (3 reviews), cần có thêm dữ liệu để phân tích sâu hơn.",
+        "Vì không có nhận xét tiêu cực, chúng ta sẽ tập trung vào việc củng cố những điểm mạnh hiện tại và tìm kiếm cơ hội để nâng cao trải nghiệm người dùng.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "21852028081",
+        "27322201394",
+        "22110520251"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 5,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 5
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tối ưu hóa trải nghiệm người dùng (UX) dựa trên phản hồi tích cực:**",
+        "**Nguyên nhân tiềm năng:** Có thể sản phẩm đang đáp ứng tốt nhu cầu cơ bản, nhưng vẫn còn tiềm năng để làm cho trải nghiệm sử dụng trở nên mượt mà và thú vị hơn.",
+        "**Giải pháp đề xuất:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "40567900335",
+        "38652297334",
+        "23488420347"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4",
+      "product_name": "29007772215",
+      "total_reviews": 3,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 3
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang nhận được phản hồi rất tốt, tuy nhiên số lượng đánh giá còn hạn chế. Cần thu thập thêm nhiều phản hồi hơn để có cái nhìn toàn diện.",
+        "Vì không có thông tin chi tiết về sản phẩm và nội dung các đánh giá (ngoài ID), các khuyến nghị dưới đây mang tính tổng quát và tập trung vào việc duy trì và nâng cao chất lượng hiện tại.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22666185276",
+        "34381838488",
+        "29293909821"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại đang nhận được đánh giá rất tích cực (5.0/5), cho thấy sản phẩm đáp ứng tốt nhu cầu của người dùng.",
+        "Thiếu thông tin chi tiết về các nhận xét tích cực, gây khó khăn trong việc xác định chính xác các yếu tố thành công của sản phẩm.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Thu thập và phân tích sâu hơn các nhận xét tích cực:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31340821110",
+        "37034110518",
+        "19913112958"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "Dựa trên thông tin bạn cung cấp, sản phẩm 29007772215 đang nhận được đánh giá rất tích cực với điểm trung bình 5.0/5 từ 4 đánh giá. Tuy nhiên, để đưa ra các khuyến nghị cải tiến cụ thể và có giá trị, tôi cần hiểu rõ hơn về sản phẩm này và nội dung chi tiết của các đánh giá tích cực (22668243164, 22235865915, 22662269113, 48974205376).",
+        "Vì vậy, tôi sẽ sử dụng công cụ `PDF_QnA` để thu thập thêm thông tin. Vui lòng cung cấp thêm chi tiết về sản phẩm hoặc nội dung các đánh giá này để tôi có thể đưa ra các khuyến nghị phù hợp.",
+        "Tôi cần bạn cung cấp file PDF chứa thông tin chi tiết về sản phẩm và các đánh giá để có thể phân tích và đưa ra các khuyến nghị cải tiến phù hợp.",
+        "Dựa trên thông tin bạn cung cấp, sản phẩm 29007772215 đang nhận được đánh giá rất tích cực với điểm trung bình 5.0/5 từ 4 đánh giá. Tuy nhiên, để đưa ra các khuyến nghị cải tiến cụ thể và có giá trị, tôi cần hiểu rõ hơn về sản phẩm này và nội dung chi tiết của các đánh giá tích cực (22668243164, 22235865915, 22662269113, 48974205376).",
+        "Vì vậy, tôi sẽ sử dụng công cụ `PDF_QnA` để thu thập thêm thông tin. Vui lòng cung cấp thêm chi tiết về sản phẩm hoặc nội dung các đánh giá này để tôi có thể đưa ra các khuyến nghị phù hợp."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22668243164",
+        "22235865915",
+        "22662269113"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 6,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 6
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang có điểm đánh giá rất tốt, cho thấy sự hài lòng cao từ phía người dùng.",
+        "Tuy nhiên, việc thiếu thông tin chi tiết về các nhận xét tích cực gây khó khăn trong việc xác định các điểm mạnh cụ thể để phát huy.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Thu thập và phân tích sâu hơn các nhận xét tích cực:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "24941770347",
+        "35208985877",
+        "24941734211"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm đang được đánh giá cao, nhưng số lượng đánh giá còn ít. Cần thu thập thêm nhiều phản hồi để có cái nhìn toàn diện hơn.",
+        "Thiếu thông tin chi tiết về các khía cạnh cụ thể mà khách hàng hài lòng.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi chi tiết:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31173088686",
+        "46183863882",
+        "38378539819"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại có đánh giá rất tốt (5.0/5), cho thấy khách hàng hài lòng.",
+        "Tuy nhiên, chỉ có một đánh giá duy nhất, nên chưa thể có cái nhìn toàn diện về sản phẩm.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "47809143837"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm hiện tại chỉ có 1 đánh giá duy nhất, tuy nhiên là đánh giá tích cực (5/5). Do thiếu dữ liệu, việc phân tích sâu gặp nhiều hạn chế. Cần thu thập thêm nhiều đánh giá từ người dùng để có cái nhìn toàn diện hơn về sản phẩm.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Chủ động thu thập thêm đánh giá:**",
+        "**Nguyên nhân tiềm năng:** Số lượng đánh giá quá ít khiến việc đánh giá chất lượng sản phẩm và xác định các vấn đề còn tồn tại trở nên khó khăn."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "37587569394"
+      ]
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Thiếu thông tin chi tiết về các điểm yếu cụ thể do không có đánh giá tiêu cực.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi chi tiết:**",
+        "**Nguyên nhân tiềm năng:** Khách hàng có thể hài lòng nhưng không chia sẻ chi tiết, hoặc có thể có những vấn đề nhỏ chưa được đề cập."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34372004710",
+        "34369729517",
+        "32438576190"
+      ]
+    }
+  }
+}

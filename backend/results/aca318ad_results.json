@@ -1,0 +1,85 @@
+{
+  "job_id": "aca318ad",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm chỉ có 1 đánh giá duy nhất với điểm số rất thấp (1.0/5), cho thấy có vấn đề nghiêm trọng.",
+        "Không có nhận xét tiêu cực, nhưng có một nhận xét tích cực duy nhất là \"77157780548\". Điều này không cung cấp đủ thông tin để hiểu rõ vấn đề.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Điều tra nguyên nhân gốc rễ:**",
+        "**Nguyên nhân tiềm năng:** Có thể sản phẩm bị lỗi nghiêm trọng, không đáp ứng được kỳ vọng của người dùng, hoặc có vấn đề trong quá trình giao hàng/dịch vụ.",
+        "**Giải pháp đề xuất:** Liên hệ trực tiếp với khách hàng đã đánh giá 1 sao để tìm hiểu chi tiết về trải nghiệm của họ. Sử dụng các công cụ khảo sát để thu thập thêm thông tin từ người dùng khác (nếu có).",
+        "**Tham chiếu:** Sử dụng các phương pháp phân tích 5 Whys để xác định nguyên nhân gốc rễ của vấn đề.",
+        "**Đánh giá lại chất lượng sản phẩm:**",
+        "**Nguyên nhân tiềm năng:** Sản phẩm có thể không đạt tiêu chuẩn về chất lượng, độ bền, hoặc tính năng so với các sản phẩm tương tự trên thị trường.",
+        "**Giải pháp đề xuất:** Tiến hành kiểm tra chất lượng toàn diện trên các sản phẩm hiện có. So sánh sản phẩm với các đối thủ cạnh tranh để xác định điểm yếu.",
+        "**Tham chiếu:** Tham khảo các tiêu chuẩn chất lượng quốc tế (ví dụ: ISO 9001) để đảm bảo sản phẩm đáp ứng các yêu cầu cơ bản.",
+        "**Cải thiện trải nghiệm người dùng (UX):**",
+        "**Nguyên nhân tiềm năng:** Sản phẩm có thể khó sử dụng, giao diện không thân thiện, hoặc thiếu các tính năng quan trọng.",
+        "**Giải pháp đề xuất:** Thực hiện các thử nghiệm người dùng (user testing) để xác định các vấn đề về UX. Thiết kế lại giao diện sản phẩm dựa trên phản hồi của người dùng.",
+        "**Tham chiếu:** Nghiên cứu các nguyên tắc thiết kế UX/UI hiện đại để tạo ra trải nghiệm người dùng tốt hơn.",
+        "**Tối ưu hóa quy trình dịch vụ:**",
+        "**Nguyên nhân tiềm năng:** Có thể có vấn đề trong quá trình đặt hàng, giao hàng, hoặc hỗ trợ khách hàng.",
+        "**Giải pháp đề xuất:** Đánh giá lại toàn bộ quy trình dịch vụ để xác định các điểm nghẽn. Cải thiện thời gian giao hàng, chất lượng đóng gói, và khả năng hỗ trợ khách hàng.",
+        "**Tham chiếu:** Tìm hiểu về các phương pháp quản lý chuỗi cung ứng hiệu quả để tối ưu hóa quy trình dịch vụ.",
+        "**Phân tích dữ liệu và theo dõi phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Thiếu thông tin về cách người dùng sử dụng sản phẩm và những gì họ mong muốn.",
+        "**Giải pháp đề xuất:** Thiết lập hệ thống thu thập và phân tích dữ liệu người dùng. Theo dõi các đánh giá và phản hồi trên các kênh khác nhau (ví dụ: mạng xã hội, diễn đàn).",
+        "**Tham chiếu:** Sử dụng các công cụ phân tích dữ liệu (ví dụ: Google Analytics) để hiểu rõ hơn về hành vi người dùng.",
+        "🚀 Chiến Lược Dài Hạn",
+        "Tập trung vào việc thu thập dữ liệu chi tiết và liên tục từ người dùng để hiểu rõ hơn về các vấn đề của sản phẩm.",
+        "Xây dựng một quy trình phản hồi và cải tiến sản phẩm liên tục dựa trên dữ liệu và phản hồi của người dùng.",
+        "Đầu tư vào nghiên cứu và phát triển để tạo ra các sản phẩm chất lượng cao, đáp ứng được nhu cầu của thị trường.",
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm chỉ có 1 đánh giá duy nhất với điểm số rất thấp (1.0/5), cho thấy có vấn đề nghiêm trọng.",
+        "Không có nhận xét tiêu cực, nhưng có một nhận xét tích cực duy nhất là \"77157780548\". Điều này không cung cấp đủ thông tin để hiểu rõ vấn đề.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Điều tra nguyên nhân gốc rễ:**",
+        "**Nguyên nhân tiềm năng:** Có thể sản phẩm bị lỗi nghiêm trọng, không đáp ứng được kỳ vọng của người dùng, hoặc có vấn đề trong quá trình giao hàng/dịch vụ.",
+        "**Giải pháp đề xuất:** Liên hệ trực tiếp với khách hàng đã đánh giá 1 sao để tìm hiểu chi tiết về trải nghiệm của họ. Sử dụng các công cụ khảo sát để thu thập thêm thông tin từ người dùng khác (nếu có).",
+        "**Tham chiếu:** Sử dụng các phương pháp phân tích 5 Whys để xác định nguyên nhân gốc rễ của vấn đề.",
+        "**Đánh giá lại chất lượng sản phẩm:**",
+        "**Nguyên nhân tiềm năng:** Sản phẩm có thể không đạt tiêu chuẩn về chất lượng, độ bền, hoặc tính năng so với các sản phẩm tương tự trên thị trường.",
+        "**Giải pháp đề xuất:** Tiến hành kiểm tra chất lượng toàn diện trên các sản phẩm hiện có. So sánh sản phẩm với các đối thủ cạnh tranh để xác định điểm yếu.",
+        "**Tham chiếu:** Tham khảo các tiêu chuẩn chất lượng quốc tế (ví dụ: ISO 9001) để đảm bảo sản phẩm đáp ứng các yêu cầu cơ bản.",
+        "**Cải thiện trải nghiệm người dùng (UX):**",
+        "**Nguyên nhân tiềm năng:** Sản phẩm có thể khó sử dụng, giao diện không thân thiện, hoặc thiếu các tính năng quan trọng.",
+        "**Giải pháp đề xuất:** Thực hiện các thử nghiệm người dùng (user testing) để xác định các vấn đề về UX. Thiết kế lại giao diện sản phẩm dựa trên phản hồi của người dùng.",
+        "**Tham chiếu:** Nghiên cứu các nguyên tắc thiết kế UX/UI hiện đại để tạo ra trải nghiệm người dùng tốt hơn.",
+        "**Tối ưu hóa quy trình dịch vụ:**",
+        "**Nguyên nhân tiềm năng:** Có thể có vấn đề trong quá trình đặt hàng, giao hàng, hoặc hỗ trợ khách hàng.",
+        "**Giải pháp đề xuất:** Đánh giá lại toàn bộ quy trình dịch vụ để xác định các điểm nghẽn. Cải thiện thời gian giao hàng, chất lượng đóng gói, và khả năng hỗ trợ khách hàng.",
+        "**Tham chiếu:** Tìm hiểu về các phương pháp quản lý chuỗi cung ứng hiệu quả để tối ưu hóa quy trình dịch vụ.",
+        "**Phân tích dữ liệu và theo dõi phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Thiếu thông tin về cách người dùng sử dụng sản phẩm và những gì họ mong muốn.",
+        "**Giải pháp đề xuất:** Thiết lập hệ thống thu thập và phân tích dữ liệu người dùng. Theo dõi các đánh giá và phản hồi trên các kênh khác nhau (ví dụ: mạng xã hội, diễn đàn).",
+        "**Tham chiếu:** Sử dụng các công cụ phân tích dữ liệu (ví dụ: Google Analytics) để hiểu rõ hơn về hành vi người dùng.",
+        "🚀 Chiến Lược Dài Hạn",
+        "Tập trung vào việc thu thập dữ liệu chi tiết và liên tục từ người dùng để hiểu rõ hơn về các vấn đề của sản phẩm.",
+        "Xây dựng một quy trình phản hồi và cải tiến sản phẩm liên tục dựa trên dữ liệu và phản hồi của người dùng.",
+        "Đầu tư vào nghiên cứu và phát triển để tạo ra các sản phẩm chất lượng cao, đáp ứng được nhu cầu của thị trường."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77157780548"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

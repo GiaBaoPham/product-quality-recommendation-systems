@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+data/
+.data/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+phobert_sentiment_model/
+backend/models/phobert_sentiment_model/

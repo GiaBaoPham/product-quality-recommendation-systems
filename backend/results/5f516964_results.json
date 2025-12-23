@@ -1,0 +1,1275 @@
+{
+  "job_id": "5f516964",
+  "summary": {
+    "total_products": 70,
+    "total_reviews_processed": 72,
+    "original_rows": 2385,
+    "sentiment_distribution": {
+      "positive": 72
+    }
+  },
+  "products": {
+    "22578542": {
+      "product_id": 22578542,
+      "product_name": "t*****4",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "18010085764"
+      ]
+    },
+    "27729049": {
+      "product_id": 27729049,
+      "product_name": "vn2018_68870",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76340849753"
+      ]
+    },
+    "34777389": {
+      "product_id": 34777389,
+      "product_name": "d*****s",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22668243164"
+      ]
+    },
+    "41301470": {
+      "product_id": 41301470,
+      "product_name": "caotrinh205",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "20207620495"
+      ]
+    },
+    "43814976": {
+      "product_id": 43814976,
+      "product_name": "kietttuan",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "24941770347"
+      ]
+    },
+    "50274835": {
+      "product_id": 50274835,
+      "product_name": "a*****u",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68932060073"
+      ]
+    },
+    "51993176": {
+      "product_id": 51993176,
+      "product_name": "1990nqm",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "32424833369"
+      ]
+    },
+    "53606439": {
+      "product_id": 53606439,
+      "product_name": "chiile0902",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "21852028081"
+      ]
+    },
+    "71650815": {
+      "product_id": 71650815,
+      "product_name": "pepsisting",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34381838488"
+      ]
+    },
+    "73146309": {
+      "product_id": 73146309,
+      "product_name": "c*****8",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "36248082216"
+      ]
+    },
+    "74794429": {
+      "product_id": 74794429,
+      "product_name": "thestartatone",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "37587569394"
+      ]
+    },
+    "77035749": {
+      "product_id": 77035749,
+      "product_name": "hoangkhangtram",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22436097325"
+      ]
+    },
+    "79964531": {
+      "product_id": 79964531,
+      "product_name": "k*****1",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17847478938"
+      ]
+    },
+    "82266271": {
+      "product_id": 82266271,
+      "product_name": "nguyen_ngoc_anh_0801",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "32179330432"
+      ]
+    },
+    "93658196": {
+      "product_id": 93658196,
+      "product_name": "auhonab",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "38378539819"
+      ]
+    },
+    "94691826": {
+      "product_id": 94691826,
+      "product_name": "truonghamy19",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "32438576190"
+      ]
+    },
+    "101657680": {
+      "product_id": 101657680,
+      "product_name": "vihang98",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "35697112457"
+      ]
+    },
+    "104845694": {
+      "product_id": 104845694,
+      "product_name": "urmylife99",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17488091056"
+      ]
+    },
+    "107681324": {
+      "product_id": 107681324,
+      "product_name": "ngocpro2312",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "23488420347"
+      ]
+    },
+    "111309280": {
+      "product_id": 111309280,
+      "product_name": "baococ1234",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68930355781"
+      ]
+    },
+    "133748999": {
+      "product_id": 133748999,
+      "product_name": "trunghieu2004sss",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "49834883838"
+      ]
+    },
+    "166631247": {
+      "product_id": 166631247,
+      "product_name": "n*****3",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34372004710"
+      ]
+    },
+    "168364642": {
+      "product_id": 168364642,
+      "product_name": "thanhuy10a7",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "24411290421"
+      ]
+    },
+    "173409601": {
+      "product_id": 173409601,
+      "product_name": "tranthithuthuy.2309",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "48974205376"
+      ]
+    },
+    "178272825": {
+      "product_id": 178272825,
+      "product_name": "nguyennganb2000",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "29293909821"
+      ]
+    },
+    "181736234": {
+      "product_id": 181736234,
+      "product_name": "tranthixuanthu.",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "27246630113"
+      ]
+    },
+    "181870227": {
+      "product_id": 181870227,
+      "product_name": "thanphanminhtri",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66364796884"
+      ]
+    },
+    "201871002": {
+      "product_id": 201871002,
+      "product_name": "nguyenhotrongdai",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77762339317"
+      ]
+    },
+    "208246332": {
+      "product_id": 208246332,
+      "product_name": "pikhenh_2406",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "30856572231"
+      ]
+    },
+    "212503551": {
+      "product_id": 212503551,
+      "product_name": "p*****9",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "30066247696"
+      ]
+    },
+    "237515781": {
+      "product_id": 237515781,
+      "product_name": "n*****9",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31173088686"
+      ]
+    },
+    "239733114": {
+      "product_id": 239733114,
+      "product_name": "t*****a",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68661876686"
+      ]
+    },
+    "240972191": {
+      "product_id": 240972191,
+      "product_name": "h*****4",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77248116480"
+      ]
+    },
+    "250282295": {
+      "product_id": 250282295,
+      "product_name": "vmohsnkxn",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "18201897498"
+      ]
+    },
+    "251034538": {
+      "product_id": 251034538,
+      "product_name": "xuantuoi62",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17728008997"
+      ]
+    },
+    "272819508": {
+      "product_id": 272819508,
+      "product_name": "h*****2",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "65013620086"
+      ]
+    },
+    "293400349": {
+      "product_id": 293400349,
+      "product_name": "n*****q",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "35208985877"
+      ]
+    },
+    "300931827": {
+      "product_id": 300931827,
+      "product_name": "hnhat.huy",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17731085456"
+      ]
+    },
+    "309269298": {
+      "product_id": 309269298,
+      "product_name": "m*****5",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34369729517"
+      ]
+    },
+    "314052460": {
+      "product_id": 314052460,
+      "product_name": "xiicjcjcc",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "38652297334"
+      ]
+    },
+    "356376668": {
+      "product_id": 356376668,
+      "product_name": "t*****9",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "46183863882"
+      ]
+    },
+    "372649614": {
+      "product_id": 372649614,
+      "product_name": "nguyenphu0000000",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66972113359"
+      ]
+    },
+    "373067960": {
+      "product_id": 373067960,
+      "product_name": "anh_huynh123.",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66989205180"
+      ]
+    },
+    "380956529": {
+      "product_id": 380956529,
+      "product_name": "p*****5",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22666185276"
+      ]
+    },
+    "381472787": {
+      "product_id": 381472787,
+      "product_name": "3kiwii",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "20682415811"
+      ]
+    },
+    "410508520": {
+      "product_id": 410508520,
+      "product_name": "xl0ozoozs5",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17278570702"
+      ]
+    },
+    "442901951": {
+      "product_id": 442901951,
+      "product_name": "tai_tran_1304",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "27322201394"
+      ]
+    },
+    "445275660": {
+      "product_id": 445275660,
+      "product_name": "qminh0810",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "69643403293"
+      ]
+    },
+    "458564002": {
+      "product_id": 458564002,
+      "product_name": "thichsansaleee",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17008322409"
+      ]
+    },
+    "476470615": {
+      "product_id": 476470615,
+      "product_name": "giahuy7002",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "48183690037",
+        "48183690037"
+      ]
+    },
+    "491262483": {
+      "product_id": 491262483,
+      "product_name": "phiiphii481211",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "24941734211"
+      ]
+    },
+    "525184702": {
+      "product_id": 525184702,
+      "product_name": "t*****0",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31340821110"
+      ]
+    },
+    "531843592": {
+      "product_id": 531843592,
+      "product_name": "42i_ortrwn",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "32069553831"
+      ]
+    },
+    "533353606": {
+      "product_id": 533353606,
+      "product_name": "788ctl__9q",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "21351035091"
+      ]
+    },
+    "533462768": {
+      "product_id": 533462768,
+      "product_name": "k*****5",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "47395871010"
+      ]
+    },
+    "674856208": {
+      "product_id": 674856208,
+      "product_name": "honguynn086",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22110520251"
+      ]
+    },
+    "701137273": {
+      "product_id": 701137273,
+      "product_name": "tn_m4",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "49838802496"
+      ]
+    },
+    "790066005": {
+      "product_id": 790066005,
+      "product_name": "hoangng418",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "47809143837"
+      ]
+    },
+    "893023048": {
+      "product_id": 893023048,
+      "product_name": "thangdam0308",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "40567900335"
+      ]
+    },
+    "936190289": {
+      "product_id": 936190289,
+      "product_name": "ldngminhhiu",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "19766146220"
+      ]
+    },
+    "974098140": {
+      "product_id": 974098140,
+      "product_name": "iy50990wr4",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22662269113"
+      ]
+    },
+    "977753593": {
+      "product_id": 977753593,
+      "product_name": "hanss_1210",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68665979851"
+      ]
+    },
+    "996679012": {
+      "product_id": 996679012,
+      "product_name": "phanhnw_",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "19913112958"
+      ]
+    },
+    "1021605962": {
+      "product_id": 1021605962,
+      "product_name": "hoinammt150",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31321385391"
+      ]
+    },
+    "1026954226": {
+      "product_id": 1026954226,
+      "product_name": "t_ickbu_1b",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22235865915"
+      ]
+    },
+    "1120393142": {
+      "product_id": 1120393142,
+      "product_name": "sunday1th",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "36685665315"
+      ]
+    },
+    "1198193506": {
+      "product_id": 1198193506,
+      "product_name": "thiinh.1022",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76999477919"
+      ]
+    },
+    "1210054928": {
+      "product_id": 1210054928,
+      "product_name": "ovo0rouyxy",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76348084139",
+        "76348084139"
+      ]
+    },
+    "1238601942": {
+      "product_id": 1238601942,
+      "product_name": "3amrs032fm",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "37034110518"
+      ]
+    },
+    "1501793345": {
+      "product_id": 1501793345,
+      "product_name": "cgiabaro6527ee",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Cải thiện chất lượng sản phẩm tổng thể",
+        "Tăng cường dịch vụ hỗ trợ khách hàng",
+        "Nâng cấp thiết kế và trải nghiệm người dùng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68931866606"
+      ]
+    }
+  }
+}

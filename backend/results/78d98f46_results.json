@@ -1,0 +1,34 @@
+{
+  "job_id": "78d98f46",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Thiếu dữ liệu đánh giá chi tiết để xác định các điểm yếu cụ thể. Cần thu thập thêm phản hồi từ người dùng để có cái nhìn toàn diện hơn.",
+        "Dựa vào đánh giá tích cực duy nhất, có thể sản phẩm đang làm tốt ở một khía cạnh nào đó, nhưng cần xác định rõ hơn để phát huy.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Tăng cường thu thập phản hồi từ người dùng:**"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77000087612"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}
