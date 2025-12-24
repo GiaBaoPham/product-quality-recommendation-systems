@@ -1,0 +1,35 @@
+{
+  "job_id": "6051e2ab",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S": {
+      "product_id": "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S",
+      "product_name": "18613825872",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**[Tên Vấn Đề 1]:** Mô tả ngắn gọn vấn đề || **Giải pháp:** Mô tả chi tiết giải pháp...",
+        "**[Tên Vấn Đề 2]:** Mô tả ngắn gọn vấn đề || **Giải pháp:** Mô tả chi tiết giải pháp...",
+        "**[Tên Vấn Đề 3]:** Mô tả ngắn gọn vấn đề || **Giải pháp:** Mô tả chi tiết giải pháp...",
+        "**[Tên Vấn Đề 4]:** Mô tả ngắn gọn vấn đề || **Giải pháp:** Mô tả chi tiết giải pháp...",
+        "**[Tên Vấn Đề 5]:** Mô tả ngắn gọn vấn đề || **Giải pháp:** Mô tả chi tiết giải pháp..."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "9565931114",
+        "16093809411"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "job_id": "e5c4bc27",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 17,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "negative": 17
+    }
+  },
+  "products": {
+    "4649188271": {
+      "product_id": "4649188271",
+      "product_name": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101",
+      "total_reviews": 17,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "negative": 17
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng vải không đồng nhất:** Khách hàng phàn nàn về việc vải mỏng, có chỉ thừa và dễ bị thủng || **Giải pháp:** Đánh giá lại nguồn cung cấp vải, chuyển sang sử dụng vải dày dặn hơn và kiểm tra chất lượng vải trước khi sản xuất để đảm bảo đồng nhất.\",\n  \"**Kích thước không chính xác:** Nhiều khách hàng cho biết kích thước quần không đúng với bảng size đã công bố || **Giải pháp:** Cần rà soát lại quy trình đo đạc và sản xuất, cập nhật bảng size trên website và cung cấp thông tin chi tiết về kích thước cho từng sản phẩm.\",\n  \"**Chính sách đổi trả không rõ ràng:** Khách hàng cảm thấy bị lừa khi không được đổi trả miễn phí như quảng cáo || **Giải pháp:** Cần làm rõ chính sách đổi trả trên website, đảm bảo rằng khách hàng hiểu rõ quyền lợi của mình và thực hiện chính sách đổi trả một cách minh bạch.\",\n  \"**Dịch vụ khách hàng kém:** Khách hàng không hài lòng với sự tư vấn và hỗ trợ từ shop || **Giải pháp:** Đào tạo lại đội ngũ nhân viên tư vấn, đảm bảo họ có kiến thức đầy đủ về sản phẩm và có khả năng hỗ trợ khách hàng một cách tận tình và chuyên nghiệp.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc giao hàng chậm trễ || **Giải pháp:** Cải thiện quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín hơn và theo dõi đơn hàng để đảm bảo giao hàng đúng hẹn.\"\n][\n  \"**Chất lượng vải không đồng nhất:** Khách hàng phàn nàn về việc vải mỏng, có chỉ thừa và dễ bị thủng || **Giải pháp:** Đánh giá lại nguồn cung cấp vải, chuyển sang sử dụng vải dày dặn hơn và kiểm tra chất lượng vải trước khi sản xuất để đảm bảo đồng nhất.\",\n  \"**Kích thước không chính xác:** Nhiều khách hàng cho biết kích thước quần không đúng với bảng size đã công bố || **Giải pháp:** Cần rà soát lại quy trình đo đạc và sản xuất, cập nhật bảng size trên website và cung cấp thông tin chi tiết về kích thước cho từng sản phẩm.\",\n  \"**Chính sách đổi trả không rõ ràng:** Khách hàng cảm thấy bị lừa khi không được đổi trả miễn phí như quảng cáo || **Giải pháp:** Cần làm rõ chính sách đổi trả trên website, đảm bảo rằng khách hàng hiểu rõ quyền lợi của mình và thực hiện chính sách đổi trả một cách minh bạch.\",\n  \"**Dịch vụ khách hàng kém:** Khách hàng không hài lòng với sự tư vấn và hỗ trợ từ shop || **Giải pháp:** Đào tạo lại đội ngũ nhân viên tư vấn, đảm bảo họ có kiến thức đầy đủ về sản phẩm và có khả năng hỗ trợ khách hàng một cách tận tình và chuyên nghiệp.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc giao hàng chậm trễ || **Giải pháp:** Cải thiện quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín hơn và theo dõi đơn hàng để đảm bảo giao hàng đúng hẹn.\"\n]"
+      ],
+      "sample_negative_comments": [
+        "Màu sắc:đen\n\nshop làm ăn chán, tư vấn sai cho mình còn bắt chịu tiền ship đổi trả, mình cảm thấy không hài lòng.",
+        "Quảng cáo thì bảo đổi trả miễn phí, mà tư vấn size rộng quá giờ muốn đổi thì ko cho bắt trả hàng rồi đặt đơn mới, buôn bán mà lừa lọc ko nói rõ ban đầu, mua quần áo online sợ ko vừa nên mới chọn những shop có đổi trả mà giờ ko cho đổi làm mất mã giảm giá của khách hàng. \nGiao cái quần đã rộng lại còn cắt lỗ cài cúc sẵn như kiểu quần của khách nào mặc ko ưng trả lại xong gửi đi bán, lần đầu mua hàng của shop này quá tệ",
+        "Trước mua áo bị lỗi lần này mua lại quần thất vọng hoàn toàn luôn. Chất vải mỏng size quần không đúng với I thông số mà bạn đã cho mình mua quần cho người cao một mét 75 đến 80 nặng 75 kg mà chiếc quần này chỉ 11,6 đến 6 mét 65 là vừa. Chắc chắn một điều không bao giờ mình đặt quần áo trên mạng nữa"
+      ],
+      "sample_positive_comments": [],
+      "sample_neutral_comments": []
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "job_id": "8e5f8f56",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S": {
+      "product_id": "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S",
+      "product_name": "18613825872",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "Khuyến nghị 1: Nâng cao chất lượng đường may và độ bền sản phẩm:",
+        "Giải pháp đề xuất: Chuyển sang sử dụng chỉ polyester cường lực cao, điều chỉnh mật độ mũi chỉ phù hợp với loại vải, gia cố đường may ở các vị trí chịu lực (như nách, đáy quần), và tăng cường kiểm tra KCS để phát hiện lỗi trước khi xuất xưởng.",
+        "Khuyến nghị 2: Tối ưu hóa trải nghiệm đóng gói và vận chuyển:",
+        "Giải pháp đề xuất: Thay thế túi nilon mỏng bằng hộp carton hoặc túi zip dày dặn hơn để giữ form sản phẩm. Sử dụng thêm giấy gói hoặc xốp để bảo vệ sản phẩm khỏi va đập. Cân nhắc hút chân không (vacuum pack) cho các sản phẩm dễ nhăn.",
+        "Khuyến nghị 3: Cải thiện tính nhất quán về kích thước (Sizing):",
+        "Giải pháp đề xuất: Đo đạc lại kích thước sản phẩm một cách cẩn thận và cập nhật bảng size chart chi tiết trên website. Cân nhắc điều chỉnh form dáng sản phẩm để phù hợp hơn với vóc dáng người Việt Nam.",
+        "Khuyến nghị 4: Tăng cường trải nghiệm khách hàng (Customer Experience):",
+        "Giải pháp đề xuất: Gửi email hoặc tin nhắn cảm ơn sau khi khách hàng nhận được sản phẩm. Khuyến khích khách hàng để lại đánh giá và phản hồi. Tạo chương trình khách hàng thân thiết để tăng tính gắn bó.",
+        "Khuyến nghị 5: Đầu tư vào hình ảnh và truyền thông sản phẩm:",
+        "Khuyến nghị 1: Nâng cao chất lượng đường may và độ bền sản phẩm:"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "9565931114",
+        "16093809411"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

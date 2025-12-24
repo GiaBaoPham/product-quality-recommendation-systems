@@ -1,0 +1,53 @@
+{
+  "job_id": "b2b1099d",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 20,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 11,
+      "negative": 5,
+      "neutral": 4
+    }
+  },
+  "products": {
+    "4649188271": {
+      "product_id": "4649188271",
+      "product_name": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101",
+      "total_reviews": 20,
+      "avg_rating": 3.0,
+      "sentiment_distribution": {
+        "positive": 11,
+        "negative": 5,
+        "neutral": 4
+      },
+      "recommendations": [
+        "**Kích thước không đồng nhất:** Khách hàng phàn nàn về việc kích thước quần không chính xác, một số sản phẩm nhỏ hơn hoặc lớn hơn so với kích thước đã đặt || **Giải pháp:** Thiết lập quy trình kiểm tra kích thước nghiêm ngặt trước khi xuất hàng, đồng thời cập nhật bảng size chart để khách hàng có thể tham khảo chính xác hơn.",
+        "**Thời gian giao hàng lâu:** Khách hàng không hài lòng với thời gian giao hàng kéo dài, gây khó chịu cho trải nghiệm mua sắm || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển nhanh hơn và cung cấp thông tin theo dõi đơn hàng rõ ràng hơn cho khách hàng.",
+        "**Chất lượng vải không đạt yêu cầu:** Khách hàng cho rằng chất liệu vải không tốt, dễ xù lông và không đứng dáng || **Giải pháp:** Nghiên cứu và lựa chọn chất liệu vải cao cấp hơn, có khả năng chống xù lông và giữ dáng tốt hơn, đồng thời cung cấp thông tin chi tiết về chất liệu trên website.",
+        "**Đường may kém chất lượng:** Khách hàng phàn nàn về việc đường may không chắc chắn, có chỉ thừa và bung chỉ || **Giải pháp:** Tăng cường kiểm tra chất lượng trong quy trình sản xuất, sử dụng chỉ may chất lượng cao hơn và đào tạo công nhân về kỹ thuật may để đảm bảo sản phẩm hoàn thiện.",
+        "**Chế độ đổi trả không hiệu quả:** Khách hàng cảm thấy quy trình đổi trả lâu và không thuận tiện || **Giải pháp:** Cải thiện quy trình đổi trả bằng cách rút ngắn thời gian xử lý và cung cấp hướng dẫn rõ ràng hơn cho khách hàng về cách thực hiện đổi trả, đồng thời xem xét việc cung cấp dịch vụ đổi trả miễn phí trong một khoảng thời gian nhất định.",
+        "**Kích thước không đồng nhất:** Khách hàng phàn nàn về việc kích thước quần không chính xác, một số sản phẩm nhỏ hơn hoặc lớn hơn so với kích thước đã đặt || **Giải pháp:** Thiết lập quy trình kiểm tra kích thước nghiêm ngặt trước khi xuất hàng, đồng thời cập nhật bảng size chart để khách hàng có thể tham khảo chính xác hơn.",
+        "**Thời gian giao hàng lâu:** Khách hàng không hài lòng với thời gian giao hàng kéo dài, gây khó chịu cho trải nghiệm mua sắm || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển nhanh hơn và cung cấp thông tin theo dõi đơn hàng rõ ràng hơn cho khách hàng.",
+        "**Chất lượng vải không đạt yêu cầu:** Khách hàng cho rằng chất liệu vải không tốt, dễ xù lông và không đứng dáng || **Giải pháp:** Nghiên cứu và lựa chọn chất liệu vải cao cấp hơn, có khả năng chống xù lông và giữ dáng tốt hơn, đồng thời cung cấp thông tin chi tiết về chất liệu trên website.",
+        "**Đường may kém chất lượng:** Khách hàng phàn nàn về việc đường may không chắc chắn, có chỉ thừa và bung chỉ || **Giải pháp:** Tăng cường kiểm tra chất lượng trong quy trình sản xuất, sử dụng chỉ may chất lượng cao hơn và đào tạo công nhân về kỹ thuật may để đảm bảo sản phẩm hoàn thiện.",
+        "**Chế độ đổi trả không hiệu quả:** Khách hàng cảm thấy quy trình đổi trả lâu và không thuận tiện || **Giải pháp:** Cải thiện quy trình đổi trả bằng cách rút ngắn thời gian xử lý và cung cấp hướng dẫn rõ ràng hơn cho khách hàng về cách thực hiện đổi trả, đồng thời xem xét việc cung cấp dịch vụ đổi trả miễn phí trong một khoảng thời gian nhất định."
+      ],
+      "sample_negative_comments": [
+        "Mua 2 quần size 29 giao 1 cái thì đúng size 1 cái thì nhỏ xíu như em bé thất vọng",
+        "Dài quá, còn eo vừa, mình cao 1m7 nặng 64kg mà mặc size 30 dài dư cả khúc. Nếu muốn mặc vừa chắc phải xuống 29, ship lâu quá, đặt mà cả tuần mới giao tới, rõ chán",
+        "Shop gửi mình sp bị trả lại, chỗ cài cúc đã bị cắt + bẩn"
+      ],
+      "sample_positive_comments": [
+        "Vải như vải học sinh. Xấu. Không hài lòng. Chế độ đổi trả cũng lâu.",
+        "Quần rộng \nM62 53kg mặc size 27 rộng như quần bố á",
+        "Quần tương đối ổn, đường may đẹp, chỉ có khuy quần chưa được, cắt khuy bị bung chỉ"
+      ],
+      "sample_neutral_comments": [
+        "Quần khá nhỏ\nMn nên tăng lên 1-2 size",
+        "Đúng với mô tả:7/10\nMàu sắc:đen\n\nVải ko đúng mô tả \nRộng",
+        "Mình m7 nặng 50kg đặt theo size shop hướng dẫn nhưng về bận thì quá to"
+      ]
+    }
+  }
+}

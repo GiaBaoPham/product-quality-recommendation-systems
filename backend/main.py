@@ -100,8 +100,10 @@ class ColumnMapper:
     
     # FIX: Blacklist để tránh nhầm với user columns
     BLACKLIST_PATTERNS = {
-        'product_id': ['user', 'shop', 'seller', 'customer', 'buyer'],
-        'product_name': ['user', 'shop', 'seller', 'customer', 'buyer']
+        'product_id': ['user', 'shop', 'seller', 'customer', 'buyer', 'name', 'title', 'url', 'image', 'bought', 'products', 'variant'],
+        'product_name': ['user', 'shop', 'seller', 'customer', 'buyer', 'id', 'code', 'url', 'image', 'brand'],
+        'comment': ['id', 'date', 'time', 'count', 'image', 'video', 'url', 'media'],
+        'rating': ['detail', 'count', 'max']
     }
     
     @staticmethod
@@ -126,11 +128,25 @@ class ColumnMapper:
         normalized_col = cls.normalize_column_name(column).lower()
         blacklist = cls.BLACKLIST_PATTERNS[target_field]
         
+        # Check standard normalized string
         for word in blacklist:
             if word in normalized_col:
+                # Exception: 'product_id' contains 'id', but blacklist has 'id' only for 'product_name'?
+                # Need to be careful.
+                # If target is product_name, and col is Product Id -> norm: productid. blacklist: id. Match! -> Reject. Correct.
                 logger.info(f"   ⛔ '{column}' rejected for '{target_field}' (contains blacklisted word: '{word}')")
                 return True
-        
+                
+        # Double check raw column for specific words like "Bought Products"
+        column_lower = column.lower()
+        if target_field == 'product_id' and 'bought' in column_lower:
+             logger.info(f"   ⛔ '{column}' rejected for '{target_field}' (contains 'bought')")
+             return True
+             
+        if target_field == 'comment' and 'id' in column_lower:
+             logger.info(f"   ⛔ '{column}' rejected for '{target_field}' (contains 'id')")
+             return True
+
         return False
     
     @classmethod
@@ -381,16 +397,50 @@ def process_pipeline(job_id: str, csv_path: Path):
         jobs[job_id]["current_step"] = "Step 1: Cleaning data..."
         jobs[job_id]["progress"]["step1_clean"] = "running"
         
-        df = pd.read_csv(csv_path)
+        # Read with explicit dtypes to prevent float conversion of IDs
+        df = pd.read_csv(csv_path, dtype={
+            'product_id': str,
+            'product_name': str,
+            'comment': str
+        })
         logger.info(f"📊 Loaded {len(df)} rows")
         
         required_cols = ['comment', 'rating', 'product_id', 'product_name']
+        # Ensure all required columns exist (padding if missing, though mapping should cover it)
+        for col in required_cols:
+            if col not in df.columns:
+                df[col] = ''
+                
         df = df[required_cols]
-        df_clean = df.dropna(subset=['comment', 'product_id', 'product_name'])
+        df_clean = df.dropna(subset=['comment', 'product_id'])
+        
+        # Debugging: Log unique IDs before normalization
+        unique_ids_raw = df_clean['product_id'].unique().tolist()
+        logger.info(f"🐛 Raw Unique IDs found ({len(unique_ids_raw)}): {unique_ids_raw[:20]}")
+
         df_clean['comment'] = df_clean['comment'].astype(str).str.strip()
         df_clean = df_clean[df_clean['comment'].str.len() > 5]
         df_clean['rating'] = pd.to_numeric(df_clean['rating'], errors='coerce')
+        # Fill missing ratings with 0 or drop? User fixed rating sentiment logic relies on it.
+        # Dropping is safer for now.
         df_clean = df_clean.dropna(subset=['rating'])
+        
+        # FIX: Normalize product_id for consistent grouping (lowercase + strip)
+        # We store original name for display, but use normalized ID for grouping
+        # Handle float strings like "123.0" -> "123" by removing .0 suffix if present
+        # Also remove potential scientific notation if persistent
+        def clean_id(val):
+            s = str(val).strip().lower()
+            # Remove .0
+            if s.endswith('.0'):
+                s = s[:-2]
+            return s
+
+        df_clean['product_id_norm'] = df_clean['product_id'].apply(clean_id)
+        
+        # Debugging: Log unique IDs after normalization
+        unique_ids_norm = df_clean['product_id_norm'].unique().tolist()
+        logger.info(f"🐛 Normalized Unique IDs ({len(unique_ids_norm)}): {unique_ids_norm[:20]}")
         
         rows_after_clean = len(df_clean)
         logger.info(f"✅ Step 1 done: {rows_after_clean} rows after cleaning")
@@ -409,12 +459,25 @@ def process_pipeline(job_id: str, csv_path: Path):
         jobs[job_id]["progress"]["step2_filter"] = "completed"
         jobs[job_id]["rows_after_filter"] = rows_after_filter
         
-        # STEP 3: Sentiment Analysis
-        jobs[job_id]["current_step"] = "Step 3: Analyzing sentiment (PhoBERT)..."
+        # STEP 3: Sentiment Analysis with Hybrid Logic (Rating + AI)
+        jobs[job_id]["current_step"] = "Step 3: Analyzing sentiment (Hybrid: Rating + AI)..."
         jobs[job_id]["progress"]["step3_sentiment"] = "running"
         
+        # 3.1: Run AI Model first
         sentiments = sentiment_analyzer.predict_batch(df_filtered['comment'].tolist())
-        df_filtered['sentiment'] = sentiments
+        df_filtered['ai_sentiment'] = sentiments
+        
+        # 3.2: Apply Hybrid Logic (Rating Override)
+        def apply_hybrid_sentiment(row):
+            rating = float(row['rating'])
+            if rating >= 4:
+                return 'positive'
+            elif rating <= 2:
+                return 'negative'
+            else:
+                return row['ai_sentiment'] # Trust AI for 3 stars or middle ground
+                
+        df_filtered['sentiment'] = df_filtered.apply(apply_hybrid_sentiment, axis=1)
         
         sentiment_counts = df_filtered['sentiment'].value_counts().to_dict()
         logger.info(f"✅ Step 3 done: {sentiment_counts}")
@@ -426,7 +489,8 @@ def process_pipeline(job_id: str, csv_path: Path):
         jobs[job_id]["progress"]["step4_recommend"] = "running"
         
         recommendations = {}
-        products = df_filtered.groupby('product_id')
+        # Group by normalized ID
+        products = df_filtered.groupby('product_id_norm')
         
         for product_id, group in products:
             product_name = group['product_name'].iloc[0]

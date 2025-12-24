@@ -1,0 +1,41 @@
+{
+  "job_id": "585a86c2",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 19,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 19
+    }
+  },
+  "products": {
+    "4649188271": {
+      "product_id": "4649188271",
+      "product_name": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101",
+      "total_reviews": 19,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 19
+      },
+      "recommendations": [
+        "**Chất liệu vải cần cải thiện:** Mặc dù khách hàng khen chất liệu vải dày dặn và thoáng mát, nhưng có thể một số người tiêu dùng vẫn mong muốn có thêm lựa chọn về chất liệu nhẹ hơn cho mùa hè || **Giải pháp:** Nghiên cứu và phát triển thêm các loại vải mới như vải cotton nhẹ hoặc vải tổng hợp có khả năng thoáng khí tốt hơn, đồng thời duy trì độ bền và tính co giãn của sản phẩm.",
+        "**Đa dạng màu sắc:** Hiện tại sản phẩm chỉ có màu đen và ghi, có thể hạn chế sự lựa chọn của khách hàng || **Giải pháp:** Mở rộng bảng màu sắc cho sản phẩm, bao gồm các màu sắc thời trang khác như xanh navy, nâu hoặc các màu pastel, để thu hút nhiều đối tượng khách hàng hơn.",
+        "**Quy trình giao hàng:** Mặc dù khách hàng hài lòng với tốc độ giao hàng, nhưng có thể cải thiện hơn nữa để đảm bảo tất cả đơn hàng đều được giao đúng hẹn || **Giải pháp:** Tăng cường hợp tác với các đơn vị vận chuyển và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể theo dõi tình trạng giao hàng một cách dễ dàng và chính xác.",
+        "**Chính sách đổi trả:** Một số khách hàng có thể lo ngại về việc đổi trả sản phẩm nếu không vừa ý || **Giải pháp:** Cải thiện chính sách đổi trả bằng cách cung cấp thời gian đổi trả linh hoạt hơn và hướng dẫn rõ ràng về quy trình đổi trả, giúp khách hàng cảm thấy yên tâm hơn khi mua sắm.",
+        "**Quảng bá sản phẩm:** Mặc dù sản phẩm nhận được nhiều đánh giá tích cực, nhưng có thể cần tăng cường quảng bá để thu hút thêm khách hàng mới || **Giải pháp:** Sử dụng các kênh truyền thông xã hội và hợp tác với các influencer trong lĩnh vực thời trang để giới thiệu sản phẩm, đồng thời tổ chức các chương trình khuyến mãi hấp dẫn để thu hút sự chú ý của khách hàng.",
+        "**Chất liệu vải cần cải thiện:** Mặc dù khách hàng khen chất liệu vải dày dặn và thoáng mát, nhưng có thể một số người tiêu dùng vẫn mong muốn có thêm lựa chọn về chất liệu nhẹ hơn cho mùa hè || **Giải pháp:** Nghiên cứu và phát triển thêm các loại vải mới như vải cotton nhẹ hoặc vải tổng hợp có khả năng thoáng khí tốt hơn, đồng thời duy trì độ bền và tính co giãn của sản phẩm.",
+        "**Đa dạng màu sắc:** Hiện tại sản phẩm chỉ có màu đen và ghi, có thể hạn chế sự lựa chọn của khách hàng || **Giải pháp:** Mở rộng bảng màu sắc cho sản phẩm, bao gồm các màu sắc thời trang khác như xanh navy, nâu hoặc các màu pastel, để thu hút nhiều đối tượng khách hàng hơn.",
+        "**Quy trình giao hàng:** Mặc dù khách hàng hài lòng với tốc độ giao hàng, nhưng có thể cải thiện hơn nữa để đảm bảo tất cả đơn hàng đều được giao đúng hẹn || **Giải pháp:** Tăng cường hợp tác với các đơn vị vận chuyển và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể theo dõi tình trạng giao hàng một cách dễ dàng và chính xác.",
+        "**Chính sách đổi trả:** Một số khách hàng có thể lo ngại về việc đổi trả sản phẩm nếu không vừa ý || **Giải pháp:** Cải thiện chính sách đổi trả bằng cách cung cấp thời gian đổi trả linh hoạt hơn và hướng dẫn rõ ràng về quy trình đổi trả, giúp khách hàng cảm thấy yên tâm hơn khi mua sắm.",
+        "**Quảng bá sản phẩm:** Mặc dù sản phẩm nhận được nhiều đánh giá tích cực, nhưng có thể cần tăng cường quảng bá để thu hút thêm khách hàng mới || **Giải pháp:** Sử dụng các kênh truyền thông xã hội và hợp tác với các influencer trong lĩnh vực thời trang để giới thiệu sản phẩm, đồng thời tổ chức các chương trình khuyến mãi hấp dẫn để thu hút sự chú ý của khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "Lần thứ 3 mua lại quần ở shop. Mua lần nào ưng lần đó. Chất vải quá đẹp, dày dặn, form khá ok. Với mức giá này thì k có gì phải chê.",
+        "Quần đẹp quá , chất liệu quần mặc rất dễ chịu rộng rãi thoáng mát co dãn mặc phải nói là ưng lắm luôn phải công nhận là quá tuyệ vời hihii",
+        "Quần rất đẹp nên mua nhé mn. Chất vải đẹp, form dáng đẹp, đúng size. Shop tư vấn rất nhiệt tình mà ship cũng nhanh nữa. Lần sau sẽ ủng hộ tiếp"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

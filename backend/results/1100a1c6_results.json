@@ -1,0 +1,496 @@
+{
+  "job_id": "1100a1c6",
+  "summary": {
+    "total_products": 28,
+    "total_reviews_processed": 39,
+    "original_rows": 1317,
+    "sentiment_distribution": {
+      "positive": 39
+    }
+  },
+  "products": {
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Kaki nhạt,L": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Kaki nhạt,L",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc kiểm tra nguyên liệu đầu vào và sản phẩm cuối cùng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng dựa trên những ý kiến này.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận sản phẩm chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển đáng tin cậy hơn để đảm bảo thời gian giao hàng nhanh chóng và chính xác.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi quyết định mua || **Giải pháp:** Cung cấp thông tin chi tiết hơn trên trang sản phẩm, bao gồm video hướng dẫn sử dụng, hình ảnh rõ nét và bảng thông số kỹ thuật đầy đủ.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Một số khách hàng không hài lòng với sự hỗ trợ từ dịch vụ khách hàng || **Giải pháp:** Đào tạo nhân viên dịch vụ khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập hệ thống phản hồi để cải thiện dịch vụ dựa trên ý kiến của khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc kiểm tra nguyên liệu đầu vào và sản phẩm cuối cùng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng dựa trên những ý kiến này.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận sản phẩm chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển đáng tin cậy hơn để đảm bảo thời gian giao hàng nhanh chóng và chính xác.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi quyết định mua || **Giải pháp:** Cung cấp thông tin chi tiết hơn trên trang sản phẩm, bao gồm video hướng dẫn sử dụng, hình ảnh rõ nét và bảng thông số kỹ thuật đầy đủ.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Một số khách hàng không hài lòng với sự hỗ trợ từ dịch vụ khách hàng || **Giải pháp:** Đào tạo nhân viên dịch vụ khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập hệ thống phản hồi để cải thiện dịch vụ dựa trên ý kiến của khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "32178589688"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Kem,XS": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Kem,XS",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm soát chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá định kỳ từ các nhà cung cấp để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn chất lượng cao nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra các hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng phàn nàn về việc không có đủ thông tin chi tiết về sản phẩm trên trang web || **Giải pháp:** Cập nhật nội dung mô tả sản phẩm, bao gồm thông số kỹ thuật, hướng dẫn sử dụng và video hướng dẫn, để khách hàng có thể dễ dàng hiểu rõ hơn về sản phẩm trước khi mua.\",\n  \"**Thời gian giao hàng lâu:** Một số khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và thiết lập các kho hàng gần khu vực khách hàng để rút ngắn thời gian giao hàng.\",\n  \"**Dịch vụ chăm sóc khách hàng chưa tốt:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ khi cần thiết || **Giải pháp:** Đào tạo nhân viên chăm sóc khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập các kênh hỗ trợ trực tuyến như chat trực tiếp và hệ thống ticket để khách hàng có thể dễ dàng tiếp cận dịch vụ hỗ trợ.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm soát chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá định kỳ từ các nhà cung cấp để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn chất lượng cao nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra các hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng phàn nàn về việc không có đủ thông tin chi tiết về sản phẩm trên trang web || **Giải pháp:** Cập nhật nội dung mô tả sản phẩm, bao gồm thông số kỹ thuật, hướng dẫn sử dụng và video hướng dẫn, để khách hàng có thể dễ dàng hiểu rõ hơn về sản phẩm trước khi mua.\",\n  \"**Thời gian giao hàng lâu:** Một số khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và thiết lập các kho hàng gần khu vực khách hàng để rút ngắn thời gian giao hàng.\",\n  \"**Dịch vụ chăm sóc khách hàng chưa tốt:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ khi cần thiết || **Giải pháp:** Đào tạo nhân viên chăm sóc khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập các kênh hỗ trợ trực tuyến như chat trực tiếp và hệ thống ticket để khách hàng có thể dễ dàng tiếp cận dịch vụ hỗ trợ.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34383647422"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Nâu Cafe,M Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Kem,M Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M Premium": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Nâu Cafe,M Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Kem,M Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M Premium",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá chất lượng từ nhà cung cấp để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận sản phẩm chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đối tác vận chuyển đáng tin cậy và cải thiện hệ thống theo dõi đơn hàng để khách hàng có thể theo dõi trạng thái giao hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Một số khách hàng cảm thấy thông tin về sản phẩm không đầy đủ hoặc không rõ ràng || **Giải pháp:** Cập nhật và mở rộng mô tả sản phẩm trên trang web, bao gồm thông số kỹ thuật chi tiết, hình ảnh chất lượng cao và video hướng dẫn sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng có thể cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Thực hiện phân tích thị trường để điều chỉnh giá cả, có thể xem xét các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá chất lượng từ nhà cung cấp để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận sản phẩm chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đối tác vận chuyển đáng tin cậy và cải thiện hệ thống theo dõi đơn hàng để khách hàng có thể theo dõi trạng thái giao hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Một số khách hàng cảm thấy thông tin về sản phẩm không đầy đủ hoặc không rõ ràng || **Giải pháp:** Cập nhật và mở rộng mô tả sản phẩm trên trang web, bao gồm thông số kỹ thuật chi tiết, hình ảnh chất lượng cao và video hướng dẫn sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng có thể cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Thực hiện phân tích thị trường để điều chỉnh giá cả, có thể xem xét các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31233465380"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Nâu Cafe,XL Premium": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Nâu Cafe,XL Premium",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng tốt:** Khách hàng gặp khó khăn trong việc liên hệ và nhận phản hồi từ dịch vụ hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, mở rộng giờ làm việc và cung cấp nhiều kênh liên lạc như chat trực tuyến, email và điện thoại.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến giao diện, đồng thời thử nghiệm A/B để tìm ra thiết kế tối ưu nhất.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng không như mong đợi || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cung cấp thông tin theo dõi đơn hàng để khách hàng có thể nắm bắt tình trạng giao hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng tốt:** Khách hàng gặp khó khăn trong việc liên hệ và nhận phản hồi từ dịch vụ hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, mở rộng giờ làm việc và cung cấp nhiều kênh liên lạc như chat trực tuyến, email và điện thoại.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến giao diện, đồng thời thử nghiệm A/B để tìm ra thiết kế tối ưu nhất.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng không như mong đợi || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cung cấp thông tin theo dõi đơn hàng để khách hàng có thể nắm bắt tình trạng giao hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "36696798117"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,M": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải thiện thiết kế, đồng thời tổ chức các buổi thử nghiệm người dùng để tối ưu hóa trải nghiệm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng phàn nàn về việc không có đủ thông tin hướng dẫn sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết hơn, bao gồm video hướng dẫn và FAQ trên trang web, để người dùng dễ dàng tiếp cận thông tin cần thiết.\",\n  \"**Thời gian giao hàng lâu:** Một số khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics và xem xét hợp tác với các đơn vị vận chuyển nhanh hơn, đồng thời cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng cảm thấy dịch vụ hỗ trợ chưa nhanh chóng và hiệu quả || **Giải pháp:** Đào tạo nhân viên dịch vụ khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập hệ thống phản hồi để cải thiện dịch vụ liên tục.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải thiện thiết kế, đồng thời tổ chức các buổi thử nghiệm người dùng để tối ưu hóa trải nghiệm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng phàn nàn về việc không có đủ thông tin hướng dẫn sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết hơn, bao gồm video hướng dẫn và FAQ trên trang web, để người dùng dễ dàng tiếp cận thông tin cần thiết.\",\n  \"**Thời gian giao hàng lâu:** Một số khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics và xem xét hợp tác với các đơn vị vận chuyển nhanh hơn, đồng thời cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng cảm thấy dịch vụ hỗ trợ chưa nhanh chóng và hiệu quả || **Giải pháp:** Đào tạo nhân viên dịch vụ khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập hệ thống phản hồi để cải thiện dịch vụ liên tục.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "70306200347"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,M Premium": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,M Premium",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc áp dụng tiêu chuẩn ISO 9001 và thực hiện kiểm tra ngẫu nhiên trong quá trình sản xuất để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn chất lượng cao.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu hướng dẫn chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo sản phẩm để người dùng dễ dàng tiếp cận.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng không hài lòng với thời gian phản hồi từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, thiết lập hệ thống phản hồi tự động và đảm bảo thời gian phản hồi không quá 24 giờ, đồng thời đào tạo nhân viên để nâng cao kỹ năng giao tiếp và giải quyết vấn đề.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải thiện giao diện sản phẩm, đồng thời áp dụng nguyên tắc thiết kế UX/UI hiện đại để tạo ra trải nghiệm người dùng tốt hơn.\",\n  \"**Giá cả chưa hợp lý:** Khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét giảm giá cho các sản phẩm bán chạy hoặc cung cấp các gói khuyến mãi để tăng giá trị cảm nhận của khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc áp dụng tiêu chuẩn ISO 9001 và thực hiện kiểm tra ngẫu nhiên trong quá trình sản xuất để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn chất lượng cao.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu hướng dẫn chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo sản phẩm để người dùng dễ dàng tiếp cận.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng không hài lòng với thời gian phản hồi từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, thiết lập hệ thống phản hồi tự động và đảm bảo thời gian phản hồi không quá 24 giờ, đồng thời đào tạo nhân viên để nâng cao kỹ năng giao tiếp và giải quyết vấn đề.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải thiện giao diện sản phẩm, đồng thời áp dụng nguyên tắc thiết kế UX/UI hiện đại để tạo ra trải nghiệm người dùng tốt hơn.\",\n  \"**Giá cả chưa hợp lý:** Khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét giảm giá cho các sản phẩm bán chạy hoặc cung cấp các gói khuyến mãi để tăng giá trị cảm nhận của khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "64112893483"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,S": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến thiết kế sản phẩm theo hướng đơn giản hóa, đồng thời cung cấp hướng dẫn sử dụng rõ ràng hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và cải thiện hệ thống quản lý kho để đảm bảo hàng hóa được xử lý nhanh chóng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi mua || **Giải pháp:** Cung cấp thông tin chi tiết hơn trên trang sản phẩm, bao gồm video hướng dẫn, hình ảnh chất lượng cao và mô tả rõ ràng về tính năng và lợi ích của sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa tốt:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ || **Giải pháp:** Đào tạo nhân viên dịch vụ khách hàng để nâng cao kỹ năng giao tiếp và phản hồi nhanh chóng, đồng thời thiết lập hệ thống hỗ trợ trực tuyến 24/7 để đáp ứng nhu cầu của khách hàng kịp thời.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến thiết kế sản phẩm theo hướng đơn giản hóa, đồng thời cung cấp hướng dẫn sử dụng rõ ràng hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và cải thiện hệ thống quản lý kho để đảm bảo hàng hóa được xử lý nhanh chóng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi mua || **Giải pháp:** Cung cấp thông tin chi tiết hơn trên trang sản phẩm, bao gồm video hướng dẫn, hình ảnh chất lượng cao và mô tả rõ ràng về tính năng và lợi ích của sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa tốt:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ || **Giải pháp:** Đào tạo nhân viên dịch vụ khách hàng để nâng cao kỹ năng giao tiếp và phản hồi nhanh chóng, đồng thời thiết lập hệ thống hỗ trợ trực tuyến 24/7 để đáp ứng nhu cầu của khách hàng kịp thời.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "30923324544"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh lá đậm,M": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh lá đậm,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm soát chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá chất lượng từ nhà cung cấp để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn cao nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể là video hoặc tài liệu PDF, và đảm bảo rằng chúng được đính kèm cùng sản phẩm hoặc có thể tải xuống từ trang web.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, thiết lập hệ thống phản hồi tự động và đảm bảo rằng mọi yêu cầu đều được xử lý trong vòng 24 giờ.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không trực quan || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng dựa trên phản hồi thực tế.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả cho phù hợp, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới mà vẫn đảm bảo lợi nhuận.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm soát chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá chất lượng từ nhà cung cấp để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn cao nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể là video hoặc tài liệu PDF, và đảm bảo rằng chúng được đính kèm cùng sản phẩm hoặc có thể tải xuống từ trang web.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, thiết lập hệ thống phản hồi tự động và đảm bảo rằng mọi yêu cầu đều được xử lý trong vòng 24 giờ.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không trực quan || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng dựa trên phản hồi thực tế.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả cho phù hợp, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới mà vẫn đảm bảo lợi nhuận.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31093382470"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,L Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M Premium": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,L Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M Premium",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, đồng thời áp dụng công nghệ tự động hóa để giảm thiểu sai sót do con người.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể là video hướng dẫn trên trang web hoặc QR code trên bao bì sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng không đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đồng thời thử nghiệm với các mẫu thiết kế mới trước khi sản xuất hàng loạt.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, đồng thời áp dụng công nghệ tự động hóa để giảm thiểu sai sót do con người.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể là video hướng dẫn trên trang web hoặc QR code trên bao bì sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng không đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đồng thời thử nghiệm với các mẫu thiết kế mới trước khi sản xuất hàng loạt.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "35866341609"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,M": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,M",
+      "product_name": "19787998337",
+      "total_reviews": 2,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**Chất lượng sản phẩm không đồng nhất:** Một số khách hàng cảm thấy sản phẩm không đạt tiêu chuẩn như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc kiểm tra ngẫu nhiên sản phẩm trước khi xuất xưởng.",
+        "**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng gặp khó khăn trong việc sử dụng sản phẩm do thiếu hướng dẫn chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.",
+        "**Thời gian giao hàng lâu:** Một số khách hàng phàn nàn về thời gian giao hàng không đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển đáng tin cậy hơn, đồng thời cung cấp thông tin theo dõi đơn hàng cho khách hàng.",
+        "**Thiếu tính năng tùy chỉnh:** Khách hàng mong muốn có thêm tùy chọn cá nhân hóa sản phẩm || **Giải pháp:** Nghiên cứu và phát triển các tùy chọn tùy chỉnh cho sản phẩm, cho phép khách hàng chọn màu sắc, kích thước hoặc các tính năng khác theo sở thích cá nhân.",
+        "**Giá cả chưa hợp lý:** Một số khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Thực hiện khảo sát thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "30857783818",
+        "38824707312"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,M\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,M\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,M\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Trắng,M\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không tìm thấy hướng dẫn sử dụng chi tiết cho sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube của công ty.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và cải thiện thời gian phản hồi.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không trực quan || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng dựa trên những phản hồi đó.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời tăng cường truyền thông về giá trị và lợi ích của sản phẩm để khách hàng hiểu rõ hơn về giá trị mà họ nhận được.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không tìm thấy hướng dẫn sử dụng chi tiết cho sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube của công ty.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và cải thiện thời gian phản hồi.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không trực quan || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi về thiết kế, từ đó cải tiến giao diện và trải nghiệm người dùng dựa trên những phản hồi đó.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời tăng cường truyền thông về giá trị và lợi ích của sản phẩm để khách hàng hiểu rõ hơn về giá trị mà họ nhận được.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22236834387"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,S": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đồng thời thử nghiệm các nguyên mẫu mới trước khi sản xuất hàng loạt.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, xem xét các yếu tố như chi phí sản xuất và giá trị cảm nhận của khách hàng, từ đó điều chỉnh giá hoặc cải thiện chất lượng để tăng giá trị sản phẩm.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kỳ vọng:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đồng thời thử nghiệm các nguyên mẫu mới trước khi sản xuất hàng loạt.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, xem xét các yếu tố như chi phí sản xuất và giá trị cảm nhận của khách hàng, từ đó điều chỉnh giá hoặc cải thiện chất lượng để tăng giá trị sản phẩm.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "39835389794"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,XS": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,XS",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn rõ ràng về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết và video hướng dẫn trên trang web và kèm theo sản phẩm, giúp người dùng dễ dàng tiếp cận thông tin.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và cải thiện hệ thống quản lý kho để đảm bảo hàng hóa được xử lý nhanh chóng.\",\n  \"**Thiếu tính năng tùy chỉnh:** Khách hàng muốn có nhiều tùy chọn hơn cho sản phẩm || **Giải pháp:** Nghiên cứu và phát triển các tùy chọn tùy chỉnh cho sản phẩm, cho phép khách hàng lựa chọn màu sắc, kích thước hoặc các tính năng bổ sung theo nhu cầu cá nhân.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Thực hiện phân tích thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn rõ ràng về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết và video hướng dẫn trên trang web và kèm theo sản phẩm, giúp người dùng dễ dàng tiếp cận thông tin.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và cải thiện hệ thống quản lý kho để đảm bảo hàng hóa được xử lý nhanh chóng.\",\n  \"**Thiếu tính năng tùy chỉnh:** Khách hàng muốn có nhiều tùy chọn hơn cho sản phẩm || **Giải pháp:** Nghiên cứu và phát triển các tùy chọn tùy chỉnh cho sản phẩm, cho phép khách hàng lựa chọn màu sắc, kích thước hoặc các tính năng bổ sung theo nhu cầu cá nhân.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Thực hiện phân tích thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "30108091619"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xám,M": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xám,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động để phát hiện lỗi sớm.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải thiện giao diện sản phẩm, đồng thời tổ chức các buổi thử nghiệm người dùng để tối ưu hóa trải nghiệm.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ khi cần thiết || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, cung cấp nhiều kênh liên lạc hơn như chat trực tuyến, và cải thiện thời gian phản hồi thông qua việc đào tạo nhân viên.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm không đầy đủ hoặc khó hiểu || **Giải pháp:** Cập nhật và làm rõ thông tin sản phẩm trên website, bao gồm hướng dẫn sử dụng chi tiết, video hướng dẫn, và FAQ để giúp khách hàng dễ dàng tiếp cận thông tin.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc gói sản phẩm để thu hút khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động để phát hiện lỗi sớm.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải thiện giao diện sản phẩm, đồng thời tổ chức các buổi thử nghiệm người dùng để tối ưu hóa trải nghiệm.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ khi cần thiết || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, cung cấp nhiều kênh liên lạc hơn như chat trực tuyến, và cải thiện thời gian phản hồi thông qua việc đào tạo nhân viên.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm không đầy đủ hoặc khó hiểu || **Giải pháp:** Cập nhật và làm rõ thông tin sản phẩm trên website, bao gồm hướng dẫn sử dụng chi tiết, video hướng dẫn, và FAQ để giúp khách hàng dễ dàng tiếp cận thông tin.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc gói sản phẩm để thu hút khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66986979695"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,L": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,L",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá chất lượng từ nhà cung cấp để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể là video hướng dẫn trên trang web hoặc QR code trên bao bì sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiếu tính năng tương tác:** Sản phẩm không có các tính năng tương tác mà khách hàng mong đợi || **Giải pháp:** Nghiên cứu và phát triển thêm các tính năng mới dựa trên phản hồi của khách hàng, có thể là tính năng kết nối với ứng dụng di động hoặc các tính năng tùy chỉnh.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Đánh giá lại chiến lược giá, xem xét các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh trên thị trường.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên và đánh giá chất lượng từ nhà cung cấp để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể là video hướng dẫn trên trang web hoặc QR code trên bao bì sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiếu tính năng tương tác:** Sản phẩm không có các tính năng tương tác mà khách hàng mong đợi || **Giải pháp:** Nghiên cứu và phát triển thêm các tính năng mới dựa trên phản hồi của khách hàng, có thể là tính năng kết nối với ứng dụng di động hoặc các tính năng tùy chỉnh.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Đánh giá lại chiến lược giá, xem xét các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh trên thị trường.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68619623868"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng nhu cầu:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, có thể thử nghiệm với các mẫu prototype trước khi sản xuất hàng loạt.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét các chương trình khuyến mãi hoặc giảm giá cho khách hàng trung thành để tăng giá trị cảm nhận của sản phẩm.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng nhu cầu:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, có thể thử nghiệm với các mẫu prototype trước khi sản xuất hàng loạt.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét các chương trình khuyến mãi hoặc giảm giá cho khách hàng trung thành để tăng giá trị cảm nhận của sản phẩm.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77090855495"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M Premium": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,M Premium",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể cảm thấy sản phẩm không đạt yêu cầu về chất lượng || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng phàn nàn về việc không có hướng dẫn sử dụng chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics, xem xét hợp tác với các đơn vị vận chuyển nhanh hơn và cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiếu tính năng mới:** Khách hàng mong muốn có thêm tính năng mới để nâng cao trải nghiệm sử dụng || **Giải pháp:** Tiến hành khảo sát ý kiến khách hàng để xác định các tính năng mong muốn và lên kế hoạch phát triển các tính năng mới trong các phiên bản cập nhật tiếp theo.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể cảm thấy sản phẩm không đạt yêu cầu về chất lượng || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng phàn nàn về việc không có hướng dẫn sử dụng chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics, xem xét hợp tác với các đơn vị vận chuyển nhanh hơn và cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiếu tính năng mới:** Khách hàng mong muốn có thêm tính năng mới để nâng cao trải nghiệm sử dụng || **Giải pháp:** Tiến hành khảo sát ý kiến khách hàng để xác định các tính năng mong muốn và lên kế hoạch phát triển các tính năng mới trong các phiên bản cập nhật tiếp theo.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng cảm thấy giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "67920385374"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải thiện giao diện sản phẩm, đồng thời tổ chức các buổi thử nghiệm người dùng để tối ưu hóa trải nghiệm.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Khách hàng gặp khó khăn trong việc nhận được hỗ trợ khi cần thiết || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, cung cấp nhiều kênh liên lạc hơn như chat trực tuyến, và xây dựng một hệ thống FAQ chi tiết để giải quyết các vấn đề thường gặp.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và cải thiện quản lý kho hàng để đảm bảo hàng hóa được giao nhanh chóng hơn.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi quyết định mua || **Giải pháp:** Cung cấp thông tin chi tiết hơn về sản phẩm trên website, bao gồm video hướng dẫn sử dụng, hình ảnh rõ nét và các đánh giá từ người dùng khác để tăng cường sự tin tưởng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để giảm thiểu sai sót con người.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải thiện giao diện sản phẩm, đồng thời tổ chức các buổi thử nghiệm người dùng để tối ưu hóa trải nghiệm.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Khách hàng gặp khó khăn trong việc nhận được hỗ trợ khi cần thiết || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, cung cấp nhiều kênh liên lạc hơn như chat trực tuyến, và xây dựng một hệ thống FAQ chi tiết để giải quyết các vấn đề thường gặp.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và cải thiện quản lý kho hàng để đảm bảo hàng hóa được giao nhanh chóng hơn.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi quyết định mua || **Giải pháp:** Cung cấp thông tin chi tiết hơn về sản phẩm trên website, bao gồm video hướng dẫn sử dụng, hình ảnh rõ nét và các đánh giá từ người dùng khác để tăng cường sự tin tưởng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "38660949686"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,XL": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,XL",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến giao diện sản phẩm, đồng thời tổ chức các buổi thử nghiệm sử dụng để đảm bảo tính thân thiện.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống ticketing để theo dõi và xử lý yêu cầu nhanh chóng hơn, đồng thời cung cấp tài liệu hướng dẫn sử dụng chi tiết.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, xem xét các yếu tố chi phí và giá trị mang lại cho khách hàng, có thể áp dụng các chương trình khuyến mãi hoặc giảm giá cho khách hàng trung thành.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thiếu thông tin chi tiết về sản phẩm trên website || **Giải pháp:** Cập nhật và mở rộng nội dung mô tả sản phẩm trên trang web, bao gồm video hướng dẫn sử dụng, hình ảnh chi tiết và thông số kỹ thuật đầy đủ để khách hàng có thể đưa ra quyết định mua hàng dễ dàng hơn.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến giao diện sản phẩm, đồng thời tổ chức các buổi thử nghiệm sử dụng để đảm bảo tính thân thiện.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống ticketing để theo dõi và xử lý yêu cầu nhanh chóng hơn, đồng thời cung cấp tài liệu hướng dẫn sử dụng chi tiết.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, xem xét các yếu tố chi phí và giá trị mang lại cho khách hàng, có thể áp dụng các chương trình khuyến mãi hoặc giảm giá cho khách hàng trung thành.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thiếu thông tin chi tiết về sản phẩm trên website || **Giải pháp:** Cập nhật và mở rộng nội dung mô tả sản phẩm trên trang web, bao gồm video hướng dẫn sử dụng, hình ảnh chi tiết và thông số kỹ thuật đầy đủ để khách hàng có thể đưa ra quyết định mua hàng dễ dàng hơn.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34470033331"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,XL Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,XL": {
+      "product_id": "Áo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Đen,XL Premium\nÁo Thun Trơn Cotton 250gsm GODMOTHER Premium Full Color Cổ Tròn Nam Nữ, Xanh navi,XL",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt yêu cầu chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế chưa thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng do thiết kế không hợp lý || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đồng thời thử nghiệm với nhóm người dùng trước khi ra mắt.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các gói khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt yêu cầu chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế chưa thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng do thiết kế không hợp lý || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đồng thời thử nghiệm với nhóm người dùng trước khi ra mắt.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các gói khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "24097361033"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp",
+      "product_name": "19787998337",
+      "total_reviews": 11,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 11
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Một số khách hàng cho rằng sản phẩm không đạt tiêu chuẩn chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn cao nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số phản hồi cho rằng giao diện sản phẩm khó sử dụng và không trực quan || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải thiện giao diện, đồng thời xem xét việc áp dụng các nguyên tắc thiết kế UX/UI hiện đại để nâng cao trải nghiệm người dùng.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển uy tín hơn, đồng thời cung cấp thông tin theo dõi đơn hàng để khách hàng có thể nắm bắt tình trạng giao hàng.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Một số khách hàng cảm thấy khó khăn trong việc liên hệ và nhận hỗ trợ || **Giải pháp:** Đào tạo nhân viên hỗ trợ khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập hệ thống hỗ trợ trực tuyến 24/7 để đáp ứng nhanh chóng nhu cầu của khách hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm chưa đầy đủ và rõ ràng || **Giải pháp:** Cập nhật và mở rộng thông tin mô tả sản phẩm trên website, bao gồm hình ảnh, video hướng dẫn sử dụng và các câu hỏi thường gặp để khách hàng có thể dễ dàng tìm hiểu và quyết định mua hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Một số khách hàng cho rằng sản phẩm không đạt tiêu chuẩn chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn cao nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số phản hồi cho rằng giao diện sản phẩm khó sử dụng và không trực quan || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải thiện giao diện, đồng thời xem xét việc áp dụng các nguyên tắc thiết kế UX/UI hiện đại để nâng cao trải nghiệm người dùng.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển uy tín hơn, đồng thời cung cấp thông tin theo dõi đơn hàng để khách hàng có thể nắm bắt tình trạng giao hàng.\",\n  \"**Hỗ trợ khách hàng chưa hiệu quả:** Một số khách hàng cảm thấy khó khăn trong việc liên hệ và nhận hỗ trợ || **Giải pháp:** Đào tạo nhân viên hỗ trợ khách hàng để nâng cao kỹ năng giao tiếp và giải quyết vấn đề, đồng thời thiết lập hệ thống hỗ trợ trực tuyến 24/7 để đáp ứng nhanh chóng nhu cầu của khách hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm chưa đầy đủ và rõ ràng || **Giải pháp:** Cập nhật và mở rộng thông tin mô tả sản phẩm trên website, bao gồm hình ảnh, video hướng dẫn sử dụng và các câu hỏi thường gặp để khách hàng có thể dễ dàng tìm hiểu và quyết định mua hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "16090949331",
+        "18081811063",
+        "15973739332"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp\nÁo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp\nÁo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm khác nhau || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến thiết kế, đồng thời tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics và xem xét hợp tác với các đơn vị vận chuyển nhanh hơn, đồng thời cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiếu hỗ trợ khách hàng:** Khách hàng cảm thấy không được hỗ trợ kịp thời khi gặp vấn đề || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, cung cấp nhiều kênh liên lạc hơn như chat trực tuyến và mở rộng giờ làm việc để đáp ứng nhu cầu của khách hàng.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Thực hiện phân tích thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm khác nhau || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến thiết kế, đồng thời tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics và xem xét hợp tác với các đơn vị vận chuyển nhanh hơn, đồng thời cung cấp thông tin theo dõi đơn hàng cho khách hàng.\",\n  \"**Thiếu hỗ trợ khách hàng:** Khách hàng cảm thấy không được hỗ trợ kịp thời khi gặp vấn đề || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, cung cấp nhiều kênh liên lạc hơn như chat trực tuyến và mở rộng giờ làm việc để đáp ứng nhu cầu của khách hàng.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Thực hiện phân tích thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "15898579113"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Trắng,L\nÁo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Xám,L\nÁo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Đen,L": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Trắng,L\nÁo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Xám,L\nÁo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Đen,L",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu thông tin chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn và FAQ trên trang web chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống ticketing để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến giao diện, đồng thời thực hiện thử nghiệm A/B để tìm ra thiết kế tối ưu.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cho khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu thông tin chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn và FAQ trên trang web chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống ticketing để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến giao diện, đồng thời thực hiện thử nghiệm A/B để tìm ra thiết kế tối ưu.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cho khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "13896276782"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Trắng,M": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Trắng,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc sử dụng công nghệ kiểm tra tự động để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn chất lượng cao nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến thiết kế sản phẩm theo hướng đơn giản hóa, đồng thời cung cấp hướng dẫn sử dụng rõ ràng hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc sản phẩm không được giao đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể cập nhật tình trạng giao hàng theo thời gian thực.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi quyết định mua || **Giải pháp:** Cải thiện nội dung mô tả sản phẩm trên website, bao gồm hình ảnh chất lượng cao, video hướng dẫn và thông tin chi tiết về tính năng, lợi ích của sản phẩm.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc sử dụng công nghệ kiểm tra tự động để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn chất lượng cao nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến thiết kế sản phẩm theo hướng đơn giản hóa, đồng thời cung cấp hướng dẫn sử dụng rõ ràng hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc sản phẩm không được giao đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể cập nhật tình trạng giao hàng theo thời gian thực.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng mới.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi quyết định mua || **Giải pháp:** Cải thiện nội dung mô tả sản phẩm trên website, bao gồm hình ảnh chất lượng cao, video hướng dẫn và thông tin chi tiết về tính năng, lợi ích của sản phẩm.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "13807562008"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Trắng,S": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Trắng,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể cập nhật tình trạng giao hàng theo thời gian thực.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi mua || **Giải pháp:** Cải thiện mô tả sản phẩm trên website, bao gồm hình ảnh chất lượng cao, video hướng dẫn và thông tin chi tiết về tính năng, lợi ích và cách sử dụng sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng nhu cầu:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ chăm sóc khách hàng, cung cấp nhiều kênh liên lạc như chat trực tuyến, email và điện thoại, đồng thời đào tạo nhân viên để nâng cao khả năng giải quyết vấn đề nhanh chóng và hiệu quả.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về việc nhận hàng chậm trễ || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể cập nhật tình trạng giao hàng theo thời gian thực.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy không đủ thông tin về sản phẩm trước khi mua || **Giải pháp:** Cải thiện mô tả sản phẩm trên website, bao gồm hình ảnh chất lượng cao, video hướng dẫn và thông tin chi tiết về tính năng, lợi ích và cách sử dụng sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng nhu cầu:** Khách hàng gặp khó khăn trong việc liên hệ và nhận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ chăm sóc khách hàng, cung cấp nhiều kênh liên lạc như chat trực tuyến, email và điện thoại, đồng thời đào tạo nhân viên để nâng cao khả năng giải quyết vấn đề nhanh chóng và hiệu quả.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "16038483998"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Xanh navi,S": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Xanh navi,S",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc kiểm tra ngẫu nhiên sản phẩm trước khi xuất xưởng.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn rõ ràng về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết và dễ hiểu, có thể là video hướng dẫn trên trang web hoặc QR code trên bao bì sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng nhu cầu:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải thiện thiết kế sản phẩm, có thể thử nghiệm với các mẫu prototype trước khi sản xuất hàng loạt.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cảm nhận cho khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc kiểm tra ngẫu nhiên sản phẩm trước khi xuất xưởng.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn rõ ràng về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết và dễ hiểu, có thể là video hướng dẫn trên trang web hoặc QR code trên bao bì sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng nhu cầu:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải thiện thiết kế sản phẩm, có thể thử nghiệm với các mẫu prototype trước khi sản xuất hàng loạt.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cảm nhận cho khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "15911338807"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Xám,M": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Xám,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng gặp khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng không đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể cập nhật tình trạng giao hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm không đầy đủ, gây khó khăn trong việc quyết định mua hàng || **Giải pháp:** Cải thiện mô tả sản phẩm trên website, bao gồm thông tin chi tiết về tính năng, lợi ích và hướng dẫn sử dụng, đồng thời bổ sung video hướng dẫn sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, có thể thông qua các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng gặp khó khăn trong việc sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể thông qua việc tạo ra hướng dẫn sử dụng trực quan hơn.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng không đúng hẹn || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để khách hàng có thể cập nhật tình trạng giao hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm không đầy đủ, gây khó khăn trong việc quyết định mua hàng || **Giải pháp:** Cải thiện mô tả sản phẩm trên website, bao gồm thông tin chi tiết về tính năng, lợi ích và hướng dẫn sử dụng, đồng thời bổ sung video hướng dẫn sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, có thể thông qua các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "16098833193"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Đen,M": {
+      "product_id": "Áo Thun Trơn Godmother Blank T-shirt 100% Cotton 250gsm Cao Cấp, Đen,M",
+      "product_name": "19787998337",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt tiêu chuẩn như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn ISO 9001 để đảm bảo tính đồng nhất trong sản xuất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo trong bao bì sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn, đồng thời đào tạo nhân viên về kỹ năng giao tiếp và giải quyết vấn đề.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm, đảm bảo tính thân thiện và dễ sử dụng, có thể áp dụng nguyên tắc thiết kế UX/UI hiện đại.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cho khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng cảm thấy sản phẩm không đạt tiêu chuẩn như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn ISO 9001 để đảm bảo tính đồng nhất trong sản xuất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo trong bao bì sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn, đồng thời đào tạo nhân viên về kỹ năng giao tiếp và giải quyết vấn đề.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm, đảm bảo tính thân thiện và dễ sử dụng, có thể áp dụng nguyên tắc thiết kế UX/UI hiện đại.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cho khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "15958511381"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

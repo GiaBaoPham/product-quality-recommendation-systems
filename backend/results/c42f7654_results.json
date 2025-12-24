@@ -1,0 +1,30 @@
+{
+  "job_id": "c42f7654",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,32": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,32",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đạt yêu cầu:** Khách hàng chỉ ra rằng sản phẩm không đáp ứng được mong đợi về chất lượng || **Giải pháp:** Tiến hành kiểm tra chất lượng nghiêm ngặt hơn trong quy trình sản xuất, áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo sản phẩm đạt yêu cầu trước khi xuất xưởng.\",\n  \"**Thiết kế không hấp dẫn:** Khách hàng cảm thấy thiết kế sản phẩm không thu hút và lỗi thời || **Giải pháp:** Tổ chức một cuộc khảo sát để thu thập ý kiến từ khách hàng về thiết kế, sau đó hợp tác với các nhà thiết kế để tạo ra phiên bản mới hiện đại và hấp dẫn hơn.\",\n  \"**Hỗ trợ khách hàng kém:** Khách hàng phàn nàn về việc không nhận được sự hỗ trợ kịp thời khi gặp vấn đề || **Giải pháp:** Cải thiện dịch vụ khách hàng bằng cách đào tạo nhân viên, tăng cường kênh hỗ trợ trực tuyến và thiết lập hệ thống phản hồi nhanh chóng để giải quyết vấn đề của khách hàng hiệu quả hơn.\",\n  \"**Giá thành cao so với giá trị:** Khách hàng cảm thấy giá sản phẩm không tương xứng với chất lượng || **Giải pháp:** Đánh giá lại chiến lược giá, có thể xem xét giảm giá hoặc cung cấp các gói khuyến mãi để tăng giá trị cảm nhận của khách hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng không có đủ thông tin để đưa ra quyết định mua hàng || **Giải pháp:** Cải thiện nội dung mô tả sản phẩm trên website, bao gồm hình ảnh chất lượng cao, video hướng dẫn sử dụng và thông tin chi tiết về tính năng để khách hàng có thể hiểu rõ hơn về sản phẩm.\"\n][\n  \"**Chất lượng sản phẩm không đạt yêu cầu:** Khách hàng chỉ ra rằng sản phẩm không đáp ứng được mong đợi về chất lượng || **Giải pháp:** Tiến hành kiểm tra chất lượng nghiêm ngặt hơn trong quy trình sản xuất, áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo sản phẩm đạt yêu cầu trước khi xuất xưởng.\",\n  \"**Thiết kế không hấp dẫn:** Khách hàng cảm thấy thiết kế sản phẩm không thu hút và lỗi thời || **Giải pháp:** Tổ chức một cuộc khảo sát để thu thập ý kiến từ khách hàng về thiết kế, sau đó hợp tác với các nhà thiết kế để tạo ra phiên bản mới hiện đại và hấp dẫn hơn.\",\n  \"**Hỗ trợ khách hàng kém:** Khách hàng phàn nàn về việc không nhận được sự hỗ trợ kịp thời khi gặp vấn đề || **Giải pháp:** Cải thiện dịch vụ khách hàng bằng cách đào tạo nhân viên, tăng cường kênh hỗ trợ trực tuyến và thiết lập hệ thống phản hồi nhanh chóng để giải quyết vấn đề của khách hàng hiệu quả hơn.\",\n  \"**Giá thành cao so với giá trị:** Khách hàng cảm thấy giá sản phẩm không tương xứng với chất lượng || **Giải pháp:** Đánh giá lại chiến lược giá, có thể xem xét giảm giá hoặc cung cấp các gói khuyến mãi để tăng giá trị cảm nhận của khách hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng không có đủ thông tin để đưa ra quyết định mua hàng || **Giải pháp:** Cải thiện nội dung mô tả sản phẩm trên website, bao gồm hình ảnh chất lượng cao, video hướng dẫn sử dụng và thông tin chi tiết về tính năng để khách hàng có thể hiểu rõ hơn về sản phẩm.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "7085228095"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

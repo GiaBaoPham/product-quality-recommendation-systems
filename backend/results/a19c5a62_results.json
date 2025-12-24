@@ -1,0 +1,35 @@
+{
+  "job_id": "a19c5a62",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S": {
+      "product_id": "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S",
+      "product_name": "18613825872",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "Nghiên cứu và áp dụng công nghệ chống nhăn cho vải.",
+        "Tăng cường kiểm tra chất lượng sản phẩm trước khi giao.",
+        "Đầu tư vào thiết kế bao bì sản phẩm cao cấp hơn.",
+        "Phát triển chương trình khách hàng thân thiết.",
+        "Tối ưu hóa quy trình giao hàng để giảm thời gian chờ đợi."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "9565931114",
+        "16093809411"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

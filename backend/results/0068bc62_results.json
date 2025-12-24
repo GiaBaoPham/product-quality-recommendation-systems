@@ -1,0 +1,34 @@
+{
+  "job_id": "0068bc62",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, GHI XÁM,30": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, GHI XÁM,30",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Liên hệ khách hàng để hiểu rõ hơn về vấn đề sản phẩm gặp phải",
+        "Kiểm tra quy trình sản xuất để đảm bảo chất lượng sản phẩm",
+        "Xem xét lại chất liệu sản phẩm để tăng độ bền",
+        "Đánh giá lại mô tả sản phẩm để tránh gây hiểu lầm",
+        "Cung cấp chính sách đổi trả linh hoạt để tăng sự hài lòng"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "13967592410"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

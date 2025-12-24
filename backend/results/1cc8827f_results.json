@@ -1,0 +1,51 @@
+{
+  "job_id": "1cc8827f",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 20,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 13,
+      "neutral": 6,
+      "negative": 1
+    }
+  },
+  "products": {
+    "4649188271": {
+      "product_id": "4649188271",
+      "product_name": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101",
+      "total_reviews": 20,
+      "avg_rating": 3.0,
+      "sentiment_distribution": {
+        "positive": 13,
+        "neutral": 6,
+        "negative": 1
+      },
+      "recommendations": [
+        "**Thiếu thông tin giao hàng:** Khách hàng phàn nàn về việc không nhận được thông tin xác nhận đơn hàng và tình trạng giao hàng chậm trễ || **Giải pháp:** Cải thiện hệ thống quản lý đơn hàng bằng cách tự động gửi thông báo qua email hoặc tin nhắn cho khách hàng về tình trạng đơn hàng, đồng thời tăng cường đội ngũ chăm sóc khách hàng để giải quyết nhanh chóng các thắc mắc liên quan đến giao hàng.",
+        "**Chất lượng đường may không đảm bảo:** Khách hàng phản ánh về việc quần bị rách sau một thời gian sử dụng || **Giải pháp:** Rà soát quy trình sản xuất và kiểm tra chất lượng đường may, chuyển sang sử dụng chỉ may chất lượng cao hơn và thực hiện kiểm tra chất lượng nghiêm ngặt hơn trước khi xuất hàng.",
+        "**Kích thước không chính xác:** Khách hàng gặp khó khăn với kích thước không vừa vặn || **Giải pháp:** Cập nhật bảng size chart trên website với thông số chính xác hơn, đồng thời cung cấp hướng dẫn chi tiết về cách đo kích thước cơ thể để khách hàng có thể chọn size phù hợp.",
+        "**Thiết kế không thu hút:** Một số khách hàng cảm thấy quần giống như đồng phục || **Giải pháp:** Nghiên cứu và phát triển các mẫu thiết kế mới, đa dạng hóa kiểu dáng và màu sắc để đáp ứng nhu cầu thị trường, đồng thời tổ chức khảo sát ý kiến khách hàng để hiểu rõ hơn về sở thích của họ.",
+        "**Thời gian chuẩn bị hàng lâu:** Khách hàng phàn nàn về thời gian chờ đợi lâu trước khi nhận hàng || **Giải pháp:** Tối ưu hóa quy trình sản xuất và kho bãi, xem xét việc tăng cường nhân lực trong thời gian cao điểm và áp dụng công nghệ quản lý kho để giảm thiểu thời gian xử lý đơn hàng.",
+        "**Thiếu thông tin giao hàng:** Khách hàng phàn nàn về việc không nhận được thông tin xác nhận đơn hàng và tình trạng giao hàng chậm trễ || **Giải pháp:** Cải thiện hệ thống quản lý đơn hàng bằng cách tự động gửi thông báo qua email hoặc tin nhắn cho khách hàng về tình trạng đơn hàng, đồng thời tăng cường đội ngũ chăm sóc khách hàng để giải quyết nhanh chóng các thắc mắc liên quan đến giao hàng.",
+        "**Chất lượng đường may không đảm bảo:** Khách hàng phản ánh về việc quần bị rách sau một thời gian sử dụng || **Giải pháp:** Rà soát quy trình sản xuất và kiểm tra chất lượng đường may, chuyển sang sử dụng chỉ may chất lượng cao hơn và thực hiện kiểm tra chất lượng nghiêm ngặt hơn trước khi xuất hàng.",
+        "**Kích thước không chính xác:** Khách hàng gặp khó khăn với kích thước không vừa vặn || **Giải pháp:** Cập nhật bảng size chart trên website với thông số chính xác hơn, đồng thời cung cấp hướng dẫn chi tiết về cách đo kích thước cơ thể để khách hàng có thể chọn size phù hợp.",
+        "**Thiết kế không thu hút:** Một số khách hàng cảm thấy quần giống như đồng phục || **Giải pháp:** Nghiên cứu và phát triển các mẫu thiết kế mới, đa dạng hóa kiểu dáng và màu sắc để đáp ứng nhu cầu thị trường, đồng thời tổ chức khảo sát ý kiến khách hàng để hiểu rõ hơn về sở thích của họ.",
+        "**Thời gian chuẩn bị hàng lâu:** Khách hàng phàn nàn về thời gian chờ đợi lâu trước khi nhận hàng || **Giải pháp:** Tối ưu hóa quy trình sản xuất và kho bãi, xem xét việc tăng cường nhân lực trong thời gian cao điểm và áp dụng công nghệ quản lý kho để giảm thiểu thời gian xử lý đơn hàng."
+      ],
+      "sample_negative_comments": [
+        "Giao thiếu hàng đợi không thấy lên đơn giải quyết\nPhục vụ rất tệ không có giải quyết cụ thể biểu lên đơn chờ xác nhận nhận hạng nhưng mà mình đợi cả tuần vẫn không thấy phản hồi của shop mình mua đây là lần đầu tiên gặp tình trạng như thế này và mình đã xác nhận đơn hàng và xem như mình bỏ luôn"
+      ],
+      "sample_positive_comments": [
+        "Hẳn là 2 cái nó giống nhau. Đợi nửa tháng và cái kết.\n Trải nghiệm lần đầu tiên mua hàng của shop là quá tệ..\n Thời gian shop chuẩn bị hàng là hơn 10 ngày (lí do quá tải đơn)\n Mình thấy các bạn mua trước chụp ảnh đánh giá rất đẹp, giống hình. Đến lượt mình mua thì chán thật sự. Hihi :)))",
+        "fom dáng đẹp \nchất liệu xịn\nNhưng cạp quần cực kì rộng",
+        "Chất vải oke, mình mua cho ny và nghe theo tư vấn của shop thì kích cỡ không vừa lắm, phải mang ra tiệm sửa lại cỡ bụng"
+      ],
+      "sample_neutral_comments": [
+        "Mua theo size shop đưa mà chật vãi:) kéo lên nhìn thộn thộn đúng kì, được cái vải ok\nMặc rồi giặt vài lần thấy ok hơn rồi, mà ngay chỗ kéo khoá vẫn xấu gớm:) may lỗi hay sao ấy, shop có liên lạc hỗ trợ đổi mà lúc nhận hàng đang gấp mặc luôn rồi còn đâu:) nói chung khá ổn nên tăng thêm 1 sao",
+        "Shop nhiệt tình , nhưng quần mình mua size lớn nhất mà cũng k vừa",
+        "Quần đẹp so vs số tiền bỏ ra nhưng may phần đường may đáy hơi chật và còn tư vấn size quá tệ đặt size 28 mà quần như size 30 mng cân nhắc trc khi đặt nên giảm lui 1-2 size"
+      ]
+    }
+  }
+}

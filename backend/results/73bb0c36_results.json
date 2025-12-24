@@ -1,0 +1,64 @@
+{
+  "job_id": "73bb0c36",
+  "summary": {
+    "total_products": 3,
+    "total_reviews_processed": 3,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 3
+    }
+  },
+  "products": {
+    "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,28": {
+      "product_id": "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,28",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu thông tin chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn và FAQ trên trang web chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống ticketing để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến giao diện, có thể hợp tác với chuyên gia UX/UI để tạo ra trải nghiệm người dùng tốt hơn.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá thành hợp lý hơn, có thể xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cho khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu thông tin chi tiết || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn và FAQ trên trang web chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống ticketing để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập phản hồi và cải tiến giao diện, có thể hợp tác với chuyên gia UX/UI để tạo ra trải nghiệm người dùng tốt hơn.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá thành hợp lý hơn, có thể xem xét các chương trình khuyến mãi hoặc gói sản phẩm để tăng giá trị cho khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "13691123508"
+      ],
+      "sample_neutral_comments": []
+    },
+    "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,29": {
+      "product_id": "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,29",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Một số khách hàng đã phản ánh rằng sản phẩm không đạt tiêu chuẩn chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn cao nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu thông tin chi tiết || **Giải pháp:** Cung cấp hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo trong bao bì sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Một số khách hàng đã phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, thiết lập hệ thống phản hồi tự động và đảm bảo thời gian phản hồi không quá 24 giờ.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy sản phẩm khó sử dụng do thiết kế không hợp lý || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đảm bảo tính thân thiện và dễ sử dụng.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Xem xét lại chiến lược định giá, có thể áp dụng các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh và thu hút thêm khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Một số khách hàng đã phản ánh rằng sản phẩm không đạt tiêu chuẩn chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo mọi sản phẩm đều đạt tiêu chuẩn cao nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu thông tin chi tiết || **Giải pháp:** Cung cấp hướng dẫn sử dụng chi tiết và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kèm theo trong bao bì sản phẩm.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Một số khách hàng đã phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, thiết lập hệ thống phản hồi tự động và đảm bảo thời gian phản hồi không quá 24 giờ.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy sản phẩm khó sử dụng do thiết kế không hợp lý || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đảm bảo tính thân thiện và dễ sử dụng.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Xem xét lại chiến lược định giá, có thể áp dụng các chương trình khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh và thu hút thêm khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "10813200872"
+      ],
+      "sample_neutral_comments": []
+    },
+    "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,31": {
+      "product_id": "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,31",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, có thể thử nghiệm với các mẫu prototype trước khi sản xuất hàng loạt.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét giảm giá cho các sản phẩm bán chạy hoặc cung cấp các gói khuyến mãi để tăng giá trị cảm nhận cho khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể gặp phải sự khác biệt về chất lượng giữa các sản phẩm cùng loại || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn trong từng giai đoạn sản xuất, bao gồm cả việc sử dụng công nghệ tự động hóa để phát hiện lỗi sớm.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn chi tiết về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn sử dụng rõ ràng và dễ hiểu, có thể bao gồm video hướng dẫn trên trang web và kênh YouTube chính thức.\",\n  \"**Dịch vụ khách hàng chưa đáp ứng kịp thời:** Khách hàng phàn nàn về thời gian phản hồi chậm từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ hỗ trợ khách hàng, áp dụng hệ thống quản lý ticket để theo dõi và xử lý yêu cầu nhanh chóng hơn.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cảm thấy sản phẩm khó sử dụng hoặc không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, có thể thử nghiệm với các mẫu prototype trước khi sản xuất hàng loạt.\",\n  \"**Giá thành chưa hợp lý:** Một số khách hàng cho rằng giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét giảm giá cho các sản phẩm bán chạy hoặc cung cấp các gói khuyến mãi để tăng giá trị cảm nhận cho khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "8568687517"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

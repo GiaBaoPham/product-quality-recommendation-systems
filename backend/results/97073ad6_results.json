@@ -1,0 +1,64 @@
+{
+  "job_id": "97073ad6",
+  "summary": {
+    "total_products": 3,
+    "total_reviews_processed": 3,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 3
+    }
+  },
+  "products": {
+    "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,28": {
+      "product_id": "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,28",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng và áp dụng tiêu chuẩn chất lượng ISO để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu hướng dẫn chi tiết || **Giải pháp:** Tạo ra tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, bao gồm video hướng dẫn và FAQ trên trang web để hỗ trợ người dùng.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để cải thiện trải nghiệm giao hàng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến giao diện sản phẩm dựa trên phản hồi, đồng thời tổ chức các buổi thử nghiệm UX để đảm bảo tính thân thiện.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét việc cung cấp các gói khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng và áp dụng tiêu chuẩn chất lượng ISO để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Người dùng cảm thấy khó khăn trong việc sử dụng sản phẩm do thiếu hướng dẫn chi tiết || **Giải pháp:** Tạo ra tài liệu hướng dẫn sử dụng chi tiết và dễ hiểu, bao gồm video hướng dẫn và FAQ trên trang web để hỗ trợ người dùng.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng không hài lòng với thời gian giao hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics bằng cách hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để cải thiện trải nghiệm giao hàng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số khách hàng cho rằng giao diện sản phẩm khó sử dụng || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến giao diện sản phẩm dựa trên phản hồi, đồng thời tổ chức các buổi thử nghiệm UX để đảm bảo tính thân thiện.\",\n  \"**Giá cả chưa hợp lý:** Một số khách hàng cảm thấy giá sản phẩm cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét việc cung cấp các gói khuyến mãi hoặc giảm giá cho khách hàng thân thiết để tăng tính cạnh tranh.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "13691123508"
+      ],
+      "sample_neutral_comments": []
+    },
+    "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,29": {
+      "product_id": "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,29",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể cảm thấy sản phẩm không đạt yêu cầu về chất lượng || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không biết cách sử dụng sản phẩm một cách hiệu quả || **Giải pháp:** Cung cấp hướng dẫn sử dụng chi tiết và dễ hiểu, có thể là video hoặc tài liệu in ấn đi kèm với sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian nhận hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cải thiện hệ thống quản lý kho để rút ngắn thời gian xử lý đơn hàng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Khách hàng cảm thấy khó khăn khi sử dụng sản phẩm || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đảm bảo tính tiện lợi và dễ sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng cảm thấy sản phẩm có giá cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng có thể cảm thấy sản phẩm không đạt yêu cầu về chất lượng || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra ngẫu nhiên các sản phẩm trước khi xuất xưởng để đảm bảo tính đồng nhất.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không biết cách sử dụng sản phẩm một cách hiệu quả || **Giải pháp:** Cung cấp hướng dẫn sử dụng chi tiết và dễ hiểu, có thể là video hoặc tài liệu in ấn đi kèm với sản phẩm.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian nhận hàng kéo dài || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và cải thiện hệ thống quản lý kho để rút ngắn thời gian xử lý đơn hàng.\",\n  \"**Thiết kế không thân thiện với người dùng:** Khách hàng cảm thấy khó khăn khi sử dụng sản phẩm || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến và cải tiến thiết kế sản phẩm dựa trên phản hồi thực tế, đảm bảo tính tiện lợi và dễ sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Khách hàng cảm thấy sản phẩm có giá cao so với giá trị nhận được || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "10813200872"
+      ],
+      "sample_neutral_comments": []
+    },
+    "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,31": {
+      "product_id": "quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu jbagy - ja0101, đen,31",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể áp dụng nguyên tắc thiết kế UX/UI hiện đại.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng kéo dài hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để cải thiện trải nghiệm giao hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm không đầy đủ, gây khó khăn trong việc quyết định mua || **Giải pháp:** Cập nhật và mở rộng thông tin sản phẩm trên website, bao gồm mô tả chi tiết, hình ảnh chất lượng cao và video hướng dẫn sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n][\n  \"**Chất lượng sản phẩm không đồng nhất:** Khách hàng phản ánh rằng sản phẩm không đạt yêu cầu về chất lượng như mong đợi || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn, bao gồm việc kiểm tra từng lô hàng và áp dụng tiêu chuẩn chất lượng ISO 9001 để đảm bảo tính đồng nhất.\",\n  \"**Thiết kế không thân thiện với người dùng:** Một số người dùng cảm thấy khó khăn khi sử dụng sản phẩm do thiết kế phức tạp || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến, từ đó cải tiến giao diện và trải nghiệm người dùng, có thể áp dụng nguyên tắc thiết kế UX/UI hiện đại.\",\n  \"**Thời gian giao hàng lâu:** Khách hàng phàn nàn về thời gian giao hàng kéo dài hơn dự kiến || **Giải pháp:** Tối ưu hóa quy trình logistics, hợp tác với các đơn vị vận chuyển uy tín và áp dụng công nghệ theo dõi đơn hàng để cải thiện trải nghiệm giao hàng.\",\n  \"**Thiếu thông tin sản phẩm:** Khách hàng cảm thấy thông tin về sản phẩm không đầy đủ, gây khó khăn trong việc quyết định mua || **Giải pháp:** Cập nhật và mở rộng thông tin sản phẩm trên website, bao gồm mô tả chi tiết, hình ảnh chất lượng cao và video hướng dẫn sử dụng.\",\n  \"**Giá cả không cạnh tranh:** Một số khách hàng cho rằng giá sản phẩm cao hơn so với đối thủ || **Giải pháp:** Nghiên cứu thị trường để điều chỉnh giá cả hợp lý hơn, đồng thời xem xét các chương trình khuyến mãi hoặc giảm giá để thu hút khách hàng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "8568687517"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

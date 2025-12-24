@@ -1,0 +1,34 @@
+{
+  "job_id": "68c9d69a",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, L": {
+      "product_id": "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, L",
+      "product_name": "18613825872",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "**Thiếu thông tin phản hồi chi tiết:** Chỉ có một đánh giá duy nhất và không có đánh giá tiêu cực || **Giải pháp:** Chủ động khuyến khích khách hàng để lại đánh giá chi tiết hơn sau khi mua sản phẩm. Có thể sử dụng email tự động hoặc chương trình khách hàng thân thiết để tăng tỷ lệ phản hồi. Phản hồi chi tiết sẽ giúp xác định các điểm mạnh cần phát huy và điểm yếu cần cải thiện của sản phẩm.",
+        "**Chưa rõ điểm độc đáo của sản phẩm:** Đánh giá tích cực '16488011013' quá ngắn gọn, chưa làm nổi bật được giá trị khác biệt || **Giải pháp:** Nghiên cứu kỹ hơn về sản phẩm '18613825872' để xác định các tính năng hoặc lợi ích độc đáo so với đối thủ cạnh tranh. Sau đó, truyền đạt những điểm độc đáo này một cách rõ ràng trong mô tả sản phẩm, hình ảnh và video quảng cáo. Điều này giúp thu hút khách hàng tiềm năng và tạo dựng lợi thế cạnh tranh.",
+        "**Nguy cơ chủ quan do thiếu đánh giá đa chiều:** Một đánh giá duy nhất có thể không phản ánh đầy đủ trải nghiệm của tất cả người dùng || **Giải pháp:** Triển khai chương trình dùng thử sản phẩm (product testing) cho một nhóm khách hàng mục tiêu đa dạng. Thu thập phản hồi từ nhóm này để có cái nhìn khách quan và toàn diện hơn về sản phẩm. Điều này giúp phát hiện các vấn đề tiềm ẩn mà một đánh giá duy nhất có thể bỏ qua.",
+        "**Khả năng mở rộng thị trường chưa rõ ràng:** Dữ liệu hiện tại chưa đủ để đánh giá tiềm năng thị trường của sản phẩm || **Giải pháp:** Thực hiện nghiên cứu thị trường (market research) để xác định quy mô thị trường mục tiêu, phân khúc khách hàng tiềm năng và nhu cầu của họ. Dựa trên kết quả nghiên cứu, điều chỉnh chiến lược sản phẩm và marketing để tối ưu hóa khả năng tiếp cận thị trường và tăng trưởng doanh số.",
+        "**Rủi ro về sự hài lòng lâu dài của khách hàng:** Một đánh giá tích cực ban đầu không đảm bảo sự hài lòng liên tục || **Giải pháp:** Xây dựng hệ thống theo dõi sự hài lòng của khách hàng (customer satisfaction tracking) sau khi mua sản phẩm. Sử dụng các công cụ như khảo sát, phỏng vấn hoặc phân tích dữ liệu hành vi người dùng để đánh giá mức độ hài lòng của khách hàng theo thời gian. Chủ động giải quyết các vấn đề phát sinh để duy trì sự hài lòng và lòng trung thành của khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "16488011013"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

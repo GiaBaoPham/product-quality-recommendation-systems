@@ -1,0 +1,32 @@
+{
+  "job_id": "d8b42c43",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,29": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,29",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Tôi hiểu rồi. Để tôi giúp bạn đưa ra các khuyến nghị cải tiến sản phẩm dựa trên thông tin bạn cung cấp.",
+        "```json\n[\n  \"Nghiên cứu kỹ hơn về độ bền của đường may để tránh bị bung chỉ.\",\n  \"Tìm hiểu các loại vải cotton có độ dày và độ bền màu cao hơn.\",\n  \"Phát triển một quy trình kiểm tra chất lượng nghiêm ngặt hơn trước khi xuất xưởng.\",\n  \"Cung cấp thông tin chi tiết về thành phần vải và hướng dẫn bảo quản trên nhãn sản phẩm.\",\n  \"Thu thập thêm phản hồi từ khách hàng về trải nghiệm giặt ủi để cải thiện hướng dẫn.\",\n  \"Xem xét sử dụng công nghệ in/nhuộm mới để tăng độ bền màu cho sản phẩm.\",\n  \"Tối ưu hóa quy trình đóng gói để giảm thiểu hư hỏng trong quá trình vận chuyển.\"\n]\n```\nTôi hiểu rồi. Để tôi giúp bạn đưa ra các khuyến nghị cải tiến sản phẩm dựa trên thông tin bạn cung cấp.",
+        "```json\n[\n  \"Nghiên cứu kỹ hơn về độ bền của đường may để tránh bị bung chỉ.\",\n  \"Tìm hiểu các loại vải cotton có độ dày và độ bền màu cao hơn.\",\n  \"Phát triển một quy trình kiểm tra chất lượng nghiêm ngặt hơn trước khi xuất xưởng.\",\n  \"Cung cấp thông tin chi tiết về thành phần vải và hướng dẫn bảo quản trên nhãn sản phẩm.\",\n  \"Thu thập thêm phản hồi từ khách hàng về trải nghiệm giặt ủi để cải thiện hướng dẫn.\",\n  \"Xem xét sử dụng công nghệ in/nhuộm mới để tăng độ bền màu cho sản phẩm.\",\n  \"Tối ưu hóa quy trình đóng gói để giảm thiểu hư hỏng trong quá trình vận chuyển.\"\n]\n```"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "5610821931"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

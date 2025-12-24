@@ -1,0 +1,30 @@
+{
+  "job_id": "82c5ac31",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,29": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,29",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "[\n  \"**Chất lượng sản phẩm không đạt yêu cầu:** Khách hàng chỉ ra rằng sản phẩm không đáp ứng được kỳ vọng về chất lượng || **Giải pháp:** Tiến hành kiểm tra chất lượng nghiêm ngặt hơn trong quy trình sản xuất, áp dụng tiêu chuẩn chất lượng quốc tế để đảm bảo sản phẩm đạt yêu cầu trước khi xuất xưởng.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn rõ ràng về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết và dễ hiểu, có thể là video hướng dẫn hoặc infographic, để người dùng dễ dàng tiếp cận và sử dụng sản phẩm đúng cách.\",\n  \"**Dịch vụ khách hàng kém:** Khách hàng phàn nàn về việc không nhận được phản hồi kịp thời từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ dịch vụ khách hàng, thiết lập quy trình phản hồi nhanh chóng và hiệu quả hơn, đồng thời đào tạo nhân viên để cải thiện kỹ năng giao tiếp và giải quyết vấn đề.\",\n  \"**Thiết kế không thân thiện với người dùng:** Khách hàng cảm thấy sản phẩm khó sử dụng và không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến về thiết kế, từ đó cải tiến giao diện và tính năng sản phẩm để nâng cao trải nghiệm người dùng.\",\n  \"**Giá thành không hợp lý:** Khách hàng cho rằng giá sản phẩm quá cao so với giá trị nhận được || **Giải pháp:** Xem xét lại chiến lược định giá, có thể điều chỉnh giá hoặc cung cấp các gói khuyến mãi, giảm giá để thu hút khách hàng, đồng thời làm rõ giá trị mà sản phẩm mang lại để tăng cường sự tin tưởng của người tiêu dùng.\"\n][\n  \"**Chất lượng sản phẩm không đạt yêu cầu:** Khách hàng chỉ ra rằng sản phẩm không đáp ứng được kỳ vọng về chất lượng || **Giải pháp:** Tiến hành kiểm tra chất lượng nghiêm ngặt hơn trong quy trình sản xuất, áp dụng tiêu chuẩn chất lượng quốc tế để đảm bảo sản phẩm đạt yêu cầu trước khi xuất xưởng.\",\n  \"**Thiếu thông tin hướng dẫn sử dụng:** Khách hàng không nhận được hướng dẫn rõ ràng về cách sử dụng sản phẩm || **Giải pháp:** Cung cấp tài liệu hướng dẫn chi tiết và dễ hiểu, có thể là video hướng dẫn hoặc infographic, để người dùng dễ dàng tiếp cận và sử dụng sản phẩm đúng cách.\",\n  \"**Dịch vụ khách hàng kém:** Khách hàng phàn nàn về việc không nhận được phản hồi kịp thời từ bộ phận hỗ trợ || **Giải pháp:** Tăng cường đội ngũ dịch vụ khách hàng, thiết lập quy trình phản hồi nhanh chóng và hiệu quả hơn, đồng thời đào tạo nhân viên để cải thiện kỹ năng giao tiếp và giải quyết vấn đề.\",\n  \"**Thiết kế không thân thiện với người dùng:** Khách hàng cảm thấy sản phẩm khó sử dụng và không tiện lợi || **Giải pháp:** Tiến hành khảo sát người dùng để thu thập ý kiến về thiết kế, từ đó cải tiến giao diện và tính năng sản phẩm để nâng cao trải nghiệm người dùng.\",\n  \"**Giá thành không hợp lý:** Khách hàng cho rằng giá sản phẩm quá cao so với giá trị nhận được || **Giải pháp:** Xem xét lại chiến lược định giá, có thể điều chỉnh giá hoặc cung cấp các gói khuyến mãi, giảm giá để thu hút khách hàng, đồng thời làm rõ giá trị mà sản phẩm mang lại để tăng cường sự tin tưởng của người tiêu dùng.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "10342797395"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

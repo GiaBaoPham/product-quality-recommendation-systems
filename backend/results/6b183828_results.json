@@ -1,0 +1,129 @@
+{
+  "job_id": "6b183828",
+  "summary": {
+    "total_products": 2,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,27": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,27",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm nhận được đánh giá rất thấp, nhưng thiếu thông tin chi tiết về lý do. Điều này cho thấy cần có cơ chế thu thập phản hồi hiệu quả hơn.",
+        "Việc chỉ có một đánh giá duy nhất cho thấy sản phẩm có thể chưa được nhiều người biết đến hoặc người dùng không có động lực để đánh giá.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Cải thiện cơ chế thu thập phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Người dùng không dễ dàng tìm thấy cách để đánh giá sản phẩm, hoặc quy trình đánh giá quá phức tạp.",
+        "**Giải pháp đề xuất:**",
+        "Tích hợp hệ thống đánh giá trực tiếp vào ứng dụng/website bán hàng, hiển thị nổi bật sau khi người dùng mua sản phẩm.",
+        "Gửi email/tin nhắn khảo sát ngắn gọn sau khi giao hàng, khuyến khích người dùng chia sẻ trải nghiệm.",
+        "Thêm phần \"Đánh giá sản phẩm\" trên trang sản phẩm, có hướng dẫn cụ thể và dễ thao tác.",
+        "**Tham chiếu:** Tìm kiếm các plugin/module đánh giá sản phẩm phổ biến trên các nền tảng e-commerce (ví dụ: \"product review plugins for Shopify\", \"customer feedback modules for WooCommerce\").",
+        "**Tăng cường tương tác với khách hàng:**",
+        "**Nguyên nhân tiềm năng:** Khách hàng cảm thấy không được quan tâm hoặc không có kênh liên lạc để phản hồi các vấn đề.",
+        "**Giải pháp đề xuất:**",
+        "Thiết lập hệ thống hỗ trợ khách hàng đa kênh (live chat, email, hotline) để giải đáp thắc mắc và xử lý khiếu nại kịp thời.",
+        "Chủ động liên hệ với khách hàng sau khi mua sản phẩm để hỏi thăm về trải nghiệm và thu thập ý kiến.",
+        "Tạo cộng đồng người dùng (forum, group Facebook) để khách hàng có thể trao đổi, chia sẻ kinh nghiệm và đóng góp ý kiến.",
+        "**Phân tích dữ liệu người dùng:**",
+        "**Nguyên nhân tiềm năng:** Chưa hiểu rõ nhu cầu và mong muốn của khách hàng.",
+        "**Giải pháp đề xuất:**",
+        "Sử dụng các công cụ phân tích dữ liệu (Google Analytics, Mixpanel) để theo dõi hành vi người dùng trên website/ứng dụng.",
+        "Thực hiện khảo sát thị trường, phỏng vấn người dùng để thu thập thông tin định tính về sản phẩm.",
+        "Phân tích các đánh giá sản phẩm của đối thủ cạnh tranh để tìm ra điểm mạnh, điểm yếu và cơ hội cải tiến.",
+        "**Kiểm tra chất lượng sản phẩm:**",
+        "**Nguyên nhân tiềm năng:** Sản phẩm có thể có lỗi hoặc không đáp ứng được kỳ vọng của người dùng.",
+        "**Giải pháp đề xuất:**",
+        "Thực hiện kiểm tra chất lượng sản phẩm kỹ lưỡng trước khi tung ra thị trường.",
+        "Thu thập phản hồi từ người dùng thử nghiệm (beta testers) để phát hiện các lỗi tiềm ẩn.",
+        "Xây dựng quy trình xử lý lỗi nhanh chóng và hiệu quả.",
+        "**Cải thiện trải nghiệm người dùng (UX/UI):**",
+        "**Nguyên nhân tiềm năng:** Giao diện sản phẩm khó sử dụng, gây khó chịu cho người dùng.",
+        "**Giải pháp đề xuất:**",
+        "Nghiên cứu và áp dụng các nguyên tắc thiết kế UX/UI hiện đại.",
+        "Thực hiện kiểm tra khả năng sử dụng (usability testing) để xác định các vấn đề về UX/UI.",
+        "Cải thiện giao diện sản phẩm dựa trên phản hồi của người dùng.",
+        "🚀 Chiến Lược Dài Hạn",
+        "Xây dựng văn hóa lấy khách hàng làm trung tâm, luôn lắng nghe và phản hồi ý kiến của khách hàng.",
+        "Liên tục cải tiến sản phẩm dựa trên dữ liệu và phản hồi thu thập được.",
+        "Đầu tư vào nghiên cứu và phát triển để tạo ra các sản phẩm đáp ứng nhu cầu ngày càng cao của thị trường.",
+        "🛠 Phân Tích Vấn Đề",
+        "Sản phẩm nhận được đánh giá rất thấp, nhưng thiếu thông tin chi tiết về lý do. Điều này cho thấy cần có cơ chế thu thập phản hồi hiệu quả hơn.",
+        "Việc chỉ có một đánh giá duy nhất cho thấy sản phẩm có thể chưa được nhiều người biết đến hoặc người dùng không có động lực để đánh giá.",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Cải thiện cơ chế thu thập phản hồi:**",
+        "**Nguyên nhân tiềm năng:** Người dùng không dễ dàng tìm thấy cách để đánh giá sản phẩm, hoặc quy trình đánh giá quá phức tạp.",
+        "**Giải pháp đề xuất:**",
+        "Tích hợp hệ thống đánh giá trực tiếp vào ứng dụng/website bán hàng, hiển thị nổi bật sau khi người dùng mua sản phẩm.",
+        "Gửi email/tin nhắn khảo sát ngắn gọn sau khi giao hàng, khuyến khích người dùng chia sẻ trải nghiệm.",
+        "Thêm phần \"Đánh giá sản phẩm\" trên trang sản phẩm, có hướng dẫn cụ thể và dễ thao tác.",
+        "**Tham chiếu:** Tìm kiếm các plugin/module đánh giá sản phẩm phổ biến trên các nền tảng e-commerce (ví dụ: \"product review plugins for Shopify\", \"customer feedback modules for WooCommerce\").",
+        "**Tăng cường tương tác với khách hàng:**",
+        "**Nguyên nhân tiềm năng:** Khách hàng cảm thấy không được quan tâm hoặc không có kênh liên lạc để phản hồi các vấn đề.",
+        "**Giải pháp đề xuất:**",
+        "Thiết lập hệ thống hỗ trợ khách hàng đa kênh (live chat, email, hotline) để giải đáp thắc mắc và xử lý khiếu nại kịp thời.",
+        "Chủ động liên hệ với khách hàng sau khi mua sản phẩm để hỏi thăm về trải nghiệm và thu thập ý kiến.",
+        "Tạo cộng đồng người dùng (forum, group Facebook) để khách hàng có thể trao đổi, chia sẻ kinh nghiệm và đóng góp ý kiến.",
+        "**Phân tích dữ liệu người dùng:**",
+        "**Nguyên nhân tiềm năng:** Chưa hiểu rõ nhu cầu và mong muốn của khách hàng.",
+        "**Giải pháp đề xuất:**",
+        "Sử dụng các công cụ phân tích dữ liệu (Google Analytics, Mixpanel) để theo dõi hành vi người dùng trên website/ứng dụng.",
+        "Thực hiện khảo sát thị trường, phỏng vấn người dùng để thu thập thông tin định tính về sản phẩm.",
+        "Phân tích các đánh giá sản phẩm của đối thủ cạnh tranh để tìm ra điểm mạnh, điểm yếu và cơ hội cải tiến.",
+        "**Kiểm tra chất lượng sản phẩm:**",
+        "**Nguyên nhân tiềm năng:** Sản phẩm có thể có lỗi hoặc không đáp ứng được kỳ vọng của người dùng.",
+        "**Giải pháp đề xuất:**",
+        "Thực hiện kiểm tra chất lượng sản phẩm kỹ lưỡng trước khi tung ra thị trường.",
+        "Thu thập phản hồi từ người dùng thử nghiệm (beta testers) để phát hiện các lỗi tiềm ẩn.",
+        "Xây dựng quy trình xử lý lỗi nhanh chóng và hiệu quả.",
+        "**Cải thiện trải nghiệm người dùng (UX/UI):**",
+        "**Nguyên nhân tiềm năng:** Giao diện sản phẩm khó sử dụng, gây khó chịu cho người dùng.",
+        "**Giải pháp đề xuất:**",
+        "Nghiên cứu và áp dụng các nguyên tắc thiết kế UX/UI hiện đại.",
+        "Thực hiện kiểm tra khả năng sử dụng (usability testing) để xác định các vấn đề về UX/UI.",
+        "Cải thiện giao diện sản phẩm dựa trên phản hồi của người dùng.",
+        "🚀 Chiến Lược Dài Hạn",
+        "Xây dựng văn hóa lấy khách hàng làm trung tâm, luôn lắng nghe và phản hồi ý kiến của khách hàng.",
+        "Liên tục cải tiến sản phẩm dựa trên dữ liệu và phản hồi thu thập được.",
+        "Đầu tư vào nghiên cứu và phát triển để tạo ra các sản phẩm đáp ứng nhu cầu ngày càng cao của thị trường."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "11216332917"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,29": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,29",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "**Nội dung chi tiết của các nhận xét tiêu cực:** Khách hàng phàn nàn về vấn đề gì? (Ví dụ: chất lượng sản phẩm kém, dịch vụ khách hàng tệ, giao hàng chậm,...)",
+        "**Tần suất xuất hiện của từng vấn đề:** Vấn đề nào được nhắc đến nhiều nhất?",
+        "**Thông tin về sản phẩm:** Sản phẩm này là gì? (Ví dụ: phần mềm, thiết bị điện tử, đồ gia dụng,...)",
+        "**Nội dung chi tiết của các nhận xét tiêu cực:** Khách hàng phàn nàn về vấn đề gì? (Ví dụ: chất lượng sản phẩm kém, dịch vụ khách hàng tệ, giao hàng chậm,...)",
+        "**Tần suất xuất hiện của từng vấn đề:** Vấn đề nào được nhắc đến nhiều nhất?",
+        "**Thông tin về sản phẩm:** Sản phẩm này là gì? (Ví dụ: phần mềm, thiết bị điện tử, đồ gia dụng,...)"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "6862879385"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

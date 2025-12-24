@@ -1,0 +1,81 @@
+{
+  "job_id": "41b9ad60",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Áo Thun Unisex Bad Habits STREET 100% Cotton - Local Brand Chính Hãng, Dark Green,L": {
+      "product_id": "Áo Thun Unisex Bad Habits STREET 100% Cotton - Local Brand Chính Hãng, Dark Green,L",
+      "product_name": "10209366131",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "🛠 Phân Tích Vấn Đề",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Thu thập thêm phản hồi từ người dùng:**",
+        "**Nguyên nhân tiềm năng:** Thiếu dữ liệu để đánh giá toàn diện sản phẩm.",
+        "**Giải pháp đề xuất:** Chủ động khuyến khích người dùng đánh giá và đưa ra phản hồi chi tiết hơn sau khi sử dụng sản phẩm. Có thể sử dụng các khảo sát ngắn, chương trình khuyến mãi hoặc tích điểm để tăng tỷ lệ phản hồi.",
+        "**Tham chiếu:** Sử dụng các công cụ khảo sát trực tuyến như Google Forms, SurveyMonkey để thu thập phản hồi.",
+        "**Tối ưu hóa trải nghiệm người dùng (UX):**",
+        "**Nguyên nhân tiềm năng:** Ngay cả khi sản phẩm được đánh giá cao, vẫn có thể có những điểm nhỏ trong trải nghiệm người dùng chưa thực sự tối ưu.",
+        "**Giải pháp đề xuất:** Thực hiện kiểm tra UX (User Experience) bằng cách mời một nhóm người dùng thử nghiệm sản phẩm và ghi lại các thao tác, cảm xúc của họ. Từ đó, xác định các điểm nghẽn hoặc khó khăn trong quá trình sử dụng và đưa ra các cải tiến về giao diện, tính năng.",
+        "**Tham chiếu:** Nghiên cứu các phương pháp UX testing phổ biến như \"think aloud protocol\", \"eye tracking\".",
+        "**Nâng cấp tính năng hiện có:**",
+        "**Nguyên nhân tiềm năng:** Để sản phẩm luôn cạnh tranh và đáp ứng nhu cầu ngày càng cao của người dùng, việc liên tục cải tiến tính năng là rất quan trọng.",
+        "**Giải pháp đề xuất:** Dựa trên đánh giá tích cực hiện có, xác định những tính năng được người dùng yêu thích nhất và tìm cách nâng cấp chúng. Ví dụ: nếu sản phẩm là một ứng dụng, có thể thêm các tùy chọn tùy chỉnh, cải thiện hiệu suất hoặc tích hợp với các dịch vụ khác.",
+        "**Tham chiếu:** Nghiên cứu các xu hướng công nghệ mới trong lĩnh vực liên quan đến sản phẩm để tìm kiếm ý tưởng nâng cấp.",
+        "**Đảm bảo chất lượng sản phẩm:**",
+        "**Nguyên nhân tiềm năng:** Để duy trì đánh giá tích cực, việc đảm bảo chất lượng sản phẩm luôn ổn định là yếu tố then chốt.",
+        "**Giải pháp đề xuất:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt cho tất cả các giai đoạn sản xuất, từ nguyên vật liệu đầu vào đến sản phẩm hoàn thiện. Sử dụng các công cụ kiểm tra tự động để phát hiện lỗi sớm và giảm thiểu rủi ro.",
+        "**Tham chiếu:** Tìm hiểu về các tiêu chuẩn chất lượng quốc tế như ISO 9001.",
+        "**Phát triển các tính năng mới:**",
+        "**Nguyên nhân tiềm năng:** Để thu hút thêm người dùng và mở rộng thị trường, việc phát triển các tính năng mới là cần thiết.",
+        "**Giải pháp đề xuất:** Nghiên cứu thị trường để xác định những nhu cầu chưa được đáp ứng của người dùng. Tổ chức các buổi brainstorming với đội ngũ phát triển sản phẩm để đưa ra các ý tưởng tính năng mới. Ưu tiên phát triển các tính năng có tính sáng tạo và khác biệt so với đối thủ cạnh tranh.",
+        "**Tham chiếu:** Theo dõi các sản phẩm tương tự trên thị trường để học hỏi và tìm kiếm ý tưởng.",
+        "🚀 Chiến Lược Dài Hạn",
+        "Xây dựng cộng đồng người dùng trung thành bằng cách tạo ra một kênh giao tiếp hai chiều, nơi người dùng có thể dễ dàng chia sẻ phản hồi và nhận được sự hỗ trợ nhanh chóng.",
+        "Liên tục theo dõi các đánh giá và phản hồi của người dùng để kịp thời phát hiện và giải quyết các vấn đề phát sinh.",
+        "Đầu tư vào nghiên cứu và phát triển để tạo ra những sản phẩm và tính năng đột phá, đáp ứng nhu cầu ngày càng cao của thị trường.",
+        "🛠 Phân Tích Vấn Đề",
+        "💡 Đề Xuất Cải Tiến (Actionable Insights)",
+        "**Thu thập thêm phản hồi từ người dùng:**",
+        "**Nguyên nhân tiềm năng:** Thiếu dữ liệu để đánh giá toàn diện sản phẩm.",
+        "**Giải pháp đề xuất:** Chủ động khuyến khích người dùng đánh giá và đưa ra phản hồi chi tiết hơn sau khi sử dụng sản phẩm. Có thể sử dụng các khảo sát ngắn, chương trình khuyến mãi hoặc tích điểm để tăng tỷ lệ phản hồi.",
+        "**Tham chiếu:** Sử dụng các công cụ khảo sát trực tuyến như Google Forms, SurveyMonkey để thu thập phản hồi.",
+        "**Tối ưu hóa trải nghiệm người dùng (UX):**",
+        "**Nguyên nhân tiềm năng:** Ngay cả khi sản phẩm được đánh giá cao, vẫn có thể có những điểm nhỏ trong trải nghiệm người dùng chưa thực sự tối ưu.",
+        "**Giải pháp đề xuất:** Thực hiện kiểm tra UX (User Experience) bằng cách mời một nhóm người dùng thử nghiệm sản phẩm và ghi lại các thao tác, cảm xúc của họ. Từ đó, xác định các điểm nghẽn hoặc khó khăn trong quá trình sử dụng và đưa ra các cải tiến về giao diện, tính năng.",
+        "**Tham chiếu:** Nghiên cứu các phương pháp UX testing phổ biến như \"think aloud protocol\", \"eye tracking\".",
+        "**Nâng cấp tính năng hiện có:**",
+        "**Nguyên nhân tiềm năng:** Để sản phẩm luôn cạnh tranh và đáp ứng nhu cầu ngày càng cao của người dùng, việc liên tục cải tiến tính năng là rất quan trọng.",
+        "**Giải pháp đề xuất:** Dựa trên đánh giá tích cực hiện có, xác định những tính năng được người dùng yêu thích nhất và tìm cách nâng cấp chúng. Ví dụ: nếu sản phẩm là một ứng dụng, có thể thêm các tùy chọn tùy chỉnh, cải thiện hiệu suất hoặc tích hợp với các dịch vụ khác.",
+        "**Tham chiếu:** Nghiên cứu các xu hướng công nghệ mới trong lĩnh vực liên quan đến sản phẩm để tìm kiếm ý tưởng nâng cấp.",
+        "**Đảm bảo chất lượng sản phẩm:**",
+        "**Nguyên nhân tiềm năng:** Để duy trì đánh giá tích cực, việc đảm bảo chất lượng sản phẩm luôn ổn định là yếu tố then chốt.",
+        "**Giải pháp đề xuất:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt cho tất cả các giai đoạn sản xuất, từ nguyên vật liệu đầu vào đến sản phẩm hoàn thiện. Sử dụng các công cụ kiểm tra tự động để phát hiện lỗi sớm và giảm thiểu rủi ro.",
+        "**Tham chiếu:** Tìm hiểu về các tiêu chuẩn chất lượng quốc tế như ISO 9001.",
+        "**Phát triển các tính năng mới:**",
+        "**Nguyên nhân tiềm năng:** Để thu hút thêm người dùng và mở rộng thị trường, việc phát triển các tính năng mới là cần thiết.",
+        "**Giải pháp đề xuất:** Nghiên cứu thị trường để xác định những nhu cầu chưa được đáp ứng của người dùng. Tổ chức các buổi brainstorming với đội ngũ phát triển sản phẩm để đưa ra các ý tưởng tính năng mới. Ưu tiên phát triển các tính năng có tính sáng tạo và khác biệt so với đối thủ cạnh tranh.",
+        "**Tham chiếu:** Theo dõi các sản phẩm tương tự trên thị trường để học hỏi và tìm kiếm ý tưởng.",
+        "🚀 Chiến Lược Dài Hạn",
+        "Xây dựng cộng đồng người dùng trung thành bằng cách tạo ra một kênh giao tiếp hai chiều, nơi người dùng có thể dễ dàng chia sẻ phản hồi và nhận được sự hỗ trợ nhanh chóng.",
+        "Liên tục theo dõi các đánh giá và phản hồi của người dùng để kịp thời phát hiện và giải quyết các vấn đề phát sinh.",
+        "Đầu tư vào nghiên cứu và phát triển để tạo ra những sản phẩm và tính năng đột phá, đáp ứng nhu cầu ngày càng cao của thị trường."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "9802232481"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

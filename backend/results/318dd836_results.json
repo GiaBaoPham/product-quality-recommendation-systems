@@ -1,0 +1,45 @@
+{
+  "job_id": "318dd836",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 7,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 6,
+      "negative": 1
+    }
+  },
+  "products": {
+    "41712714485": {
+      "product_id": "41712714485",
+      "product_name": " Áo Thun Antisocial Boxy Tee - Local Brand Chính Hãng",
+      "total_reviews": 7,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 6,
+        "negative": 1
+      },
+      "recommendations": [
+        "**Chất liệu áo quá mỏng:** Khách hàng cho rằng chất liệu áo mỏng hơn so với các sản phẩm trước đây, gây lo ngại về độ bền và khả năng sử dụng lâu dài || **Giải pháp:** Nghiên cứu và lựa chọn chất liệu vải dày hơn, có độ bền cao hơn, đồng thời kiểm tra các nhà cung cấp để đảm bảo chất lượng vải tốt nhất cho sản phẩm.",
+        "**Khả năng bong tróc hình in:** Một số khách hàng đã phản ánh rằng hình in có khả năng bong tróc sau khi giặt, làm giảm giá trị sản phẩm || **Giải pháp:** Sử dụng công nghệ in chất lượng cao hơn, như in chuyển nhiệt hoặc in lụa, để đảm bảo hình in bền và không bị bong tróc khi giặt.",
+        "**Giá thành cao so với chất lượng:** Khách hàng cảm thấy giá sản phẩm không tương xứng với chất lượng hiện tại || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét giảm giá hoặc cung cấp các chương trình khuyến mãi để tăng tính cạnh tranh, đồng thời cải thiện chất lượng sản phẩm để phù hợp với mức giá.",
+        "**Khả năng co rút sau khi giặt:** Một số khách hàng đã chỉ ra rằng áo có hiện tượng co rút sau khi giặt, gây khó chịu khi mặc || **Giải pháp:** Thực hiện quy trình giặt thử nghiệm trước khi sản xuất hàng loạt để xác định mức độ co rút, đồng thời xem xét việc xử lý vải trước khi may để giảm thiểu hiện tượng này.",
+        "**Thiếu thông tin chi tiết về sản phẩm:** Khách hàng cảm thấy hình ảnh và video không đủ rõ ràng để đánh giá sản phẩm || **Giải pháp:** Cải thiện nội dung truyền thông bằng cách cung cấp hình ảnh chi tiết hơn, video hướng dẫn sử dụng và thông tin về chất liệu, cách bảo quản để khách hàng có thể đưa ra quyết định mua hàng chính xác hơn.",
+        "**Chất liệu áo quá mỏng:** Khách hàng cho rằng chất liệu áo mỏng hơn so với các sản phẩm trước đây, gây lo ngại về độ bền và khả năng sử dụng lâu dài || **Giải pháp:** Nghiên cứu và lựa chọn chất liệu vải dày hơn, có độ bền cao hơn, đồng thời kiểm tra các nhà cung cấp để đảm bảo chất lượng vải tốt nhất cho sản phẩm.",
+        "**Khả năng bong tróc hình in:** Một số khách hàng đã phản ánh rằng hình in có khả năng bong tróc sau khi giặt, làm giảm giá trị sản phẩm || **Giải pháp:** Sử dụng công nghệ in chất lượng cao hơn, như in chuyển nhiệt hoặc in lụa, để đảm bảo hình in bền và không bị bong tróc khi giặt.",
+        "**Giá thành cao so với chất lượng:** Khách hàng cảm thấy giá sản phẩm không tương xứng với chất lượng hiện tại || **Giải pháp:** Đánh giá lại chiến lược định giá, có thể xem xét giảm giá hoặc cung cấp các chương trình khuyến mãi để tăng tính cạnh tranh, đồng thời cải thiện chất lượng sản phẩm để phù hợp với mức giá.",
+        "**Khả năng co rút sau khi giặt:** Một số khách hàng đã chỉ ra rằng áo có hiện tượng co rút sau khi giặt, gây khó chịu khi mặc || **Giải pháp:** Thực hiện quy trình giặt thử nghiệm trước khi sản xuất hàng loạt để xác định mức độ co rút, đồng thời xem xét việc xử lý vải trước khi may để giảm thiểu hiện tượng này.",
+        "**Thiếu thông tin chi tiết về sản phẩm:** Khách hàng cảm thấy hình ảnh và video không đủ rõ ràng để đánh giá sản phẩm || **Giải pháp:** Cải thiện nội dung truyền thông bằng cách cung cấp hình ảnh chi tiết hơn, video hướng dẫn sử dụng và thông tin về chất liệu, cách bảo quản để khách hàng có thể đưa ra quyết định mua hàng chính xác hơn."
+      ],
+      "sample_negative_comments": [
+        "Chất liệu:mỏng rất nhiều so với một số sản phẩm trước"
+      ],
+      "sample_positive_comments": [
+        "áo như hình\nmở ra thấy phần in hơi bị dính dính\nkhả năng cao giặt nó bị bong\nchất lượng như này thì giá hơi cao",
+        "áo mỏng",
+        "áo đẹp lắm nha mấy ní, tiếc là hết rồi hâhhaha\nnhưng mà giặt 1l sẽ bị rút lại 1 xíu, shop nên xem lại"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "job_id": "2b166fe9",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 1,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 1
+    }
+  },
+  "products": {
+    "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,32": {
+      "product_id": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101, ĐEN,32",
+      "product_name": "4649188271",
+      "total_reviews": 1,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "**Chất lượng sản phẩm không đạt yêu cầu:** Sản phẩm bị đánh giá 1 sao, cho thấy có thể có vấn đề nghiêm trọng về chất lượng, không đáp ứng được kỳ vọng cơ bản của khách hàng. || **Giải pháp:** Tiến hành kiểm tra chất lượng toàn diện từ khâu nguyên liệu đầu vào, quy trình sản xuất, đến kiểm tra cuối cùng trước khi xuất xưởng. Thiết lập tiêu chuẩn chất lượng rõ ràng và có hệ thống để đảm bảo mọi sản phẩm đều đạt yêu cầu. Nếu có thể, hãy thu thập thêm thông tin chi tiết từ khách hàng đã đánh giá 1 sao để xác định vấn đề cụ thể và có biện pháp khắc phục triệt để.",
+        "**Mô tả sản phẩm không chính xác:** Có thể sản phẩm thực tế khác biệt nhiều so với mô tả trên website/ứng dụng, gây thất vọng cho khách hàng. || **Giải pháp:** Rà soát lại toàn bộ thông tin sản phẩm (hình ảnh, thông số kỹ thuật, tính năng, công dụng) trên các kênh bán hàng. Đảm bảo thông tin chính xác, trung thực và đầy đủ. Sử dụng hình ảnh/video chất lượng cao, thể hiện rõ các chi tiết của sản phẩm. Cân nhắc bổ sung thêm thông tin về hướng dẫn sử dụng, bảo quản để khách hàng có trải nghiệm tốt nhất.",
+        "**Giá trị sản phẩm không tương xứng với giá tiền:** Khách hàng cảm thấy sản phẩm không đáng với số tiền họ bỏ ra. || **Giải pháp:** Đánh giá lại chiến lược giá của sản phẩm. So sánh với các sản phẩm tương tự trên thị trường để đảm bảo tính cạnh tranh. Nếu giá cao hơn, cần chứng minh được giá trị vượt trội của sản phẩm (ví dụ: chất lượng tốt hơn, tính năng độc đáo, dịch vụ hỗ trợ tốt hơn). Cân nhắc các chương trình khuyến mãi, giảm giá để tăng tính hấp dẫn.",
+        "**Dịch vụ khách hàng kém:** Khách hàng có thể gặp khó khăn trong quá trình mua hàng, đổi trả, hoặc nhận được hỗ trợ không nhiệt tình, thiếu chuyên nghiệp. || **Giải pháp:** Đào tạo lại đội ngũ nhân viên chăm sóc khách hàng về kỹ năng giao tiếp, giải quyết vấn đề. Thiết lập quy trình hỗ trợ khách hàng nhanh chóng, hiệu quả (ví dụ: thời gian phản hồi nhanh, đa dạng kênh liên lạc). Chủ động liên hệ với khách hàng sau khi mua hàng để thu thập phản hồi và giải quyết các vấn đề phát sinh.",
+        "**Thiếu kiểm soát về trải nghiệm khách hàng:** Các yếu tố như đóng gói sản phẩm sơ sài, thời gian giao hàng chậm trễ, hoặc sản phẩm bị hư hỏng trong quá trình vận chuyển có thể ảnh hưởng tiêu cực đến trải nghiệm của khách hàng. || **Giải pháp:** Cải thiện quy trình đóng gói sản phẩm để đảm bảo an toàn trong quá trình vận chuyển. Lựa chọn đối tác vận chuyển uy tín, có cam kết về thời gian giao hàng. Theo dõi sát sao quá trình vận chuyển và chủ động thông báo cho khách hàng về tình trạng đơn hàng. Xây dựng chính sách đổi trả hàng linh hoạt, tạo điều kiện thuận lợi cho khách hàng khi có vấn đề phát sinh."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "7085228095"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

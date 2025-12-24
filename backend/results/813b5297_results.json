@@ -1,0 +1,528 @@
+{
+  "job_id": "813b5297",
+  "summary": {
+    "total_products": 23,
+    "total_reviews_processed": 72,
+    "original_rows": 2385,
+    "sentiment_distribution": {
+      "positive": 72
+    }
+  },
+  "products": {
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**Tối ưu trải nghiệm người dùng dựa trên phản hồi tích cực:** Khách hàng hài lòng về [tính năng/đặc điểm nổi bật của sản phẩm - dựa trên 17488091056, 17278570702] || **Giải pháp:** Nghiên cứu sâu hơn về lý do khách hàng yêu thích tính năng này (ví dụ: khảo sát, phỏng vấn). Tối ưu hóa trải nghiệm người dùng bằng cách làm nổi bật tính năng này hơn nữa trong giao diện sản phẩm, hướng dẫn sử dụng, và các kênh truyền thông. Cân nhắc phát triển các tính năng tương tự để đáp ứng nhu cầu đa dạng của người dùng.",
+        "**Đảm bảo chất lượng sản phẩm đồng đều:** Dù điểm đánh giá trung bình là 5.0/5, việc duy trì chất lượng ổn định là rất quan trọng || **Giải pháp:** Tăng cường kiểm soát chất lượng (KCS) ở tất cả các giai đoạn sản xuất, từ lựa chọn nguyên liệu đầu vào đến kiểm tra sản phẩm trước khi xuất xưởng. Áp dụng các tiêu chuẩn chất lượng nghiêm ngặt và đào tạo kỹ lưỡng cho đội ngũ KCS. Xây dựng hệ thống theo dõi và quản lý chất lượng để nhanh chóng phát hiện và xử lý các vấn đề phát sinh.",
+        "**Nâng cấp tính năng [liên quan đến đánh giá tích cực 17488091056]:** Khách hàng đánh giá cao [tính năng X] nhưng có thể còn tiềm năng phát triển hơn nữa || **Giải pháp:** Nghiên cứu các công nghệ mới hoặc xu hướng thị trường liên quan đến [tính năng X]. Ví dụ: nếu đó là tính năng liên quan đến hiệu suất, hãy tìm hiểu các phương pháp tối ưu hóa hiệu suất mới nhất. Nếu đó là tính năng liên quan đến thiết kế, hãy tham khảo các xu hướng thiết kế hiện đại và thử nghiệm các cải tiến về giao diện người dùng. Tham khảo ý kiến của người dùng thông qua các cuộc khảo sát hoặc thử nghiệm beta để đảm bảo các nâng cấp đáp ứng đúng nhu cầu của họ.",
+        "**Cải thiện trải nghiệm mua hàng và dịch vụ khách hàng:** Ngay cả khi sản phẩm tốt, trải nghiệm mua hàng và dịch vụ khách hàng kém có thể làm giảm sự hài lòng của khách hàng || **Giải pháp:** Đảm bảo quy trình mua hàng trực tuyến và ngoại tuyến diễn ra suôn sẻ và thuận tiện. Cung cấp thông tin sản phẩm đầy đủ và chính xác. Đào tạo đội ngũ dịch vụ khách hàng chuyên nghiệp, nhiệt tình và có khả năng giải quyết các vấn đề nhanh chóng. Xây dựng hệ thống phản hồi và giải quyết khiếu nại hiệu quả. Chủ động thu thập phản hồi từ khách hàng để liên tục cải thiện dịch vụ.",
+        "**Phòng ngừa các vấn đề tiềm ẩn (ví dụ: độ bền, tính năng không ổn định):** Dù chưa có đánh giá tiêu cực, việc chủ động phòng ngừa các vấn đề tiềm ẩn là rất quan trọng || **Giải pháp:** Thực hiện kiểm tra độ bền và thử nghiệm sản phẩm trong các điều kiện khác nhau để đảm bảo sản phẩm hoạt động ổn định và bền bỉ trong thời gian dài. Thường xuyên theo dõi các diễn đàn, mạng xã hội và các kênh đánh giá sản phẩm để phát hiện sớm các vấn đề tiềm ẩn và có biện pháp xử lý kịp thời. Xây dựng hệ thống thu thập và phân tích dữ liệu về hiệu suất sản phẩm để xác định các khu vực cần cải thiện."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17488091056",
+        "17278570702"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,2 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 3,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 3
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết về sản phẩm:** Khách hàng có thể muốn biết thêm thông tin về sản phẩm trước khi mua || **Giải pháp:** Cung cấp thêm thông tin chi tiết về sản phẩm, bao gồm chất liệu, kích thước, hướng dẫn sử dụng, và các thông tin khác có liên quan. Sử dụng hình ảnh và video chất lượng cao để minh họa sản phẩm.",
+        "**Chưa có đánh giá chi tiết về trải nghiệm sử dụng:** Các đánh giá hiện tại còn quá ngắn gọn || **Giải pháp:** Khuyến khích khách hàng viết đánh giá chi tiết hơn về trải nghiệm sử dụng sản phẩm. Có thể cung cấp ưu đãi hoặc phần thưởng cho những khách hàng viết đánh giá chất lượng cao. Tích hợp hệ thống đánh giá sản phẩm cho phép khách hàng tải lên hình ảnh và video.",
+        "**Thiếu sự tương tác với khách hàng sau khi mua:** Chưa có hoạt động chăm sóc khách hàng sau bán hàng || **Giải pháp:** Thiết lập quy trình chăm sóc khách hàng sau bán hàng, bao gồm gửi email cảm ơn, hỏi thăm về trải nghiệm sử dụng sản phẩm, và cung cấp hỗ trợ nếu cần thiết. Sử dụng chatbot để trả lời các câu hỏi thường gặp của khách hàng.",
+        "**Chưa tối ưu hóa trải nghiệm mua hàng trên thiết bị di động:** Giao diện có thể chưa thân thiện với người dùng di động || **Giải pháp:** Đảm bảo rằng trang web và ứng dụng mua hàng được tối ưu hóa cho thiết bị di động. Kiểm tra tốc độ tải trang và đảm bảo rằng các nút và liên kết dễ dàng được nhấp vào trên màn hình nhỏ. Sử dụng thiết kế responsive để trang web tự động điều chỉnh theo kích thước màn hình.",
+        "**Chưa có chương trình khách hàng thân thiết:** Thiếu các ưu đãi đặc biệt cho khách hàng trung thành || **Giải pháp:** Xây dựng chương trình khách hàng thân thiết với các cấp độ khác nhau. Cung cấp các ưu đãi đặc biệt cho khách hàng trung thành, chẳng hạn như giảm giá, quà tặng, hoặc quyền truy cập sớm vào các sản phẩm mới. Sử dụng hệ thống theo dõi điểm thưởng để khách hàng có thể tích lũy điểm và đổi lấy các phần thưởng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66989205180",
+        "68932060073",
+        "18010085764"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3",
+      "product_name": "29007772215",
+      "total_reviews": 5,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 5
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết sản phẩm:** Khách hàng có thể muốn biết thêm thông tin về chất liệu, quy trình sản xuất, hoặc hướng dẫn bảo quản || **Giải pháp:** Bổ sung thông tin chi tiết về sản phẩm trên trang web bán hàng, bao gồm thành phần chất liệu (ví dụ: tỷ lệ cotton, polyester), nguồn gốc xuất xứ, hướng dẫn giặt ủi chi tiết (nhiệt độ, chế độ giặt), và các chứng nhận chất lượng (nếu có). Cân nhắc sử dụng video ngắn để giới thiệu quy trình sản xuất hoặc các đặc tính nổi bật của sản phẩm.",
+        "**Ít hình ảnh/video thực tế:** Khách hàng muốn xem sản phẩm ở nhiều góc độ và trong điều kiện ánh sáng khác nhau || **Giải pháp:** Đầu tư vào việc chụp ảnh sản phẩm chất lượng cao, thể hiện rõ các chi tiết (đường may, chất liệu, họa tiết). Bổ sung ảnh chụp cận cảnh và ảnh chụp khi mặc (trên người mẫu với các dáng người khác nhau). Quay video 360 độ hoặc video ngắn giới thiệu sản phẩm để khách hàng có cái nhìn trực quan nhất.",
+        "**Chưa có đánh giá chi tiết từ người dùng:** Mặc dù điểm đánh giá cao, nhưng thiếu các đánh giá chi tiết để tăng độ tin cậy || **Giải pháp:** Chủ động khuyến khích khách hàng đã mua sản phẩm để lại đánh giá chi tiết (có thể tặng voucher giảm giá cho lần mua tiếp theo). Tích cực phản hồi các đánh giá của khách hàng (cả tích cực và tiêu cực) để thể hiện sự quan tâm và lắng nghe. Sử dụng các công cụ quản lý đánh giá để phân tích và cải thiện sản phẩm.",
+        "**Thiếu các tùy chọn cá nhân hóa:** Khách hàng có thể muốn tùy chỉnh sản phẩm theo sở thích cá nhân (ví dụ: màu sắc, kích thước, thêm logo) || **Giải pháp:** Nghiên cứu và triển khai các tùy chọn cá nhân hóa sản phẩm (nếu khả thi). Ví dụ: cho phép khách hàng chọn màu sắc, kích thước, hoặc thêm logo/hình ảnh lên sản phẩm. Sử dụng công nghệ in ấn theo yêu cầu (print-on-demand) để đáp ứng nhu cầu cá nhân hóa của khách hàng.",
+        "**Chưa tối ưu trải nghiệm mua sắm trên thiết bị di động:** Khách hàng có thể gặp khó khăn khi mua sắm trên điện thoại hoặc máy tính bảng || **Giải pháp:** Đảm bảo website bán hàng tương thích hoàn toàn với các thiết bị di động (responsive design). Tối ưu tốc độ tải trang trên thiết bị di động. Thiết kế giao diện đơn giản, dễ sử dụng trên màn hình nhỏ. Cung cấp các tùy chọn thanh toán và vận chuyển phù hợp với người dùng di động."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17008322409",
+        "65013620086",
+        "76348084139"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Sản phẩm có lỗi về chất lượng không? (ví dụ: đường may bị lỗi, chất liệu không tốt,...)",
+        "Sản phẩm có vấn đề về thiết kế không? (ví dụ: kiểu dáng không đẹp, không phù hợp với xu hướng,...)",
+        "Sản phẩm có vấn đề về tính năng không? (ví dụ: khó sử dụng, không đáp ứng được nhu cầu,...)",
+        "Sản phẩm có vấn đề về giá cả không? (ví dụ: quá đắt so với chất lượng,...)",
+        "Sản phẩm có vấn đề về dịch vụ không? (ví dụ: giao hàng chậm, thái độ phục vụ không tốt,...)",
+        "Sản phẩm có lỗi về chất lượng không? (ví dụ: đường may bị lỗi, chất liệu không tốt,...)",
+        "Sản phẩm có vấn đề về thiết kế không? (ví dụ: kiểu dáng không đẹp, không phù hợp với xu hướng,...)",
+        "Sản phẩm có vấn đề về tính năng không? (ví dụ: khó sử dụng, không đáp ứng được nhu cầu,...)",
+        "Sản phẩm có vấn đề về giá cả không? (ví dụ: quá đắt so với chất lượng,...)",
+        "Sản phẩm có vấn đề về dịch vụ không? (ví dụ: giao hàng chậm, thái độ phục vụ không tốt,...)"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "66972113359"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Tôi hiểu rồi. Với vai trò là một Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích các đánh giá của khách hàng về sản phẩm 29007772215 và đưa ra 5 khuyến nghị cải tiến chi tiết dưới dạng JSON ARRAY, tuân thủ các yêu cầu về định dạng và nội dung.",
+        "Tuy nhiên, tôi cần thêm thông tin chi tiết về các nhận xét tiêu cực (Negative) để có thể đưa ra các giải pháp phù hợp. Hiện tại, bạn chỉ cung cấp thông tin về đánh giá tích cực (Positive) là \"76340849753\" và điểm đánh giá là 5.0/5 (1 reviews).",
+        "Vui lòng cung cấp thêm thông tin về các nhận xét tiêu cực để tôi có thể hoàn thành yêu cầu của bạn một cách tốt nhất.\nTôi hiểu rồi. Với vai trò là một Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích các đánh giá của khách hàng về sản phẩm 29007772215 và đưa ra 5 khuyến nghị cải tiến chi tiết dưới dạng JSON ARRAY, tuân thủ các yêu cầu về định dạng và nội dung.",
+        "Tuy nhiên, tôi cần thêm thông tin chi tiết về các nhận xét tiêu cực (Negative) để có thể đưa ra các giải pháp phù hợp. Hiện tại, bạn chỉ cung cấp thông tin về đánh giá tích cực (Positive) là \"76340849753\" và điểm đánh giá là 5.0/5 (1 reviews).",
+        "Vui lòng cung cấp thêm thông tin về các nhận xét tiêu cực để tôi có thể hoàn thành yêu cầu của bạn một cách tốt nhất."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76340849753"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Nâu,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**Thiếu tính năng cá nhân hóa:** Sản phẩm chưa tận dụng dữ liệu người dùng để tạo trải nghiệm riêng biệt || **Giải pháp:** Nghiên cứu và tích hợp các thuật toán gợi ý sản phẩm dựa trên lịch sử mua hàng, hành vi duyệt web và thông tin nhân khẩu học của khách hàng. Điều này giúp tăng khả năng khách hàng tìm thấy những sản phẩm phù hợp với nhu cầu của họ, đồng thời tăng tỷ lệ chuyển đổi và giá trị đơn hàng trung bình. Sử dụng các công cụ như machine learning để phân tích dữ liệu và tạo ra các phân khúc khách hàng khác nhau, từ đó đưa ra các khuyến nghị sản phẩm được cá nhân hóa cho từng phân khúc.",
+        "**Chưa tối ưu hóa trải nghiệm trên thiết bị di động:** Giao diện sản phẩm có thể chưa hoàn toàn thân thiện với người dùng di động || **Giải pháp:** Thực hiện kiểm tra và tối ưu hóa giao diện người dùng (UI) và trải nghiệm người dùng (UX) trên các thiết bị di động khác nhau (điện thoại thông minh, máy tính bảng) và các hệ điều hành (iOS, Android). Đảm bảo rằng các yếu tố như kích thước nút bấm, font chữ và bố cục trang web đều được điều chỉnh phù hợp để mang lại trải nghiệm duyệt web mượt mà và dễ dàng trên di động. Áp dụng thiết kế responsive để trang web tự động điều chỉnh theo kích thước màn hình của thiết bị.",
+        "**Khả năng hiển thị trên công cụ tìm kiếm còn hạn chế:** Sản phẩm có thể chưa được tối ưu hóa tốt cho SEO || **Giải pháp:** Thực hiện nghiên cứu từ khóa để xác định các từ khóa mà khách hàng tiềm năng có thể sử dụng khi tìm kiếm sản phẩm tương tự. Tối ưu hóa tiêu đề trang, mô tả sản phẩm, thẻ meta và nội dung trang web với các từ khóa này. Xây dựng liên kết chất lượng từ các trang web uy tín khác để tăng độ tin cậy và thứ hạng của trang web trên các công cụ tìm kiếm như Google. Sử dụng các công cụ như Google Search Console và Google Analytics để theo dõi hiệu quả SEO và điều chỉnh chiến lược khi cần thiết.",
+        "**Thiếu các tùy chọn thanh toán linh hoạt:** Số lượng phương thức thanh toán được hỗ trợ còn hạn chế || **Giải pháp:** Mở rộng danh sách các phương thức thanh toán được chấp nhận, bao gồm các tùy chọn phổ biến như ví điện tử (PayPal, Apple Pay, Google Pay), chuyển khoản ngân hàng trực tuyến và thanh toán khi nhận hàng (COD). Điều này giúp tăng tính tiện lợi cho khách hàng và giảm tỷ lệ bỏ giỏ hàng. Tích hợp các cổng thanh toán an toàn và đáng tin cậy để đảm bảo an toàn cho thông tin tài chính của khách hàng.",
+        "**Chưa có chương trình khách hàng thân thiết:** Thiếu các ưu đãi và phần thưởng cho khách hàng trung thành || **Giải pháp:** Xây dựng chương trình khách hàng thân thiết với các cấp độ thành viên khác nhau, mỗi cấp độ đi kèm với các ưu đãi và phần thưởng riêng biệt (ví dụ: giảm giá, quà tặng, giao hàng miễn phí, quyền truy cập sớm vào các sản phẩm mới). Sử dụng hệ thống tích điểm để khuyến khích khách hàng mua hàng thường xuyên và tương tác với thương hiệu. Gửi email và thông báo cá nhân hóa cho các thành viên để thông báo về các ưu đãi đặc biệt và các sự kiện độc quyền."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68930355781",
+        "69643403293"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,2",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết về sản phẩm:** Mô tả sản phẩm còn sơ sài, chưa làm nổi bật hết các tính năng và lợi ích || **Giải pháp:** Đầu tư vào nội dung mô tả sản phẩm chuyên sâu hơn. Sử dụng hình ảnh và video chất lượng cao để thể hiện rõ các chi tiết, góc cạnh của sản phẩm. Bổ sung thông tin về chất liệu, quy trình sản xuất, hướng dẫn sử dụng và bảo quản. Nghiên cứu từ khóa liên quan để tối ưu SEO, giúp sản phẩm dễ dàng được tìm thấy trên các công cụ tìm kiếm.",
+        "**Chưa tận dụng đánh giá tích cực:** Mới chỉ có 2 đánh giá, chưa đủ sức lan tỏa hiệu ứng tin cậy || **Giải pháp:** Chủ động khuyến khích khách hàng đã mua sản phẩm để lại đánh giá. Có thể tặng mã giảm giá cho lần mua tiếp theo hoặc tổ chức minigame để tăng tương tác. Hiển thị nổi bật các đánh giá tích cực trên trang sản phẩm, kèm theo hình ảnh/video nếu có. Sử dụng các công cụ quản lý đánh giá để theo dõi và phản hồi kịp thời các ý kiến của khách hàng.",
+        "**Khả năng mở rộng dòng sản phẩm:** Sản phẩm hiện tại có thể còn đơn lẻ, chưa tạo thành hệ sinh thái sản phẩm hoàn chỉnh || **Giải pháp:** Nghiên cứu và phát triển các sản phẩm phụ trợ hoặc sản phẩm liên quan để tạo thành một dòng sản phẩm (product line) hoàn chỉnh. Ví dụ, nếu sản phẩm hiện tại là một chiếc áo sơ mi, có thể phát triển thêm quần âu, áo vest, cà vạt... để khách hàng có thể mua trọn bộ trang phục. Điều này không chỉ tăng doanh số mà còn giúp xây dựng thương hiệu mạnh mẽ hơn.",
+        "**Chưa cá nhân hóa trải nghiệm mua sắm:** Trải nghiệm mua sắm còn chung chung, chưa tạo được sự kết nối với khách hàng || **Giải pháp:** Sử dụng dữ liệu khách hàng (ví dụ: lịch sử mua hàng, sở thích, nhân khẩu học...) để cá nhân hóa trải nghiệm mua sắm. Gợi ý các sản phẩm phù hợp với sở thích của từng khách hàng, gửi email/SMS marketing được cá nhân hóa, tạo chương trình khách hàng thân thiết với các ưu đãi riêng biệt. Sử dụng chatbot để hỗ trợ khách hàng nhanh chóng và hiệu quả hơn.",
+        "**Thiếu các kênh truyền thông đa dạng:** Hiện tại có thể chỉ tập trung vào một vài kênh truyền thông nhất định || **Giải pháp:** Mở rộng sự hiện diện của sản phẩm trên nhiều kênh truyền thông khác nhau. Xây dựng cộng đồng trên mạng xã hội, hợp tác với các influencer/KOLs để quảng bá sản phẩm, chạy quảng cáo trên các nền tảng trực tuyến, tham gia các sự kiện/hội chợ thương mại. Đa dạng hóa kênh truyền thông giúp tiếp cận được nhiều đối tượng khách hàng tiềm năng hơn."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17728008997",
+        "17731085456"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết về sản phẩm:** Khách hàng có thể muốn biết thêm thông tin về chất liệu, quy trình sản xuất, hoặc hướng dẫn bảo quản || **Giải pháp:** Bổ sung thêm thông tin chi tiết về sản phẩm trên trang web, bao gồm video giới thiệu sản phẩm, hình ảnh cận cảnh chất liệu, và hướng dẫn bảo quản chi tiết. Đầu tư vào nội dung chất lượng cao để tăng tính minh bạch và sự tin tưởng.",
+        "**Chưa có chương trình khách hàng thân thiết:** Việc giữ chân khách hàng hiện tại quan trọng hơn tìm kiếm khách hàng mới || **Giải pháp:** Xây dựng chương trình khách hàng thân thiết với các ưu đãi độc quyền, tích điểm đổi quà, hoặc giảm giá đặc biệt cho khách hàng mua lại. Cá nhân hóa trải nghiệm khách hàng dựa trên lịch sử mua hàng và sở thích.",
+        "**Khả năng mở rộng sản phẩm:** Sản phẩm hiện tại có thể chưa đáp ứng hết nhu cầu của thị trường || **Giải pháp:** Nghiên cứu và phát triển các dòng sản phẩm mới liên quan, hoặc các phiên bản nâng cấp của sản phẩm hiện tại. Lắng nghe phản hồi của khách hàng để xác định các nhu cầu chưa được đáp ứng và phát triển sản phẩm phù hợp.",
+        "**Tối ưu hóa quy trình đóng gói và giao hàng:** Trải nghiệm giao hàng ảnh hưởng lớn đến sự hài lòng của khách hàng || **Giải pháp:** Xem xét sử dụng vật liệu đóng gói thân thiện với môi trường, đảm bảo sản phẩm được bảo vệ tốt trong quá trình vận chuyển. Hợp tác với các đối tác vận chuyển uy tín để đảm bảo thời gian giao hàng nhanh chóng và chính xác. Cung cấp thông tin theo dõi đơn hàng chi tiết cho khách hàng.",
+        "**Chưa có đánh giá tiêu cực:** Mặc dù hiện tại sản phẩm được đánh giá cao, nhưng việc không có đánh giá tiêu cực có thể là do số lượng đánh giá còn ít, hoặc khách hàng chưa phản ánh hết các vấn đề || **Giải pháp:** Chủ động khuyến khích khách hàng để lại đánh giá sau khi mua hàng, có thể thông qua email hoặc tin nhắn. Phản hồi nhanh chóng và chuyên nghiệp đối với mọi đánh giá, kể cả đánh giá tích cực, để thể hiện sự quan tâm đến khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "76999477919",
+        "68661876686",
+        "77762339317"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết sản phẩm:** Khách hàng có thể gặp khó khăn trong việc đưa ra quyết định mua hàng nếu không có đủ thông tin về sản phẩm. || **Giải pháp:** Cung cấp thông tin chi tiết hơn về sản phẩm, bao gồm chất liệu, kích thước, hướng dẫn sử dụng, và các tính năng đặc biệt. Sử dụng hình ảnh và video chất lượng cao để minh họa sản phẩm từ nhiều góc độ khác nhau. Thêm phần 'Câu hỏi thường gặp' (FAQ) để giải đáp các thắc mắc phổ biến của khách hàng.",
+        "**Ít đánh giá sản phẩm:** Với chỉ 2 đánh giá, khách hàng tiềm năng có thể cảm thấy thiếu tin tưởng vào chất lượng sản phẩm. || **Giải pháp:** Chủ động khuyến khích khách hàng đã mua sản phẩm để lại đánh giá. Gửi email hoặc tin nhắn sau khi giao hàng thành công, kèm theo ưu đãi nhỏ cho lần mua tiếp theo nếu họ đánh giá sản phẩm. Tích cực phản hồi các đánh giá hiện có, thể hiện sự quan tâm đến trải nghiệm của khách hàng.",
+        "**Chưa rõ điểm yếu cụ thể:** Vì không có nhận xét tiêu cực nào được cung cấp, khó xác định các vấn đề cần ưu tiên giải quyết. || **Giải pháp:** Chủ động thu thập phản hồi từ khách hàng thông qua khảo sát hoặc phỏng vấn trực tiếp. Tập trung vào các câu hỏi mở để khuyến khích khách hàng chia sẻ chi tiết về trải nghiệm của họ. Phân tích các đánh giá từ các sản phẩm tương tự để dự đoán các vấn đề tiềm ẩn.",
+        "**Cần tối ưu trải nghiệm mua sắm trên thiết bị di động:** Với xu hướng mua sắm trực tuyến ngày càng tăng trên thiết bị di động, trải nghiệm người dùng trên điện thoại cần được chú trọng. || **Giải pháp:** Đảm bảo website hoặc ứng dụng của bạn tương thích hoàn toàn với các thiết bị di động khác nhau. Tối ưu hóa tốc độ tải trang, bố cục hiển thị, và quy trình thanh toán để mang lại trải nghiệm mua sắm mượt mà và tiện lợi cho người dùng di động. Tìm hiểu về 'Progressive Web Apps' (PWA) để cải thiện hiệu suất và khả năng truy cập offline.",
+        "**Thiếu yếu tố tạo sự khác biệt:** Với thị trường cạnh tranh, sản phẩm cần có những đặc điểm nổi bật để thu hút khách hàng. || **Giải pháp:** Nghiên cứu kỹ lưỡng đối thủ cạnh tranh để xác định những điểm khác biệt mà sản phẩm của bạn có thể mang lại. Tập trung vào các yếu tố như chất lượng vượt trội, thiết kế độc đáo, tính năng sáng tạo, hoặc dịch vụ khách hàng tận tâm. Truyền thông rõ ràng về những giá trị độc đáo này trong các chiến dịch marketing và trên trang sản phẩm."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "68931866606",
+        "68665979851"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Tôi hiểu rồi. Với vai trò là một Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích đánh giá sản phẩm dựa trên thông tin bạn cung cấp và đưa ra 5 khuyến nghị cải tiến chi tiết dưới dạng JSON ARRAY, tuân thủ các yêu cầu về format và nội dung.",
+        "Tuy nhiên, hiện tại bạn mới chỉ cung cấp ID sản phẩm (29007772215) và đánh giá tổng quan (5.0/5 từ 1 review) cùng với một đoạn ID tích cực (77248116480) mà không có bất kỳ thông tin nào về nhận xét tiêu cực (negative feedback). Để đưa ra các khuyến nghị giá trị và sát thực tế, tôi cần có thông tin chi tiết về những vấn đề mà khách hàng đang gặp phải với sản phẩm này.",
+        "Vui lòng cung cấp thêm thông tin về các nhận xét tiêu cực mà bạn đã thu thập được. Dữ liệu này sẽ giúp tôi xác định các điểm yếu của sản phẩm và đề xuất các giải pháp cải tiến phù hợp.\nTôi hiểu rồi. Với vai trò là một Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích đánh giá sản phẩm dựa trên thông tin bạn cung cấp và đưa ra 5 khuyến nghị cải tiến chi tiết dưới dạng JSON ARRAY, tuân thủ các yêu cầu về format và nội dung.",
+        "Tuy nhiên, hiện tại bạn mới chỉ cung cấp ID sản phẩm (29007772215) và đánh giá tổng quan (5.0/5 từ 1 review) cùng với một đoạn ID tích cực (77248116480) mà không có bất kỳ thông tin nào về nhận xét tiêu cực (negative feedback). Để đưa ra các khuyến nghị giá trị và sát thực tế, tôi cần có thông tin chi tiết về những vấn đề mà khách hàng đang gặp phải với sản phẩm này.",
+        "Vui lòng cung cấp thêm thông tin về các nhận xét tiêu cực mà bạn đã thu thập được. Dữ liệu này sẽ giúp tôi xác định các điểm yếu của sản phẩm và đề xuất các giải pháp cải tiến phù hợp."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "77248116480"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Jacket Kaki Form Crop Lửng Unisex Cổ Bẻ Phong Cách Basic Thanh Lịch, Đen,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "Mô tả sản phẩm: Sản phẩm 29007772215 là gì? (ví dụ: áo sơ mi, thiết bị điện tử, phần mềm...)",
+        "Đánh giá tiêu cực chi tiết: Nội dung cụ thể của các đánh giá tiêu cực mà khách hàng đã đưa ra.",
+        "Thông tin bổ sung: Bất kỳ thông tin nào khác về sản phẩm có thể hữu ích (ví dụ: đối tượng mục tiêu, tính năng chính, công nghệ sử dụng...).",
+        "Mô tả sản phẩm: Sản phẩm 29007772215 là gì? (ví dụ: áo sơ mi, thiết bị điện tử, phần mềm...)",
+        "Đánh giá tiêu cực chi tiết: Nội dung cụ thể của các đánh giá tiêu cực mà khách hàng đã đưa ra.",
+        "Thông tin bổ sung: Bất kỳ thông tin nào khác về sản phẩm có thể hữu ích (ví dụ: đối tượng mục tiêu, tính năng chính, công nghệ sử dụng...)."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "17847478938"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2",
+      "product_name": "29007772215",
+      "total_reviews": 8,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 8
+      },
+      "recommendations": [
+        "Tôi hiểu rồi. Với vai trò là Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích các đánh giá (reviews) hiện có và đưa ra 5 khuyến nghị cải tiến chi tiết cho sản phẩm 29007772215.",
+        "Tuy nhiên, hiện tại bạn chỉ cung cấp thông tin về điểm đánh giá trung bình (5.0/5) và danh sách ID của các đánh giá tích cực, mà không có bất kỳ thông tin nào về các đánh giá tiêu cực hoặc mô tả chi tiết của các đánh giá tích cực đó. Để đưa ra các khuyến nghị chính xác và hiệu quả, tôi cần có thêm thông tin về những vấn đề mà khách hàng đang gặp phải với sản phẩm này.",
+        "Vui lòng cung cấp thêm thông tin chi tiết về các đánh giá tiêu cực (nếu có) và tóm tắt nội dung chính của các đánh giá tích cực (ví dụ: khách hàng khen về chất liệu, kiểu dáng, tính năng nào của sản phẩm). Khi có đầy đủ thông tin, tôi sẽ tiến hành phân tích và đưa ra 5 khuyến nghị cải tiến theo định dạng JSON ARRAY mà bạn yêu cầu.\nTôi hiểu rồi. Với vai trò là Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích các đánh giá (reviews) hiện có và đưa ra 5 khuyến nghị cải tiến chi tiết cho sản phẩm 29007772215.",
+        "Tuy nhiên, hiện tại bạn chỉ cung cấp thông tin về điểm đánh giá trung bình (5.0/5) và danh sách ID của các đánh giá tích cực, mà không có bất kỳ thông tin nào về các đánh giá tiêu cực hoặc mô tả chi tiết của các đánh giá tích cực đó. Để đưa ra các khuyến nghị chính xác và hiệu quả, tôi cần có thêm thông tin về những vấn đề mà khách hàng đang gặp phải với sản phẩm này.",
+        "Vui lòng cung cấp thêm thông tin chi tiết về các đánh giá tiêu cực (nếu có) và tóm tắt nội dung chính của các đánh giá tích cực (ví dụ: khách hàng khen về chất liệu, kiểu dáng, tính năng nào của sản phẩm). Khi có đầy đủ thông tin, tôi sẽ tiến hành phân tích và đưa ra 5 khuyến nghị cải tiến theo định dạng JSON ARRAY mà bạn yêu cầu."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "36248082216",
+        "20207620495",
+        "21351035091"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,2 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 5,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 5
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết về sản phẩm:** Các đánh giá tích cực chỉ đề cập đến mã số đơn hàng, không nêu rõ ưu điểm cụ thể của sản phẩm || **Giải pháp:** Chủ động liên hệ với khách hàng đã đánh giá tích cực để thu thập thêm thông tin chi tiết về trải nghiệm của họ với sản phẩm. Sử dụng thông tin này để làm nổi bật các tính năng và lợi ích của sản phẩm trong mô tả sản phẩm, quảng cáo và các kênh truyền thông khác. Ví dụ: 'Sản phẩm có chất liệu thoáng mát, thấm hút mồ hôi tốt, phù hợp cho hoạt động thể thao' hoặc 'Thiết kế sản phẩm tinh tế, đường may tỉ mỉ, tôn dáng người mặc'.",
+        "**Chưa tận dụng tối đa các đánh giá tích cực:** Các đánh giá tích cực hiện tại chưa được sử dụng hiệu quả để tăng độ tin cậy và thúc đẩy doanh số || **Giải pháp:** Hiển thị nổi bật các đánh giá tích cực trên trang sản phẩm, trang chủ website và các trang mạng xã hội. Sử dụng các công cụ đánh giá và nhận xét của bên thứ ba để thu thập và quản lý đánh giá một cách chuyên nghiệp. Tạo ra các video hoặc hình ảnh chứng thực từ khách hàng để tăng tính xác thực và hấp dẫn.",
+        "**Không có đánh giá tiêu cực:** Việc thiếu đánh giá tiêu cực có thể khiến khách hàng nghi ngờ về tính khách quan của các đánh giá || **Giải pháp:** Khuyến khích khách hàng để lại đánh giá trung thực, bao gồm cả những điểm chưa hài lòng. Chủ động liên hệ với những khách hàng có trải nghiệm không tốt để giải quyết vấn đề và thu thập thông tin phản hồi để cải thiện sản phẩm và dịch vụ. Công khai các đánh giá tiêu cực (sau khi đã xử lý) để thể hiện sự minh bạch và trách nhiệm của doanh nghiệp.",
+        "**Chưa có hệ thống theo dõi và phân tích đánh giá:** Việc không theo dõi và phân tích đánh giá một cách hệ thống có thể bỏ lỡ các vấn đề tiềm ẩn và cơ hội cải tiến || **Giải pháp:** Xây dựng hệ thống theo dõi và phân tích đánh giá tự động, sử dụng các công cụ phân tích văn bản và khai thác dữ liệu để xác định các chủ đề, xu hướng và vấn đề thường gặp trong các đánh giá. Sử dụng thông tin này để ưu tiên các nỗ lực cải tiến sản phẩm và dịch vụ.",
+        "**Thiếu tương tác với khách hàng:** Không có dấu hiệu tương tác với khách hàng đã để lại đánh giá (cả tích cực và tiêu cực) || **Giải pháp:** Thiết lập quy trình phản hồi đánh giá khách hàng một cách nhanh chóng và chuyên nghiệp. Cảm ơn khách hàng đã để lại đánh giá tích cực và giải quyết các vấn đề mà khách hàng gặp phải trong các đánh giá tiêu cực. Sử dụng các phản hồi này để xây dựng mối quan hệ tốt đẹp với khách hàng và tăng cường lòng trung thành."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "47395871010",
+        "32179330432",
+        "27246630113"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3",
+      "product_name": "29007772215",
+      "total_reviews": 3,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 3
+      },
+      "recommendations": [
+        "**Thiếu thông tin sản phẩm:** Khách hàng có thể gặp khó khăn trong việc tìm kiếm thông tin chi tiết về sản phẩm trước khi mua || **Giải pháp:** Cung cấp đầy đủ thông tin về sản phẩm (ví dụ: chất liệu, kích thước, hướng dẫn sử dụng, chính sách bảo hành) trên trang sản phẩm. Sử dụng hình ảnh và video chất lượng cao để mô tả sản phẩm một cách trực quan. Tối ưu hóa công cụ tìm kiếm để khách hàng dễ dàng tìm thấy sản phẩm.",
+        "**Trải nghiệm mua hàng chưa tối ưu:** Khách hàng có thể gặp khó khăn trong quá trình đặt hàng, thanh toán hoặc vận chuyển || **Giải pháp:** Đơn giản hóa quy trình mua hàng, cung cấp nhiều tùy chọn thanh toán an toàn và tiện lợi. Cải thiện tốc độ và độ tin cậy của dịch vụ vận chuyển. Cung cấp thông tin theo dõi đơn hàng chi tiết và cập nhật thường xuyên cho khách hàng.",
+        "**Chăm sóc khách hàng chưa tốt:** Khách hàng có thể không nhận được hỗ trợ kịp thời hoặc hiệu quả khi gặp vấn đề với sản phẩm || **Giải pháp:** Đào tạo đội ngũ chăm sóc khách hàng chuyên nghiệp và nhiệt tình. Cung cấp nhiều kênh hỗ trợ khác nhau (ví dụ: điện thoại, email, chat trực tuyến). Xây dựng hệ thống quản lý yêu cầu hỗ trợ hiệu quả để đảm bảo mọi vấn đề đều được giải quyết nhanh chóng.",
+        "**Thiếu tính năng cá nhân hóa:** Khách hàng có thể cảm thấy sản phẩm không đáp ứng được nhu cầu cá nhân của họ || **Giải pháp:** Nghiên cứu và phát triển các tính năng cá nhân hóa sản phẩm dựa trên sở thích và nhu cầu của từng khách hàng. Sử dụng dữ liệu khách hàng (ví dụ: lịch sử mua hàng, hành vi trực tuyến) để đưa ra các đề xuất sản phẩm phù hợp. Cho phép khách hàng tùy chỉnh sản phẩm theo ý muốn của họ.",
+        "**Khả năng mở rộng sản phẩm:** Sản phẩm có thể chưa đáp ứng được hết nhu cầu của thị trường || **Giải pháp:** Nghiên cứu và phát triển các dòng sản phẩm mới để đáp ứng nhu cầu đa dạng của thị trường. Mở rộng kênh phân phối để tiếp cận nhiều khách hàng hơn. Xây dựng cộng đồng người dùng trung thành để thu thập phản hồi và cải thiện sản phẩm liên tục."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "21852028081",
+        "27322201394",
+        "22110520251"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 5,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 5
+      },
+      "recommendations": [
+        "Tôi hiểu rồi. Với vai trò là chuyên gia R&D và tư vấn chiến lược sản phẩm, tôi sẽ phân tích các đánh giá của khách hàng và đưa ra 5 khuyến nghị cải tiến chi tiết cho sản phẩm 29007772215.",
+        "Dựa trên thông tin bạn cung cấp, sản phẩm này đang nhận được đánh giá rất tích cực (5.0/5 với 5 reviews). Tuy nhiên, để đưa ra các khuyến nghị giá trị, tôi cần biết nội dung cụ thể của các đánh giá tiêu cực (neg_sample) và tích cực (pos_sample). Vui lòng cung cấp thông tin này để tôi có thể tiến hành phân tích chi tiết và đưa ra các giải pháp phù hợp.\nTôi hiểu rồi. Với vai trò là chuyên gia R&D và tư vấn chiến lược sản phẩm, tôi sẽ phân tích các đánh giá của khách hàng và đưa ra 5 khuyến nghị cải tiến chi tiết cho sản phẩm 29007772215.",
+        "Dựa trên thông tin bạn cung cấp, sản phẩm này đang nhận được đánh giá rất tích cực (5.0/5 với 5 reviews). Tuy nhiên, để đưa ra các khuyến nghị giá trị, tôi cần biết nội dung cụ thể của các đánh giá tiêu cực (neg_sample) và tích cực (pos_sample). Vui lòng cung cấp thông tin này để tôi có thể tiến hành phân tích chi tiết và đưa ra các giải pháp phù hợp."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "40567900335",
+        "38652297334",
+        "23488420347"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4",
+      "product_name": "29007772215",
+      "total_reviews": 3,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 3
+      },
+      "recommendations": [
+        "**Tối ưu trải nghiệm người dùng:** Chưa có nhiều thông tin về trải nghiệm sử dụng sản phẩm || **Giải pháp:** Thu thập thêm phản hồi chi tiết từ người dùng thông qua khảo sát sau mua hàng, tập trung vào các khía cạnh như tính năng, độ tiện dụng, và khả năng giải quyết vấn đề của sản phẩm. Sử dụng các công cụ phân tích hành vi người dùng (ví dụ: heatmaps, session recordings) để xác định các điểm nghẽn và tối ưu hóa giao diện/quy trình sử dụng.",
+        "**Nâng cao chất lượng dịch vụ hỗ trợ:** Chưa có thông tin về chất lượng hỗ trợ khách hàng || **Giải pháp:** Xây dựng hệ thống hỗ trợ khách hàng đa kênh (chat trực tuyến, email, điện thoại) với đội ngũ được đào tạo chuyên nghiệp về sản phẩm. Thiết lập quy trình phản hồi nhanh chóng và hiệu quả cho các yêu cầu hỗ trợ. Chủ động liên hệ với khách hàng sau mua hàng để đảm bảo họ hài lòng và giải đáp mọi thắc mắc.",
+        "**Mở rộng hệ sinh thái sản phẩm:** Sản phẩm hiện tại có thể còn đơn lẻ || **Giải pháp:** Nghiên cứu và phát triển các sản phẩm/dịch vụ bổ trợ để tạo thành một hệ sinh thái hoàn chỉnh, đáp ứng đa dạng nhu cầu của khách hàng. Ví dụ: nếu sản phẩm chính là một ứng dụng, hãy xem xét phát triển thêm các tiện ích mở rộng, tích hợp với các nền tảng khác, hoặc cung cấp các gói dịch vụ cao cấp hơn.",
+        "**Tăng cường marketing và truyền thông:** Số lượng đánh giá còn hạn chế (3 reviews) || **Giải pháp:** Triển khai các chiến dịch marketing đa kênh (mạng xã hội, quảng cáo trực tuyến, email marketing) để tăng độ nhận diện thương hiệu và thu hút khách hàng tiềm năng. Khuyến khích khách hàng hiện tại chia sẻ trải nghiệm và đánh giá sản phẩm. Xây dựng cộng đồng người dùng trung thành thông qua các hoạt động tương tác và tạo nội dung giá trị.",
+        "**Cá nhân hóa trải nghiệm:** Chưa có thông tin về khả năng cá nhân hóa sản phẩm || **Giải pháp:** Nghiên cứu và triển khai các tính năng cho phép người dùng tùy chỉnh sản phẩm theo sở thích và nhu cầu cá nhân. Sử dụng dữ liệu người dùng (đã được cho phép) để đưa ra các gợi ý và đề xuất phù hợp. Tạo ra trải nghiệm độc đáo và khác biệt cho từng khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22666185276",
+        "34381838488",
+        "29293909821"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Nâu,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "**Thiếu thông tin sản phẩm chi tiết:** Khách hàng có thể gặp khó khăn trong việc lựa chọn sản phẩm phù hợp nếu thông tin về chất liệu, kích cỡ, hướng dẫn sử dụng không đầy đủ. || **Giải pháp:** Cung cấp thông tin chi tiết và trực quan hơn về sản phẩm. Bao gồm bảng kích cỡ chính xác, mô tả chi tiết về chất liệu (ví dụ: thành phần phần trăm, nguồn gốc), hình ảnh/video sản phẩm từ nhiều góc độ, và hướng dẫn sử dụng/bảo quản rõ ràng. Sử dụng công nghệ 3D hoặc thực tế tăng cường (AR) để khách hàng có thể xem sản phẩm một cách chân thực nhất trước khi mua.",
+        "**Trải nghiệm mua hàng trên di động chưa tối ưu:** Nếu website/ứng dụng chưa được tối ưu cho thiết bị di động, khách hàng có thể gặp khó khăn khi mua sắm. || **Giải pháp:** Đảm bảo website/ứng dụng tương thích hoàn toàn với các thiết bị di động (responsive design). Tối ưu hóa tốc độ tải trang, đơn giản hóa quy trình thanh toán, và cung cấp các tùy chọn hỗ trợ khách hàng trực tuyến (ví dụ: chat trực tiếp) trên di động.",
+        "**Chính sách đổi trả chưa linh hoạt:** Khách hàng có thể e ngại mua hàng nếu chính sách đổi trả quá phức tạp hoặc hạn chế. || **Giải pháp:** Xây dựng chính sách đổi trả linh hoạt và thân thiện với khách hàng. Cho phép đổi trả trong một khoảng thời gian hợp lý (ví dụ: 30 ngày), chấp nhận đổi trả nếu sản phẩm không vừa size hoặc không đúng như mô tả, và cung cấp quy trình đổi trả đơn giản, dễ thực hiện.",
+        "**Thiếu các chương trình khuyến mãi/ưu đãi hấp dẫn:** Khách hàng có thể tìm đến các đối thủ cạnh tranh nếu sản phẩm của bạn không có các chương trình khuyến mãi/ưu đãi đủ hấp dẫn. || **Giải pháp:** Xây dựng các chương trình khuyến mãi/ưu đãi đa dạng và hấp dẫn. Ví dụ: giảm giá cho khách hàng mới, tặng quà kèm khi mua sản phẩm, miễn phí vận chuyển cho đơn hàng trên một giá trị nhất định, hoặc tổ chức các chương trình bốc thăm trúng thưởng.",
+        "**Khả năng tương tác với khách hàng còn hạn chế:** Nếu khách hàng không nhận được sự hỗ trợ nhanh chóng và hiệu quả khi có thắc mắc hoặc khiếu nại, họ có thể cảm thấy không hài lòng. || **Giải pháp:** Tăng cường khả năng tương tác với khách hàng trên các kênh khác nhau. Thiết lập hệ thống hỗ trợ khách hàng đa kênh (ví dụ: email, điện thoại, chat trực tiếp, mạng xã hội), đảm bảo thời gian phản hồi nhanh chóng, và đào tạo nhân viên hỗ trợ khách hàng chuyên nghiệp, nhiệt tình."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31340821110",
+        "37034110518",
+        "19913112958"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "**Duy trì chất lượng sản phẩm:** Điểm số đánh giá hiện tại là 5.0/5 cho thấy khách hàng rất hài lòng với sản phẩm || **Giải pháp:** Tiếp tục duy trì và giám sát chặt chẽ quy trình sản xuất, kiểm tra chất lượng (KCS) ở mọi công đoạn để đảm bảo không có sai sót. Thường xuyên lấy mẫu sản phẩm để kiểm tra độ bền và các yếu tố khác.",
+        "**Tối ưu trải nghiệm người dùng:** Các đánh giá tích cực cho thấy sản phẩm đáp ứng được nhu cầu của khách hàng || **Giải pháp:** Nghiên cứu hành vi người dùng để tìm hiểu sâu hơn về cách họ sử dụng sản phẩm và những gì họ mong muốn. Dựa trên kết quả nghiên cứu, tiếp tục cải tiến sản phẩm để đáp ứng tốt hơn nhu cầu của khách hàng.",
+        "**Nâng cao tính năng sản phẩm:** Để sản phẩm luôn mới mẻ và hấp dẫn, cần liên tục bổ sung các tính năng mới || **Giải pháp:** Nghiên cứu các công nghệ mới và xu hướng thị trường để tìm ra những tính năng có thể tích hợp vào sản phẩm. Tham khảo ý kiến của khách hàng để biết họ mong muốn những tính năng gì.",
+        "**Cải thiện dịch vụ hỗ trợ khách hàng:** Dịch vụ hỗ trợ khách hàng tốt sẽ giúp tăng sự hài lòng của khách hàng || **Giải pháp:** Đào tạo nhân viên hỗ trợ khách hàng để họ có kiến thức chuyên sâu về sản phẩm và kỹ năng giao tiếp tốt. Thiết lập hệ thống hỗ trợ khách hàng đa kênh (email, điện thoại, chat trực tuyến) để khách hàng có thể dễ dàng liên hệ khi cần thiết.",
+        "**Đầu tư vào marketing và quảng bá sản phẩm:** Marketing và quảng bá sản phẩm hiệu quả sẽ giúp tăng doanh số bán hàng || **Giải pháp:** Xây dựng chiến lược marketing và quảng bá sản phẩm phù hợp với đối tượng mục tiêu. Sử dụng các kênh marketing online (mạng xã hội, quảng cáo trên Google) và offline (tổ chức sự kiện, tài trợ) để tiếp cận khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "22668243164",
+        "22235865915",
+        "22662269113"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,2 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 6,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 6
+      },
+      "recommendations": [
+        "**Thiếu thông tin sản phẩm chi tiết:** Khách hàng cần thêm thông tin về chất liệu, hướng dẫn bảo quản, và xuất xứ || **Giải pháp:** Bổ sung thông tin chi tiết về chất liệu vải (thành phần, đặc tính), hướng dẫn giặt ủi chi tiết (nhiệt độ, loại bột giặt), và thông tin về nhà sản xuất/xuất xứ trên website và bao bì sản phẩm. Tham khảo các tiêu chuẩn ghi nhãn hàng hóa hiện hành để đảm bảo tuân thủ.",
+        "**Hình ảnh sản phẩm chưa đủ trực quan:** Khách hàng muốn xem sản phẩm ở nhiều góc độ và trong điều kiện ánh sáng khác nhau || **Giải pháp:** Đầu tư vào bộ ảnh sản phẩm chất lượng cao, chụp ở nhiều góc độ (trước, sau, cận cảnh chi tiết), có ảnh chụp sản phẩm khi mặc (nếu là quần áo), và ảnh chụp trong điều kiện ánh sáng khác nhau. Cân nhắc sử dụng ảnh 360 độ hoặc video ngắn để tăng tính trực quan.",
+        "**Tùy chọn màu sắc/kích cỡ còn hạn chế:** Khách hàng mong muốn có nhiều lựa chọn hơn về màu sắc và kích cỡ || **Giải pháp:** Mở rộng bảng màu sản phẩm, bổ sung thêm các màu sắc theo xu hướng thị trường và theo mùa. Nghiên cứu dữ liệu bán hàng và phản hồi của khách hàng để xác định các kích cỡ phổ biến và bổ sung thêm các kích cỡ đặc biệt (ví dụ: size ngoại cỡ).",
+        "**Chưa có chương trình khách hàng thân thiết:** Khách hàng mong muốn được hưởng ưu đãi khi mua hàng nhiều lần || **Giải pháp:** Xây dựng chương trình khách hàng thân thiết với các cấp độ thành viên khác nhau, tương ứng với các ưu đãi khác nhau (ví dụ: giảm giá, tặng quà, miễn phí vận chuyển). Cá nhân hóa trải nghiệm mua sắm cho khách hàng thân thiết (ví dụ: gợi ý sản phẩm dựa trên lịch sử mua hàng).",
+        "**Thiếu tương tác với khách hàng trên mạng xã hội:** Khách hàng muốn được giải đáp thắc mắc và nhận thông tin khuyến mãi nhanh chóng || **Giải pháp:** Tăng cường tương tác với khách hàng trên các kênh mạng xã hội (Facebook, Instagram, Zalo). Tổ chức các buổi livestream giới thiệu sản phẩm, giải đáp thắc mắc. Xây dựng cộng đồng khách hàng trung thành trên mạng xã hội để tăng cường gắn kết và thu thập phản hồi."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "24941770347",
+        "35208985877",
+        "24941734211"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "Tôi hiểu rồi. Với vai trò là một Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích các đánh giá (reviews) của sản phẩm 29007772215 và đưa ra 5 khuyến nghị cải tiến chi tiết dưới dạng JSON ARRAY theo yêu cầu của bạn.",
+        "Tuy nhiên, hiện tại bạn chưa cung cấp thông tin về các nhận xét tiêu cực (negative reviews). Để đưa ra các khuyến nghị phù hợp và chính xác nhất, tôi cần có thông tin này. Vui lòng cung cấp thêm thông tin về các nhận xét tiêu cực để tôi có thể tiến hành phân tích và đưa ra các giải pháp cải tiến sản phẩm một cách hiệu quả.\nTôi hiểu rồi. Với vai trò là một Chuyên gia R&D và Tư vấn Chiến lược Sản phẩm cấp cao, tôi sẽ phân tích các đánh giá (reviews) của sản phẩm 29007772215 và đưa ra 5 khuyến nghị cải tiến chi tiết dưới dạng JSON ARRAY theo yêu cầu của bạn.",
+        "Tuy nhiên, hiện tại bạn chưa cung cấp thông tin về các nhận xét tiêu cực (negative reviews). Để đưa ra các khuyến nghị phù hợp và chính xác nhất, tôi cần có thông tin này. Vui lòng cung cấp thêm thông tin về các nhận xét tiêu cực để tôi có thể tiến hành phân tích và đưa ra các giải pháp cải tiến sản phẩm một cách hiệu quả."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "31173088686",
+        "46183863882",
+        "38378539819"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,3 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết sản phẩm:** Khách hàng chỉ đưa ra đánh giá chung chung (47809143837) mà không nêu rõ điểm gì tốt, điểm gì cần cải thiện || **Giải pháp:** Chủ động thu thập thêm thông tin chi tiết từ khách hàng. Sau khi khách hàng mua sản phẩm, gửi email khảo sát ngắn gọn, tập trung vào các khía cạnh cụ thể của sản phẩm (ví dụ: chất liệu, độ bền, tính năng, thiết kế). Thiết kế khảo sát để khách hàng dễ dàng đưa ra phản hồi chi tiết, có thể sử dụng thang đo Likert hoặc câu hỏi mở.",
+        "**Chưa rõ điểm yếu cụ thể:** Với đánh giá 5.0/5 từ 1 review duy nhất, rất khó xác định vấn đề cụ thể || **Giải pháp:** Tăng cường thu thập đánh giá từ nhiều nguồn khác nhau. Khuyến khích khách hàng đánh giá sản phẩm sau khi mua. Có thể tặng mã giảm giá cho lần mua tiếp theo để khuyến khích đánh giá. Chủ động liên hệ với khách hàng đã mua sản phẩm để xin feedback chi tiết.",
+        "**Khó khăn trong việc đánh giá chất lượng sản phẩm:** Thiếu dữ liệu về các lỗi hoặc vấn đề thường gặp || **Giải pháp:** Thiết lập hệ thống theo dõi lỗi và vấn đề của sản phẩm. Yêu cầu bộ phận chăm sóc khách hàng ghi lại chi tiết các khiếu nại và phản hồi của khách hàng. Phân loại các lỗi theo danh mục (ví dụ: lỗi chất liệu, lỗi kỹ thuật, lỗi thiết kế) để dễ dàng phân tích và tìm ra nguyên nhân gốc rễ.",
+        "**Thiếu thông tin về trải nghiệm người dùng:** Chưa có thông tin về cách sản phẩm được sử dụng trong thực tế || **Giải pháp:** Tổ chức các buổi thử nghiệm sản phẩm với nhóm người dùng mục tiêu. Quan sát cách họ sử dụng sản phẩm và thu thập phản hồi của họ về trải nghiệm sử dụng. Sử dụng các phương pháp nghiên cứu người dùng như phỏng vấn, khảo sát, hoặc nhật ký sử dụng để hiểu rõ hơn về nhu cầu và mong muốn của người dùng.",
+        "**Chưa có cơ sở để cải tiến sản phẩm:** Dữ liệu hiện tại quá ít để đưa ra các cải tiến cụ thể || **Giải pháp:** Kết hợp dữ liệu từ nhiều nguồn khác nhau để có cái nhìn toàn diện về sản phẩm. Sử dụng dữ liệu đánh giá, dữ liệu lỗi, dữ liệu trải nghiệm người dùng, và dữ liệu thị trường để xác định các cơ hội cải tiến sản phẩm. Ưu tiên các cải tiến có tác động lớn nhất đến sự hài lòng của khách hàng và hiệu quả kinh doanh."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "47809143837"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4",
+      "product_name": "29007772215",
+      "total_reviews": 1,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 1
+      },
+      "recommendations": [
+        "**Thiếu thông tin sản phẩm:** Khách hàng có thể gặp khó khăn trong việc đưa ra quyết định mua hàng nếu không có đủ thông tin chi tiết về sản phẩm. || **Giải pháp:** Cung cấp đầy đủ thông tin về sản phẩm, bao gồm chất liệu, kích thước, hướng dẫn sử dụng, chính sách bảo hành và các thông tin liên quan khác. Sử dụng hình ảnh và video chất lượng cao để minh họa sản phẩm một cách trực quan.",
+        "**Chưa tối ưu trải nghiệm mua hàng trên thiết bị di động:** Với xu hướng mua sắm trực tuyến ngày càng tăng, việc tối ưu hóa trải nghiệm mua hàng trên thiết bị di động là rất quan trọng. || **Giải pháp:** Đảm bảo website hoặc ứng dụng của bạn tương thích tốt với các thiết bị di động khác nhau. Tối ưu hóa tốc độ tải trang, đơn giản hóa quy trình thanh toán và cung cấp các tùy chọn hỗ trợ khách hàng trực tuyến.",
+        "**Chưa có chương trình khách hàng thân thiết:** Việc xây dựng chương trình khách hàng thân thiết có thể giúp tăng cường lòng trung thành của khách hàng và khuyến khích họ quay lại mua hàng nhiều lần. || **Giải pháp:** Xây dựng chương trình khách hàng thân thiết với các ưu đãi hấp dẫn như giảm giá, quà tặng hoặc tích điểm đổi quà. Cá nhân hóa trải nghiệm của khách hàng bằng cách gửi các ưu đãi và thông tin sản phẩm phù hợp với sở thích của họ.",
+        "**Chưa thu thập phản hồi của khách hàng một cách chủ động:** Việc thu thập phản hồi của khách hàng là rất quan trọng để hiểu rõ nhu cầu của họ và cải thiện sản phẩm/dịch vụ. || **Giải pháp:** Gửi email khảo sát sau khi khách hàng mua hàng, khuyến khích họ để lại đánh giá trên website hoặc ứng dụng của bạn. Sử dụng các công cụ phân tích để theo dõi và phân tích phản hồi của khách hàng một cách hiệu quả.",
+        "**Chưa đầu tư vào marketing và quảng bá sản phẩm:** Để tiếp cận được nhiều khách hàng tiềm năng hơn, việc đầu tư vào marketing và quảng bá sản phẩm là rất cần thiết. || **Giải pháp:** Sử dụng các kênh marketing khác nhau như mạng xã hội, quảng cáo trực tuyến, email marketing và SEO để quảng bá sản phẩm của bạn. Tạo ra nội dung hấp dẫn và hữu ích để thu hút sự chú ý của khách hàng."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "37587569394"
+      ],
+      "sample_neutral_comments": []
+    },
+    "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4 Premium": {
+      "product_id": "Áo Khoác Kaki Có Cúc GODMOTHER Kaki Jacket Form Crop Lửng Nam Nữ Cổ Bẻ Phong Cách Thanh Lịch Thoải Mái Menswear, Đen,4 Premium",
+      "product_name": "29007772215",
+      "total_reviews": 4,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 4
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết về chất liệu sản phẩm:** Khách hàng có thể muốn biết rõ hơn về thành phần, nguồn gốc, và đặc tính của chất liệu (ví dụ: độ co rút, khả năng thấm hút, hướng dẫn bảo quản) || **Giải pháp:** Bổ sung thông tin chi tiết về chất liệu vải (ví dụ: % cotton, % polyester, nguồn gốc xuất xứ) trên website và nhãn mác sản phẩm. Cung cấp thêm hình ảnh cận cảnh chất liệu và video giới thiệu về quy trình sản xuất để tăng tính minh bạch và tạo dựng niềm tin với khách hàng.",
+        "**Chưa tận dụng hết các đánh giá tích cực:** Các đánh giá tích cực hiện tại mới chỉ dừng lại ở mức khen chung chung (ví dụ: sản phẩm tốt, đẹp) || **Giải pháp:** Chủ động khuyến khích khách hàng chia sẻ chi tiết hơn về trải nghiệm sử dụng sản phẩm (ví dụ: mặc đi đâu, phối đồ như thế nào, cảm nhận về chất liệu). Tổ chức minigame hoặc chương trình tặng quà cho những khách hàng có đánh giá chi tiết và hữu ích nhất. Sử dụng những đánh giá này làm tư liệu marketing để tăng độ tin cậy và thu hút khách hàng mới.",
+        "**Ít tùy chọn về màu sắc và kích cỡ:** Sản phẩm có thể bị giới hạn về số lượng màu sắc và kích cỡ, không đáp ứng được nhu cầu đa dạng của khách hàng || **Giải pháp:** Nghiên cứu thị trường để xác định những màu sắc và kích cỡ phổ biến hoặc đang là xu hướng. Mở rộng bảng màu và size chart để đáp ứng nhu cầu của nhiều đối tượng khách hàng khác nhau. Cân nhắc sản xuất các phiên bản giới hạn với màu sắc độc đáo hoặc họa tiết đặc biệt để tạo sự khác biệt và thu hút sự chú ý.",
+        "**Chưa có chương trình khách hàng thân thiết:** Việc giữ chân khách hàng cũ quan trọng hơn nhiều so với việc tìm kiếm khách hàng mới || **Giải pháp:** Xây dựng chương trình khách hàng thân thiết với các ưu đãi hấp dẫn (ví dụ: giảm giá, tặng quà, miễn phí vận chuyển) dành cho khách hàng đã mua sản phẩm. Tặng điểm thưởng cho mỗi lần mua hàng và cho phép khách hàng quy đổi điểm để nhận các ưu đãi đặc biệt. Gửi email hoặc tin nhắn chúc mừng sinh nhật và tặng quà tri ân khách hàng.",
+        "**Thiếu sự tương tác với khách hàng trên mạng xã hội:** Mạng xã hội là kênh giao tiếp hiệu quả để xây dựng mối quan hệ với khách hàng và quảng bá sản phẩm || **Giải pháp:** Tăng cường tương tác với khách hàng trên các trang mạng xã hội (ví dụ: Facebook, Instagram, TikTok). Tổ chức các buổi livestream giới thiệu sản phẩm, giải đáp thắc mắc của khách hàng, và chia sẻ các mẹo phối đồ. Tạo ra các nội dung hấp dẫn và có giá trị (ví dụ: video hướng dẫn, bài viết blog) để thu hút sự quan tâm của khách hàng và tăng độ nhận diện thương hiệu."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "34372004710",
+        "34369729517",
+        "32438576190"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "job_id": "03a2471f",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S": {
+      "product_id": "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S",
+      "product_name": "18613825872",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "Tôi hiểu rồi, tôi sẽ giúp bạn phân tích và đưa ra 5 khuyến nghị cải tiến chi tiết cho sản phẩm 18613825872 dựa trên thông tin bạn cung cấp. Vì bạn chỉ cung cấp ID của các đánh giá tích cực và không có đánh giá tiêu cực nào, tôi sẽ tập trung vào việc khai thác thông tin từ các đánh giá tích cực để đưa ra các đề xuất cải tiến và phát triển sản phẩm.",
+        "Để đưa ra các khuyến nghị giá trị, tôi cần nội dung chi tiết của các đánh giá 9565931114 và 16093809411. Vui lòng cung cấp nội dung của các đánh giá này để tôi có thể phân tích và đưa ra các đề xuất phù hợp.\nTôi hiểu rồi, tôi sẽ giúp bạn phân tích và đưa ra 5 khuyến nghị cải tiến chi tiết cho sản phẩm 18613825872 dựa trên thông tin bạn cung cấp. Vì bạn chỉ cung cấp ID của các đánh giá tích cực và không có đánh giá tiêu cực nào, tôi sẽ tập trung vào việc khai thác thông tin từ các đánh giá tích cực để đưa ra các đề xuất cải tiến và phát triển sản phẩm.",
+        "Để đưa ra các khuyến nghị giá trị, tôi cần nội dung chi tiết của các đánh giá 9565931114 và 16093809411. Vui lòng cung cấp nội dung của các đánh giá này để tôi có thể phân tích và đưa ra các đề xuất phù hợp."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "9565931114",
+        "16093809411"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

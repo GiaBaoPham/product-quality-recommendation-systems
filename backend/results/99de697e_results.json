@@ -1,0 +1,32 @@
+{
+  "job_id": "99de697e",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 20,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 20
+    }
+  },
+  "products": {
+    "4649188271": {
+      "product_id": "4649188271",
+      "product_name": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101",
+      "total_reviews": 20,
+      "avg_rating": 4.0,
+      "sentiment_distribution": {
+        "positive": 20
+      },
+      "recommendations": [
+        "[\n  \"**Kích thước quần không phù hợp:** Một số khách hàng cho rằng quần quá rộng và dài, gây khó khăn trong việc mặc || **Giải pháp:** Cần xem xét lại bảng kích thước và cung cấp thêm tùy chọn điều chỉnh kích thước cho khách hàng, có thể là thêm các kích thước trung gian hoặc tùy chọn cắt ngắn cho phù hợp với chiều cao người mặc.\",\n  \"**Chất lượng vải chưa đồng nhất:** Một số phản hồi cho thấy chất lượng vải bình thường, có thể không đáp ứng được kỳ vọng của khách hàng || **Giải pháp:** Tăng cường kiểm soát chất lượng nguyên liệu đầu vào, đảm bảo rằng tất cả các lô hàng đều đạt tiêu chuẩn chất lượng cao nhất, có thể xem xét hợp tác với nhà cung cấp vải uy tín hơn.\",\n  \"**Thiết kế chưa đa dạng:** Khách hàng có thể cảm thấy nhàm chán với các mẫu mã hiện tại || **Giải pháp:** Nghiên cứu và phát triển thêm các mẫu thiết kế mới, có thể là các màu sắc hoặc kiểu dáng khác nhau để thu hút nhiều đối tượng khách hàng hơn.\",\n  \"**Thời gian giao hàng chưa tối ưu:** Một số khách hàng có thể cảm thấy thời gian giao hàng chưa nhanh chóng || **Giải pháp:** Tối ưu hóa quy trình logistics, có thể hợp tác với các đơn vị vận chuyển nhanh hơn hoặc cung cấp tùy chọn giao hàng trong ngày cho khách hàng ở khu vực nội thành.\",\n  \"**Chưa có chính sách đổi trả rõ ràng:** Khách hàng có thể cảm thấy không yên tâm khi mua hàng online || **Giải pháp:** Xây dựng một chính sách đổi trả rõ ràng và dễ hiểu, có thể cung cấp dịch vụ đổi trả miễn phí trong vòng 30 ngày để tăng cường sự tin tưởng của khách hàng vào sản phẩm.\"\n][\n  \"**Kích thước quần không phù hợp:** Một số khách hàng cho rằng quần quá rộng và dài, gây khó khăn trong việc mặc || **Giải pháp:** Cần xem xét lại bảng kích thước và cung cấp thêm tùy chọn điều chỉnh kích thước cho khách hàng, có thể là thêm các kích thước trung gian hoặc tùy chọn cắt ngắn cho phù hợp với chiều cao người mặc.\",\n  \"**Chất lượng vải chưa đồng nhất:** Một số phản hồi cho thấy chất lượng vải bình thường, có thể không đáp ứng được kỳ vọng của khách hàng || **Giải pháp:** Tăng cường kiểm soát chất lượng nguyên liệu đầu vào, đảm bảo rằng tất cả các lô hàng đều đạt tiêu chuẩn chất lượng cao nhất, có thể xem xét hợp tác với nhà cung cấp vải uy tín hơn.\",\n  \"**Thiết kế chưa đa dạng:** Khách hàng có thể cảm thấy nhàm chán với các mẫu mã hiện tại || **Giải pháp:** Nghiên cứu và phát triển thêm các mẫu thiết kế mới, có thể là các màu sắc hoặc kiểu dáng khác nhau để thu hút nhiều đối tượng khách hàng hơn.\",\n  \"**Thời gian giao hàng chưa tối ưu:** Một số khách hàng có thể cảm thấy thời gian giao hàng chưa nhanh chóng || **Giải pháp:** Tối ưu hóa quy trình logistics, có thể hợp tác với các đơn vị vận chuyển nhanh hơn hoặc cung cấp tùy chọn giao hàng trong ngày cho khách hàng ở khu vực nội thành.\",\n  \"**Chưa có chính sách đổi trả rõ ràng:** Khách hàng có thể cảm thấy không yên tâm khi mua hàng online || **Giải pháp:** Xây dựng một chính sách đổi trả rõ ràng và dễ hiểu, có thể cung cấp dịch vụ đổi trả miễn phí trong vòng 30 ngày để tăng cường sự tin tưởng của khách hàng vào sản phẩm.\"\n]"
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "Chất liệu:khá tốt\nMàu sắc:Đúng màu sắc\n\nKhá ổn với tầm giá,nên mua nhé mọi người ơi",
+        "Quần khá rộng và dài nhưng mình k quay video khui hàng nên cũng không muốn đổi làm gì á, chất lượng sản phẩm bình thường",
+        "Quần khá đẹp, dày, vải rất mềm, dễ chịu, mặc vào thoải mái nhưng chỉ thừa vẫn còn, mình cắt tầm vài chục cọng nên cho 4* th :)"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

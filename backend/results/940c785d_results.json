@@ -1,0 +1,53 @@
+{
+  "job_id": "940c785d",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 17,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 9,
+      "negative": 5,
+      "neutral": 3
+    }
+  },
+  "products": {
+    "4649188271": {
+      "product_id": "4649188271",
+      "product_name": "Quần tây nam hàn quốc dáng baggy suông đen, kem vải dày dặn co giãn tốt thương hiệu JBAGY - JA0101",
+      "total_reviews": 17,
+      "avg_rating": 3.0,
+      "sentiment_distribution": {
+        "positive": 9,
+        "negative": 5,
+        "neutral": 3
+      },
+      "recommendations": [
+        "**Chất lượng vải không đồng nhất:** Khách hàng phàn nàn về sự khác biệt trong chất lượng vải giữa các lần mua, vải mỏng hơn và không dày dặn như trước || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn cho nguyên liệu đầu vào, đảm bảo rằng tất cả các lô hàng đều đạt tiêu chuẩn chất lượng nhất quán. Cân nhắc hợp tác với nhà cung cấp vải có uy tín hơn để đảm bảo chất lượng ổn định.",
+        "**Kích thước không chính xác:** Khách hàng nhận được sản phẩm không đúng kích thước đã đặt, gây khó chịu khi mặc || **Giải pháp:** Cải thiện quy trình đóng gói và kiểm tra kích thước trước khi giao hàng. Cập nhật bảng size chart trên website để khách hàng có thể chọn kích thước chính xác hơn, đồng thời cung cấp hướng dẫn chi tiết về cách đo kích thước cơ thể.",
+        "**Hình ảnh sản phẩm không chính xác:** Khách hàng nhận được sản phẩm không giống như hình ảnh trên website || **Giải pháp:** Cập nhật hình ảnh sản phẩm trên website để phản ánh chính xác hơn về sản phẩm thực tế. Có thể sử dụng hình ảnh từ khách hàng đã mua sản phẩm để tạo độ tin cậy và minh bạch hơn.",
+        "**Chậm trễ trong giao hàng:** Khách hàng phàn nàn về thời gian giao hàng lâu || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển có uy tín để đảm bảo thời gian giao hàng nhanh chóng hơn. Cung cấp thông tin theo dõi đơn hàng rõ ràng để khách hàng có thể theo dõi trạng thái đơn hàng của mình.",
+        "**Chất lượng hoàn thiện kém:** Khách hàng phàn nàn về việc sản phẩm bị lỗi như rách nút gài hoặc chỉ thừa || **Giải pháp:** Tăng cường quy trình kiểm tra chất lượng sau sản xuất, đặc biệt là kiểm tra các chi tiết nhỏ như nút gài và chỉ may. Đào tạo lại nhân viên sản xuất về tiêu chuẩn chất lượng và yêu cầu hoàn thiện sản phẩm.",
+        "**Chất lượng vải không đồng nhất:** Khách hàng phàn nàn về sự khác biệt trong chất lượng vải giữa các lần mua, vải mỏng hơn và không dày dặn như trước || **Giải pháp:** Thiết lập quy trình kiểm tra chất lượng nghiêm ngặt hơn cho nguyên liệu đầu vào, đảm bảo rằng tất cả các lô hàng đều đạt tiêu chuẩn chất lượng nhất quán. Cân nhắc hợp tác với nhà cung cấp vải có uy tín hơn để đảm bảo chất lượng ổn định.",
+        "**Kích thước không chính xác:** Khách hàng nhận được sản phẩm không đúng kích thước đã đặt, gây khó chịu khi mặc || **Giải pháp:** Cải thiện quy trình đóng gói và kiểm tra kích thước trước khi giao hàng. Cập nhật bảng size chart trên website để khách hàng có thể chọn kích thước chính xác hơn, đồng thời cung cấp hướng dẫn chi tiết về cách đo kích thước cơ thể.",
+        "**Hình ảnh sản phẩm không chính xác:** Khách hàng nhận được sản phẩm không giống như hình ảnh trên website || **Giải pháp:** Cập nhật hình ảnh sản phẩm trên website để phản ánh chính xác hơn về sản phẩm thực tế. Có thể sử dụng hình ảnh từ khách hàng đã mua sản phẩm để tạo độ tin cậy và minh bạch hơn.",
+        "**Chậm trễ trong giao hàng:** Khách hàng phàn nàn về thời gian giao hàng lâu || **Giải pháp:** Tối ưu hóa quy trình logistics và hợp tác với các đơn vị vận chuyển có uy tín để đảm bảo thời gian giao hàng nhanh chóng hơn. Cung cấp thông tin theo dõi đơn hàng rõ ràng để khách hàng có thể theo dõi trạng thái đơn hàng của mình.",
+        "**Chất lượng hoàn thiện kém:** Khách hàng phàn nàn về việc sản phẩm bị lỗi như rách nút gài hoặc chỉ thừa || **Giải pháp:** Tăng cường quy trình kiểm tra chất lượng sau sản xuất, đặc biệt là kiểm tra các chi tiết nhỏ như nút gài và chỉ may. Đào tạo lại nhân viên sản xuất về tiêu chuẩn chất lượng và yêu cầu hoàn thiện sản phẩm."
+      ],
+      "sample_negative_comments": [
+        "Mua ở shop 2 lần rồi, chất lượng quần đợt này quá thấp so với 2 lần trước, chất lượng vải mỏng hơn không dày dặn, form quần không đẹp, mình đặt size 31 nhưng lại quá nhỏ, so với đợt trước mình đặt size 30 người yêu mình còn mặc rộng tuột lên tuột xuống, đợt này size 31 quá ôm sát, mặc lên có cảm giác ôm muốn lộ phần nhạy cảm. Tóm lại chất lượng lần này thật sự rất tệ, mình không hiểu vì sao chất lượng quần lại đi xuống như vậy?",
+        "Quần k giống hình, form baggy mà nhận về tay form đứng",
+        "Shop giao hàng chậm quá 🥲"
+      ],
+      "sample_positive_comments": [
+        "Chất liệu:ok\nMàu sắc:ok\nĐúng với mô tả:quá rộng\n\nLên lùi 1 size",
+        "Đúng với mô tả:đã bị rọc rách chỗ gài nút\nChất liệu:co giãn\nMàu sắc:Đen\n\nQuần giao cho mình là hàng bị đổi trả. nút gài quần đã bị rọc trước đó. Mình cần lời giải thích từ shop",
+        "Chất liệu ok\nMàu sắt đúng với mẫu\nForm quần thì xấu nha ống quần to nam mặc giống phụ nữ"
+      ],
+      "sample_neutral_comments": [
+        "Quần thì ok rồi nhưng có chút thất vọng về màu quần \nMàu be mà như màu trắng 🥲",
+        "Đúng với mô tả:sai\nMàu sắc:kem\nChất liệu:tây\n\nQuần và chất vải ok. Shop tư vấn size trật lất. Vừa rộng vừa dài. Muốn đổi lại phải huỷ đơn đặt lại. Mình thấy phiền nên để đem đi sửa luôn.",
+        "Quần để rezi bên ngoài chất liệu oki nhưng các đường chỉ rác rối"
+      ]
+    }
+  }
+}

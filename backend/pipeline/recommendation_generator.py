@@ -189,52 +189,106 @@ class RecommendationGenerator:
     
     def _extract_recommendations(self, content: str) -> List[str]:
         """
-        Extract recommendations from bot response text
-        Supports multiple formats:
-        - Bullet points: - Recommendation
-        - Numbered: 1. Recommendation
-        - Headings: ## Recommendation
+        Extract recommendations from bot response text.
+        Prioritizes JSON parsing (including inside markdown blocks), falls back to text parsing.
         """
+        content = content.strip()
+        
+        # 1. Try to find and parse JSON list
+        try:
+            import re
+            # Try to match markdown code block first: ```json [...] ```
+            markdown_match = re.search(r'```(?:json)?\s*(\[.*?\])\s*```', content, re.DOTALL)
+            
+            json_str = None
+            if markdown_match:
+                json_str = markdown_match.group(1)
+            else:
+                # Fallback: look for generic [...] pattern
+                # Use non-greedy match for content between brackets to avoid spanning too far
+                # But lists can be nested or contain strings with brackets. 
+                # For safety, let's assume the outer brackets define the list.
+                # A simple recursive parser is overkill, let's try a regex that matches balanced brackets roughly
+                # or just find the first [ and last ]
+                start_idx = content.find('[')
+                end_idx = content.rfind(']')
+                if start_idx != -1 and end_idx != -1 and end_idx > start_idx:
+                    json_str = content[start_idx:end_idx+1]
+            
+            if json_str:
+                # Cleanup potential syntax errors (like trailing commas)
+                json_str = re.sub(r',\s*\]', ']', json_str)
+                
+                try:
+                    data = json.loads(json_str)
+                except json.JSONDecodeError:
+                    # Retry with python eval if simple json fail (e.g. single quotes)
+                    # SAFE because we only process trusted internal model output? 
+                    # No, eval is dangerous. Let's try to replace single quotes.
+                    fixed_json = json_str.replace("'", '"')
+                    data = json.loads(fixed_json)
+
+                if isinstance(data, list):
+                    # Filter strings only and cleanup
+                    valid_recs = [
+                        str(r).strip() for r in data 
+                        if r and len(str(r)) > 5
+                    ]
+                    if valid_recs:
+                        return valid_recs[:15]
+        except Exception as e:
+            logger.debug(f"Failed to parse JSON from content: {e}")
+            
+            # 1.5. Manual Regex Parsing (Last Resort for Broken JSON)
+            # Sometimes AI returns valid-looking JSON but with minor syntax errors (e.g. unescaped quotes)
+            # We try to extract everything between double quotes that looks like an item
+            try:
+                # content usually looks like: [ "Item 1...", "Item 2..." ]
+                if content.strip().startswith('[') and content.strip().endswith(']'):
+                    # Simple regex to capture content between quotes, assuming separation by commas
+                    # This is naive but works for the majority of simple string lists
+                    matches = re.findall(r'"([^"]{10,}.*?)"(?:,|$|\n)', content)
+                    if matches:
+                        return matches[:15]
+            except Exception as e2:
+                logger.debug(f"Failed manual regex parsing: {e2}")
+
+        # 2. Advanced Text Parsing (Fallback)
         recommendations = []
         lines = content.split('\n')
         
         for line in lines:
             line = line.strip()
-            
-            # Skip empty lines
-            if not line:
+            if not line: 
                 continue
-            
-            # Match bullet points (-, •, *)
-            if line.startswith(('-', '•', '*')):
-                rec = line.lstrip('-•*').strip()
-                if len(rec) > 10:
-                    recommendations.append(rec)
-            
-            # Match numbered lists (1. 2. 3.)
-            elif len(line) > 0 and line[0].isdigit() and '.' in line:
-                parts = line.split('.', 1)
-                if len(parts) == 2:
-                    rec = parts[1].strip()
-                    if len(rec) > 10:
-                        recommendations.append(rec)
-            
-            # Match markdown headings (##, ###)
-            elif line.startswith('#'):
-                rec = line.lstrip('#').strip()
-                if len(rec) > 10 and not rec.lower().startswith(('khuyến nghị', 'recommendation', 'đề xuất')):
-                    recommendations.append(rec)
-        
-        # Fallback: if no structured format found, split by paragraphs
-        if len(recommendations) == 0:
-            recommendations = [
-                line.strip() 
-                for line in lines 
-                if len(line.strip()) > 20 and not line.strip().startswith(('**', '#'))
-            ]
-        
-        # Return top 5
-        return recommendations[:100]
+                
+            # Filter out headers and verbose intros
+            if any(x in line.lower() for x in ['phân tích', 'nguyên nhân', 'tham chiếu', 'chiến lược', 'chào bạn', 'here are', 'actionable']):
+                continue
+                
+            # Capture bold headers as recommendations e.g. "**Thu thập thêm phản hồi:**"
+            # Remove the bold markers and colons
+            if line.startswith('**'):
+                clean_line = line.replace('**', '').strip(': ').strip()
+                if len(clean_line) > 10:
+                    recommendations.append(clean_line)
+                    continue
+
+            # Capture bullet points
+            if line.startswith(('-', '•', '*', '1.', '2.', '3.', '4.', '5.')):
+                # Cleanup: "- **Title**: Content" -> "Title: Content"
+                clean_line = re.sub(r'^[\-\•\*\d\.]+\s*', '', line)
+                clean_line = clean_line.replace('**', '')
+                if len(clean_line) > 10:
+                    recommendations.append(clean_line)
+
+        # 3. Final cleanup if list is empty or too chunks
+        if not recommendations:
+             # Just split by double newlines and take sensible chunks
+             chunks = content.split('\n\n')
+             recommendations = [c.strip() for c in chunks if len(c.strip()) > 20]
+
+        return recommendations[:10]
     
     def _build_prompt(
         self,
@@ -249,28 +303,31 @@ class RecommendationGenerator:
         
         neg_sample = "\n".join([f"- {c}" for c in negative_comments[:10]])
         pos_sample = "\n".join([f"- {c}" for c in positive_comments[:5]])
-        neu_sample = "\n".join([f"- {c}" for c in neutral_comments[:5]])
         
         prompt = f"""
-Bạn là chuyên gia phân tích sản phẩm. Dựa trên đánh giá của khách hàng, hãy đưa ra 5 khuyến nghị cụ thể để cải thiện sản phẩm.
+Bạn là chuyên gia chiến lược sản phẩm cao cấp. Hãy phân tích sâu và đưa ra 5 chiến lược cải thiện toàn diện cho sản phẩm.
 
-**Sản phẩm:** {product_name}
-**Tổng đánh giá:** {total_reviews} reviews
-**Điểm trung bình:** {avg_rating}/5
+Sản phẩm: {product_name}
+Điểm: {avg_rating}/5 ({total_reviews} reviews)
 
-**Nhận xét tiêu cực:**
+Vấn đề (Negative):
 {neg_sample}
 
-**Nhận xét tích cực:**
+Tích cực (Positive):
 {pos_sample}
 
-**Nhận xét trung tính:**
-{neu_sample}
+YÊU CẦU BẮT BUỘC:
+1. Trả về kết quả dưới dạng JSON ARRAY (Danh sách chuỗi).
+2. Dùng dấu gạch đứng "||" để ngăn cách giữa VẤN ĐỀ và GIẢI PHÁP.
+   Format: "**Tên Vấn Đề:** Mô tả ngắn || **Giải pháp:** Mô tả chi tiết..."
+3. Nội dung CẦN CHI TIẾT, SÂU SẮC.
+4. KHÔNG đánh số thứ tự đầu dòng trong luồng text.
 
-Hãy đưa ra 5 khuyến nghị cải tiến cụ thể, có thể thực hiện được, theo format:
-- Khuyến nghị 1
-- Khuyến nghị 2
-- ...
+Ví dụ Output mong muốn:
+[
+  "**Độ bền đường may kém:** Khách hàng phàn nàn bung chỉ sau khi giặt || **Giải pháp:** Rà soát quy trình may, chuyển sang chỉ polyester cường lực cao và tăng cường KCS.",
+  "**Form áo quá nhỏ:** Kích thước thực tế nhỏ hơn bảng size chuẩn || **Giải pháp:** Cập nhật lại thông số size chart trên website và cân nhắc nới rộng form vai 1-2cm."
+]
 """
         return prompt
     

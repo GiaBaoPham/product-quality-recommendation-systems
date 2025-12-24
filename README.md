@@ -12,6 +12,23 @@ Hệ thống AI tự động phân tích feedback khách hàng (CSV) và đưa r
 - 💡 **AI Recommendations**: Khuyến nghị thông minh qua Coze API
 - 📱 **Dashboard**: Giao diện trực quan để xem kết quả
 
+## 🛠️ Công nghệ sử dụng
+
+### Backend (Python)
+- **FastAPI**: API Framework hiệu năng cao
+- **Pandas**: Xử lý dữ liệu
+- **Scikit-learn (SVM)**: Mô hình học máy phân loại
+- **Transformers (PhoBERT)**: NLP Tiếng Việt
+- **Coze API**: Generative AI Recommendations
+
+### Frontend (React)
+- **React 19**: UI Library mới nhất
+- **Vite**: Build tool siêu tốc
+- **Tailwind CSS v4**: Styling engine hiện đại (`@import "tailwindcss";`)
+- **Recharts**: Biểu đồ trực quan
+- **Lucide React**: Icon set đẹp mắt
+- **Pnpm**: Package manager hiệu quả
+
 ---
 
 ## 🏗️ Kiến trúc hệ thống
@@ -268,16 +285,37 @@ Không sao! Hệ thống sẽ tự động dùng **rule-based recommendations**:
 
 ---
 
-## 📱 Dashboard (Optional)
+## � Frontend Setup (React Dashboard)
+ 
+ ### Yêu cầu:
+ - Node.js (v18+)
+ - npm hoặc pnpm
+ 
+ ### Cài đặt & Chạy:
+ 
+ ```bash
+ # 1. Di chuyển vào thư mục frontend
+ cd frontend
+ 
+ # 2. Cài đặt thư viện (chọn 1 trong 2 lệnh)
+ npm install
+ # HOẶC
+ pnpm install
+ 
+ # 3. Cài đặt các biến môi trường (nếu cần)
+ # (Tạo file .env từ .env.example nếu có)
+ 
+ # 4. Tự động sửa lỗi thư viện (nếu gặp lỗi rollup/vite)
+ npm rebuild esbuild   # Mẹo fix lỗi phổ biến trên Windows
+ 
+ # 5. Khởi chạy Dashboard
+ npm run dev
+ ```
+ 
+ Dashboard sẽ chạy tại: **http://localhost:5173** (mặc định của Vite) hoặc http://localhost:3000
+ 
+ ---
 
-### Setup:
-
-```bash
-cd frontend
-pnpm dev
-```
-
-Dashboard chạy tại: http://localhost:3000
 
 **Features:**
 - Tổng quan tất cả sản phẩm

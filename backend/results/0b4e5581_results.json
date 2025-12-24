@@ -1,0 +1,35 @@
+{
+  "job_id": "0b4e5581",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 2,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "positive": 2
+    }
+  },
+  "products": {
+    "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S": {
+      "product_id": "Áo Thun Unisex BAD HABITS CÀ PHÊ TEE 100% Cotton - MÀU KEM - Local Brand Chính Hãng, S",
+      "product_name": "18613825872",
+      "total_reviews": 2,
+      "avg_rating": 5.0,
+      "sentiment_distribution": {
+        "positive": 2
+      },
+      "recommendations": [
+        "**Thiếu thông tin chi tiết về sản phẩm:** Khách hàng có thể gặp khó khăn trong việc đưa ra quyết định mua hàng nếu thiếu thông tin về chất liệu, hướng dẫn bảo quản, hoặc các tính năng đặc biệt || **Giải pháp:** Đầu tư vào việc cung cấp thông tin sản phẩm chi tiết và hấp dẫn hơn. Điều này bao gồm việc bổ sung mô tả chi tiết về chất liệu vải (ví dụ: thành phần phần trăm, nguồn gốc), hướng dẫn giặt ủi và bảo quản để kéo dài tuổi thọ sản phẩm, cũng như làm nổi bật các tính năng độc đáo (ví dụ: khả năng chống nhăn, thoáng khí, hoặc công nghệ dệt đặc biệt). Sử dụng hình ảnh và video chất lượng cao để minh họa rõ hơn về sản phẩm.",
+        "**Trải nghiệm mua hàng trực tuyến chưa tối ưu:** Khách hàng có thể gặp khó khăn khi tìm kiếm sản phẩm, thanh toán hoặc theo dõi đơn hàng || **Giải pháp:** Nâng cấp trải nghiệm mua hàng trực tuyến bằng cách cải thiện chức năng tìm kiếm (ví dụ: cho phép tìm kiếm theo màu sắc, kích cỡ, kiểu dáng), đơn giản hóa quy trình thanh toán (ví dụ: tích hợp nhiều cổng thanh toán, cho phép lưu thông tin thẻ), và cung cấp thông tin theo dõi đơn hàng chi tiết và dễ dàng truy cập. Cân nhắc việc áp dụng các công nghệ mới như thực tế ảo (VR) hoặc thực tế tăng cường (AR) để khách hàng có thể 'thử' sản phẩm trước khi mua.",
+        "**Chính sách đổi trả chưa linh hoạt:** Khách hàng có thể e ngại mua hàng nếu chính sách đổi trả quá phức tạp hoặc hạn chế || **Giải pháp:** Xây dựng chính sách đổi trả linh hoạt và thân thiện với khách hàng. Điều này bao gồm việc kéo dài thời gian đổi trả, cho phép đổi trả sản phẩm ngay cả khi đã qua sử dụng (trong một số trường hợp nhất định), và cung cấp dịch vụ hỗ trợ đổi trả nhanh chóng và dễ dàng. Truyền thông rõ ràng về chính sách này trên website và các kênh bán hàng khác.",
+        "**Thiếu tương tác và hỗ trợ khách hàng:** Khách hàng có thể cảm thấy không được quan tâm nếu không nhận được phản hồi nhanh chóng và hiệu quả khi có thắc mắc hoặc khiếu nại || **Giải pháp:** Tăng cường tương tác và hỗ trợ khách hàng thông qua nhiều kênh khác nhau (ví dụ: email, điện thoại, chat trực tuyến, mạng xã hội). Đảm bảo rằng đội ngũ hỗ trợ khách hàng được đào tạo bài bản và có khả năng giải quyết các vấn đề một cách nhanh chóng và chuyên nghiệp. Sử dụng các công cụ tự động hóa (ví dụ: chatbot) để trả lời các câu hỏi thường gặp và giảm tải cho đội ngũ hỗ trợ.",
+        "**Chưa tận dụng dữ liệu khách hàng để cá nhân hóa trải nghiệm:** Khách hàng có thể cảm thấy nhàm chán nếu nhận được các ưu đãi hoặc gợi ý sản phẩm không phù hợp với sở thích của mình || **Giải pháp:** Thu thập và phân tích dữ liệu khách hàng (ví dụ: lịch sử mua hàng, hành vi duyệt web, thông tin nhân khẩu học) để cá nhân hóa trải nghiệm mua sắm. Điều này bao gồm việc gợi ý các sản phẩm phù hợp với sở thích của từng khách hàng, gửi các ưu đãi đặc biệt dựa trên lịch sử mua hàng, và tạo ra các chương trình khách hàng thân thiết với các phần thưởng được cá nhân hóa."
+      ],
+      "sample_negative_comments": [],
+      "sample_positive_comments": [
+        "9565931114",
+        "16093809411"
+      ],
+      "sample_neutral_comments": []
+    }
+  }
+}

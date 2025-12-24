@@ -1,11 +1,68 @@
-.env
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Env
 venv/
 .venv/
+env/
+.env
+
+# --- Node.js / Frontend ---
+frontend/node_modules/
+node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Data ---
 data/
 .data/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Keep gitkeep if we want folders structure but no data
+# !data/raw/.gitkeep
+
+# --- Models ---
+# Ignore large model files
+models/*.joblib
+models/*.bin
+models/*.h5
 phobert_sentiment_model/
 backend/models/phobert_sentiment_model/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+tscconfig.tsbuildinfo
+
+backend/uploads/
