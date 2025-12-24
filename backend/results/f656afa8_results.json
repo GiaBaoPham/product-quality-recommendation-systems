@@ -1,0 +1,41 @@
+{
+  "job_id": "f656afa8",
+  "summary": {
+    "total_products": 1,
+    "total_reviews_processed": 17,
+    "original_rows": 20,
+    "sentiment_distribution": {
+      "negative": 17
+    }
+  },
+  "products": {
+    "11817415931": {
+      "product_id": "11817415931",
+      "product_name": "Áo thun nam nữ unisex tay lỡ, áo phông cotton from rộng AD69 Oversize",
+      "total_reviews": 17,
+      "avg_rating": 1.0,
+      "sentiment_distribution": {
+        "negative": 17
+      },
+      "recommendations": [
+        "**Chất lượng vải kém:** Khách hàng phàn nàn về chất liệu vải mỏng, không đạt yêu cầu || **Giải pháp:** Nghiên cứu và lựa chọn chất liệu cotton chất lượng cao hơn, có độ dày và độ bền tốt hơn, đồng thời kiểm tra chất lượng vải trước khi sản xuất hàng loạt.",
+        "**Màu sắc không đúng như quảng cáo:** Khách hàng cho rằng màu sắc sản phẩm thực tế khác xa so với hình ảnh trên website || **Giải pháp:** Cải thiện quy trình chụp ảnh sản phẩm, sử dụng ánh sáng tự nhiên và điều chỉnh màu sắc trong quá trình chỉnh sửa để đảm bảo hình ảnh phản ánh chính xác màu sắc thực tế.",
+        "**Kích thước không chính xác:** Khách hàng phàn nàn về kích thước áo nhỏ hơn so với bảng size || **Giải pháp:** Cập nhật bảng size trên website, thực hiện kiểm tra kích thước thực tế của sản phẩm trước khi giao hàng và cung cấp thông tin chi tiết về kích thước cho khách hàng.",
+        "**Đường may kém chất lượng:** Nhiều khách hàng phản ánh về đường may bị lỗi, chỉ thừa và hoàn thiện kém || **Giải pháp:** Tăng cường quy trình kiểm tra chất lượng (KCS) trong sản xuất, đào tạo công nhân may về kỹ thuật may chính xác và sử dụng chỉ may chất lượng cao hơn.",
+        "**Dịch vụ giao hàng không tốt:** Khách hàng không hài lòng với thái độ của nhân viên giao hàng || **Giải pháp:** Đào tạo nhân viên giao hàng về kỹ năng giao tiếp và thái độ phục vụ khách hàng, đồng thời thiết lập quy trình phản hồi để giải quyết các vấn đề liên quan đến dịch vụ giao hàng.",
+        "**Chất lượng vải kém:** Khách hàng phàn nàn về chất liệu vải mỏng, không đạt yêu cầu || **Giải pháp:** Nghiên cứu và lựa chọn chất liệu cotton chất lượng cao hơn, có độ dày và độ bền tốt hơn, đồng thời kiểm tra chất lượng vải trước khi sản xuất hàng loạt.",
+        "**Màu sắc không đúng như quảng cáo:** Khách hàng cho rằng màu sắc sản phẩm thực tế khác xa so với hình ảnh trên website || **Giải pháp:** Cải thiện quy trình chụp ảnh sản phẩm, sử dụng ánh sáng tự nhiên và điều chỉnh màu sắc trong quá trình chỉnh sửa để đảm bảo hình ảnh phản ánh chính xác màu sắc thực tế.",
+        "**Kích thước không chính xác:** Khách hàng phàn nàn về kích thước áo nhỏ hơn so với bảng size || **Giải pháp:** Cập nhật bảng size trên website, thực hiện kiểm tra kích thước thực tế của sản phẩm trước khi giao hàng và cung cấp thông tin chi tiết về kích thước cho khách hàng.",
+        "**Đường may kém chất lượng:** Nhiều khách hàng phản ánh về đường may bị lỗi, chỉ thừa và hoàn thiện kém || **Giải pháp:** Tăng cường quy trình kiểm tra chất lượng (KCS) trong sản xuất, đào tạo công nhân may về kỹ thuật may chính xác và sử dụng chỉ may chất lượng cao hơn.",
+        "**Dịch vụ giao hàng không tốt:** Khách hàng không hài lòng với thái độ của nhân viên giao hàng || **Giải pháp:** Đào tạo nhân viên giao hàng về kỹ năng giao tiếp và thái độ phục vụ khách hàng, đồng thời thiết lập quy trình phản hồi để giải quyết các vấn đề liên quan đến dịch vụ giao hàng."
+      ],
+      "sample_negative_comments": [
+        "Giáo hàng ko đúng như quảng cáo ko cho xem hàng khi nhận hàng rồi thì ko đúng như những gì quảng cáo",
+        "Chất liệu:chất liệu thấp\nMàu sắc:lợt hơn ảnh\n\nÁo rất khác với ảnh!!!\nNgắn và rất mỏng",
+        "chất liệu da cá mỏng . form nhỏ . khá tệ . mua k mặc đc luôn 2xl mà bé xíu như L size áo khác"
+      ],
+      "sample_positive_comments": [],
+      "sample_neutral_comments": []
+    }
+  }
+}
